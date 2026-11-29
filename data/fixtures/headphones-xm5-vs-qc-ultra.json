@@ -1,0 +1,724 @@
+{
+  "claims": [
+    {
+      "criterionId": "noise-cancellation",
+      "critic": {
+        "downgrade": null,
+        "notes": "The measured review states the isolation result and its limit directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-xm5-002"
+      ],
+      "id": "cl-301",
+      "importance": "high",
+      "optionId": "sony-wh1000xm5",
+      "text": "Measured tests find the XM5 cancellation excellent in the mid and treble ranges, slightly behind the class leader on low frequency rumble."
+    },
+    {
+      "criterionId": "comfort",
+      "critic": {
+        "downgrade": null,
+        "notes": "The long wear review states the session length and glasses result directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-xm5-003"
+      ],
+      "id": "cl-302",
+      "importance": "high",
+      "optionId": "sony-wh1000xm5",
+      "text": "The XM5 stayed comfortable through 4 hour sessions in long wear testing, including with glasses."
+    },
+    {
+      "criterionId": "sound-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "The named review states the sound assessment directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-xm5-004"
+      ],
+      "id": "cl-303",
+      "importance": "medium",
+      "optionId": "sony-wh1000xm5",
+      "text": "Reviewers rate the XM5 sound as detailed and balanced, with slightly polite bass."
+    },
+    {
+      "criterionId": "battery-features",
+      "critic": {
+        "downgrade": "Adjusted from the rated 30 hours to the tested 26 hours.",
+        "notes": "The draft repeated the 30 hour rating as tested battery life. Standardized testing records about 26 hours, so the claim was adjusted to the tested figure.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-xm5-005"
+      ],
+      "id": "cl-304",
+      "importance": "medium",
+      "optionId": "sony-wh1000xm5",
+      "text": "The XM5 ran about 26 hours in standardized playback testing, below its 30 hour rating."
+    },
+    {
+      "criterionId": "price-value",
+      "critic": {
+        "downgrade": null,
+        "notes": "The retailer listing states the price directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-xm5-006"
+      ],
+      "id": "cl-305",
+      "importance": "medium",
+      "optionId": "sony-wh1000xm5",
+      "text": "The WH-1000XM5 is listed at 328 dollars, inside the 400 dollar budget."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "critic": {
+        "downgrade": null,
+        "notes": "The measured review states the class leading result directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-bose-002"
+      ],
+      "id": "cl-306",
+      "importance": "high",
+      "optionId": "bose-qc-ultra",
+      "text": "Measured tests find the QuietComfort Ultra has the strongest noise cancellation in its class, leading on low frequency rumble."
+    },
+    {
+      "criterionId": "comfort",
+      "critic": {
+        "downgrade": null,
+        "notes": "The long wear review states the comfort picture and the clamping comparison.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-bose-003"
+      ],
+      "id": "cl-307",
+      "importance": "medium",
+      "optionId": "bose-qc-ultra",
+      "text": "The QuietComfort Ultra suits long sessions with plush pads, with slightly higher clamping force than the Sony."
+    },
+    {
+      "criterionId": "comfort",
+      "critic": {
+        "downgrade": null,
+        "notes": "The spec page the claim cites states the earcups fold up into the case and the design does not fold flat. The claim is contradicted by its own source and is excluded.",
+        "score": 0.15,
+        "verdict": "contradicted"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-bose-001"
+      ],
+      "id": "cl-308",
+      "importance": "low",
+      "optionId": "bose-qc-ultra",
+      "text": "The QuietComfort Ultra earcups fold flat for a slim travel case."
+    },
+    {
+      "criterionId": "sound-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "The named review states the sound assessment directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-bose-004"
+      ],
+      "id": "cl-309",
+      "importance": "medium",
+      "optionId": "bose-qc-ultra",
+      "text": "Reviewers rate the QuietComfort Ultra sound as rich and spacious, with immersive audio adding width."
+    },
+    {
+      "criterionId": "battery-features",
+      "critic": {
+        "downgrade": null,
+        "notes": "The official spec page states the battery rating directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-bose-001"
+      ],
+      "id": "cl-310",
+      "importance": "medium",
+      "optionId": "bose-qc-ultra",
+      "text": "The QuietComfort Ultra is rated at up to 24 hours of battery life."
+    },
+    {
+      "criterionId": "price-value",
+      "critic": {
+        "downgrade": null,
+        "notes": "The retailer listing states the price directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "evidenceIds": [
+        "ev-bose-006"
+      ],
+      "id": "cl-311",
+      "importance": "medium",
+      "optionId": "bose-qc-ultra",
+      "text": "The QuietComfort Ultra is listed at 429 dollars, above the 400 dollar budget."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "noise-cancellation",
+      "criterionName": "Noise cancellation",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-301"
+          ],
+          "optionId": "sony-wh1000xm5",
+          "rationale": "Excellent measured cancellation in the ranges that matter for study spaces and voices. Low flight rumble is where it gives ground to the Bose.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-306"
+          ],
+          "optionId": "bose-qc-ultra",
+          "rationale": "The strongest measured cancellation in the class, leading on low frequency rumble that dominates flights. This criterion goes to the Bose outright.",
+          "score": 9.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "comfort",
+      "criterionName": "Comfort for long wear",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-302"
+          ],
+          "optionId": "sony-wh1000xm5",
+          "rationale": "Low clamping force and 4 hour tested comfort with glasses match the stated use case directly. It is the safer pick for long study sessions.",
+          "score": 8.5
+        },
+        {
+          "claimIds": [
+            "cl-307"
+          ],
+          "optionId": "bose-qc-ultra",
+          "rationale": "Plush pads suit long sessions, but higher clamping force is the repeated note. The folding claim for travel did not survive critique.",
+          "score": 7.5
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "sound-quality",
+      "criterionName": "Sound quality",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-303"
+          ],
+          "optionId": "sony-wh1000xm5",
+          "rationale": "Detailed and balanced is a strong all round result for music and calls. Polite bass is the only recurring reservation.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-309"
+          ],
+          "optionId": "bose-qc-ultra",
+          "rationale": "Rich and spacious with immersive audio is the more engaging listen. It edges the Sony on this criterion.",
+          "score": 8.5
+        }
+      ],
+      "weight": 0.2
+    },
+    {
+      "criterionId": "battery-features",
+      "criterionName": "Battery and features",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-304"
+          ],
+          "optionId": "sony-wh1000xm5",
+          "rationale": "About 26 tested hours plus LDAC and multipoint covers flights and devices well. The score uses the tested figure, not the 30 hour rating.",
+          "score": 8.5
+        },
+        {
+          "claimIds": [
+            "cl-310"
+          ],
+          "optionId": "bose-qc-ultra",
+          "rationale": "A 24 hour rating is adequate, and immersive audio cuts it to about 18 hours. Features are strong, endurance is the weak side.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.15
+    },
+    {
+      "criterionId": "price-value",
+      "criterionName": "Price and value",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-305"
+          ],
+          "optionId": "sony-wh1000xm5",
+          "rationale": "At 328 dollars the Sony sits 72 dollars under the budget ceiling. Value is helped by how close the measured performance is.",
+          "score": 7.5
+        },
+        {
+          "claimIds": [
+            "cl-311"
+          ],
+          "optionId": "bose-qc-ultra",
+          "rationale": "At 429 dollars the Bose sits above the stated budget ceiling. Its cancellation lead is real, but the price breaks the stated constraint.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": 400,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "Glasses wearer. Study sessions of 4 or more hours. Mostly Apple and Windows devices. Budget ceiling 400 dollars.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [
+      "noise cancellation",
+      "comfort",
+      "sound"
+    ],
+    "id": "headphones-xm5-vs-qc-ultra",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Sony flagship over-ear noise cancelling headphones, 250 grams, rated 30 hour battery.",
+        "headlineFacts": [
+          "250 grams",
+          "Listed at 328 dollars"
+        ],
+        "id": "sony-wh1000xm5",
+        "name": "Sony WH-1000XM5"
+      },
+      {
+        "description": "Bose flagship over-ear noise cancelling headphones with spatial audio, 254 grams, rated 24 hour battery.",
+        "headlineFacts": [
+          "254 grams",
+          "Listed at 429 dollars"
+        ],
+        "id": "bose-qc-ultra",
+        "name": "Bose QuietComfort Ultra Headphones"
+      }
+    ],
+    "question": "Noise-cancelling headphones for long study sessions and frequent flights: Sony WH-1000XM5 or Bose QuietComfort Ultra Headphones?",
+    "title": "Sony WH-1000XM5 or Bose QuietComfort Ultra for study and flights?"
+  },
+  "evidence": [
+    {
+      "criterionId": "battery-features",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-xm5-001",
+      "optionId": "sony-wh1000xm5",
+      "quote": "Weight about 250 grams. Battery life up to 30 hours with noise cancelling on. LDAC and multipoint Bluetooth supported.",
+      "rawValue": 30,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Sony official spec page",
+        "retrievedAt": "2026-10-15",
+        "sourceType": "spec",
+        "title": "WH-1000XM5 specifications",
+        "url": "https://www.sony.com/electronics/headband-headphones/wh-1000xm5/specifications"
+      },
+      "stance": "supports",
+      "summary": "Sony lists 250 grams, up to 30 hours of battery, LDAC, and multipoint for the XM5."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-xm5-002",
+      "optionId": "sony-wh1000xm5",
+      "quote": "Measured isolation is excellent in the mid and treble ranges, a step behind the class leader in low frequency rumble.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "RTINGS measured review",
+        "retrievedAt": "2026-10-14",
+        "sourceType": "review",
+        "title": "WH-1000XM5 measured noise cancellation",
+        "url": "https://www.rtings.com/headphones/reviews/sony/wh-1000xm5"
+      },
+      "stance": "supports",
+      "summary": "Measured tests find excellent XM5 cancellation, slightly behind the class leader on low rumble."
+    },
+    {
+      "criterionId": "comfort",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-xm5-003",
+      "optionId": "sony-wh1000xm5",
+      "quote": "Low clamping force and soft pads stayed comfortable through 4 hour sessions, including with glasses.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "SoundGuys long wear review",
+        "retrievedAt": "2026-10-13",
+        "sourceType": "review",
+        "title": "WH-1000XM5 long session comfort notes",
+        "url": "https://www.soundguys.com/sony-wh-1000xm5-review-comfort"
+      },
+      "stance": "supports",
+      "summary": "A long wear review found the XM5 comfortable for 4 hour sessions with glasses."
+    },
+    {
+      "criterionId": "sound-quality",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-xm5-004",
+      "optionId": "sony-wh1000xm5",
+      "quote": "Detailed, balanced sound with strong clarity, slightly polite in the bass.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "What Hi-Fi review",
+        "retrievedAt": "2026-10-12",
+        "sourceType": "review",
+        "title": "WH-1000XM5 sound quality review",
+        "url": "https://www.whathifi.com/sony/wh-1000xm5/review"
+      },
+      "stance": "supports",
+      "summary": "A named review rates XM5 sound as detailed and balanced."
+    },
+    {
+      "criterionId": "battery-features",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-xm5-005",
+      "optionId": "sony-wh1000xm5",
+      "quote": "In standardized playback testing the XM5 ran about 26 hours, below its 30 hour rating.",
+      "rawValue": 26,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "SoundGuys tested article",
+        "retrievedAt": "2026-10-12",
+        "sourceType": "article",
+        "title": "WH-1000XM5 tested battery life",
+        "url": "https://www.soundguys.com/sony-wh-1000xm5-battery-test"
+      },
+      "stance": "supports",
+      "summary": "Standardized testing records about 26 hours for the XM5, below the 30 hour rating."
+    },
+    {
+      "criterionId": "price-value",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-xm5-006",
+      "optionId": "sony-wh1000xm5",
+      "quote": "Sony WH-1000XM5: 328 dollars.",
+      "rawValue": 328,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Amazon listing",
+        "retrievedAt": "2026-10-15",
+        "sourceType": "listing",
+        "title": "WH-1000XM5 retail listing",
+        "url": "https://www.amazon.com/Sony-WH-1000XM5-Wireless-Headphones/dp/example"
+      },
+      "stance": "supports",
+      "summary": "A retailer lists the WH-1000XM5 at 328 dollars, inside the 400 dollar budget."
+    },
+    {
+      "criterionId": "battery-features",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-bose-001",
+      "optionId": "bose-qc-ultra",
+      "quote": "Battery life up to 24 hours. The earcups fold up into the case; the design does not fold flat. Weight 254 grams.",
+      "rawValue": 24,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Bose official spec page",
+        "retrievedAt": "2026-10-15",
+        "sourceType": "spec",
+        "title": "QuietComfort Ultra specifications",
+        "url": "https://www.bose.com/p/quietcomfort-ultra-headphones/specs"
+      },
+      "stance": "supports",
+      "summary": "Bose lists up to 24 hours of battery, 254 grams, and earcups that fold up but not flat."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-bose-002",
+      "optionId": "bose-qc-ultra",
+      "quote": "Measured isolation is the strongest in its class, leading on low frequency rumble and mid range noise.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "RTINGS measured review",
+        "retrievedAt": "2026-10-14",
+        "sourceType": "review",
+        "title": "QuietComfort Ultra measured noise cancellation",
+        "url": "https://www.rtings.com/headphones/reviews/bose/quietcomfort-ultra"
+      },
+      "stance": "supports",
+      "summary": "Measured tests find the QuietComfort Ultra has the strongest cancellation in its class."
+    },
+    {
+      "criterionId": "comfort",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-bose-003",
+      "optionId": "bose-qc-ultra",
+      "quote": "Plush pads and even pressure suit long sessions, with slightly higher clamping force than the Sony.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "SoundGuys long wear review",
+        "retrievedAt": "2026-10-13",
+        "sourceType": "review",
+        "title": "QuietComfort Ultra comfort notes",
+        "url": "https://www.soundguys.com/bose-qc-ultra-review-comfort"
+      },
+      "stance": "supports",
+      "summary": "A long wear review found the Ultra comfortable with slightly higher clamping force than the Sony."
+    },
+    {
+      "criterionId": "sound-quality",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-bose-004",
+      "optionId": "bose-qc-ultra",
+      "quote": "Rich, spacious sound with immersive audio that adds width, at some cost to battery life.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "What Hi-Fi review",
+        "retrievedAt": "2026-10-12",
+        "sourceType": "review",
+        "title": "QuietComfort Ultra sound quality review",
+        "url": "https://www.whathifi.com/bose/quietcomfort-ultra/review"
+      },
+      "stance": "supports",
+      "summary": "A named review rates the Ultra sound as rich and spacious with immersive audio."
+    },
+    {
+      "criterionId": "battery-features",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-bose-005",
+      "optionId": "bose-qc-ultra",
+      "quote": "Immersive audio mode cuts rated battery life from 24 hours to about 18 hours in Bose documentation.",
+      "rawValue": 18,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "The Verge article",
+        "retrievedAt": "2026-10-11",
+        "sourceType": "article",
+        "title": "QuietComfort Ultra spatial audio feature notes",
+        "url": "https://www.theverge.com/bose-qc-ultra-spatial-audio"
+      },
+      "stance": "opposes",
+      "summary": "An article notes immersive audio cuts the Ultra battery rating to about 18 hours."
+    },
+    {
+      "criterionId": "price-value",
+      "decisionId": "headphones-xm5-vs-qc-ultra",
+      "id": "ev-bose-006",
+      "optionId": "bose-qc-ultra",
+      "quote": "Bose QuietComfort Ultra Headphones: 429 dollars.",
+      "rawValue": 429,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Amazon listing",
+        "retrievedAt": "2026-10-15",
+        "sourceType": "listing",
+        "title": "QuietComfort Ultra retail listing",
+        "url": "https://www.amazon.com/Bose-QuietComfort-Ultra-Headphones/dp/example"
+      },
+      "stance": "opposes",
+      "summary": "A retailer lists the QuietComfort Ultra at 429 dollars, above the 400 dollar budget."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "sony-wh1000xm5",
+    "confidence": 64
+  },
+  "fixtureId": "headphones-xm5-vs-qc-ultra",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Measured cancellation strength on flights and in study spaces, from named test methods.",
+        "id": "noise-cancellation",
+        "name": "Noise cancellation",
+        "weight": 0.25
+      },
+      {
+        "description": "Clamping force, weight, and glasses compatibility over 4 hour sessions.",
+        "id": "comfort",
+        "name": "Comfort for long wear",
+        "weight": 0.25
+      },
+      {
+        "description": "Reviewer and measurement based sound assessment for music and calls.",
+        "id": "sound-quality",
+        "name": "Sound quality",
+        "weight": 0.2
+      },
+      {
+        "description": "Tested battery life, codecs, multipoint, and spatial features.",
+        "id": "battery-features",
+        "name": "Battery and features",
+        "weight": 0.15
+      },
+      {
+        "description": "Street price against the 400 dollar budget ceiling.",
+        "id": "price-value",
+        "name": "Price and value",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "headphones-xm5-vs-qc-ultra",
+    "gatherTasks": [
+      {
+        "criterionId": "noise-cancellation",
+        "id": "gt1",
+        "optionId": "sony-wh1000xm5",
+        "subQuestionId": "sq1",
+        "task": "Find measured noise cancellation results for the WH-1000XM5"
+      },
+      {
+        "criterionId": "comfort",
+        "id": "gt2",
+        "optionId": "sony-wh1000xm5",
+        "subQuestionId": "sq2",
+        "task": "Find long wear comfort notes for the WH-1000XM5"
+      },
+      {
+        "criterionId": "sound-quality",
+        "id": "gt3",
+        "optionId": "sony-wh1000xm5",
+        "subQuestionId": "sq3",
+        "task": "Find sound quality reviews for the WH-1000XM5"
+      },
+      {
+        "criterionId": "battery-features",
+        "id": "gt4",
+        "optionId": "sony-wh1000xm5",
+        "subQuestionId": "sq4",
+        "task": "Find tested battery life for the WH-1000XM5"
+      },
+      {
+        "criterionId": "price-value",
+        "id": "gt5",
+        "optionId": "sony-wh1000xm5",
+        "subQuestionId": "sq5",
+        "task": "Find the current retail price of the WH-1000XM5"
+      },
+      {
+        "criterionId": "noise-cancellation",
+        "id": "gt6",
+        "optionId": "bose-qc-ultra",
+        "subQuestionId": "sq1",
+        "task": "Find measured noise cancellation results for the QuietComfort Ultra"
+      },
+      {
+        "criterionId": "comfort",
+        "id": "gt7",
+        "optionId": "bose-qc-ultra",
+        "subQuestionId": "sq2",
+        "task": "Find long wear comfort notes and the folding design for the QuietComfort Ultra"
+      },
+      {
+        "criterionId": "sound-quality",
+        "id": "gt8",
+        "optionId": "bose-qc-ultra",
+        "subQuestionId": "sq3",
+        "task": "Find sound quality reviews for the QuietComfort Ultra"
+      },
+      {
+        "criterionId": "battery-features",
+        "id": "gt9",
+        "optionId": "bose-qc-ultra",
+        "subQuestionId": "sq4",
+        "task": "Find rated battery life and features for the QuietComfort Ultra"
+      },
+      {
+        "criterionId": "price-value",
+        "id": "gt10",
+        "optionId": "bose-qc-ultra",
+        "subQuestionId": "sq5",
+        "task": "Find the current retail price of the QuietComfort Ultra"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "sony-wh1000xm5",
+          "bose-qc-ultra"
+        ],
+        "text": "Which headphone cancels more noise in measured tests?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "sony-wh1000xm5",
+          "bose-qc-ultra"
+        ],
+        "text": "Which headphone stays comfortable for 4 hour sessions with glasses?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "sony-wh1000xm5",
+          "bose-qc-ultra"
+        ],
+        "text": "How does sound quality compare on reviews and measurements?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "sony-wh1000xm5",
+          "bose-qc-ultra"
+        ],
+        "text": "How do tested battery life and features compare?"
+      },
+      {
+        "id": "sq5",
+        "optionIds": [
+          "sony-wh1000xm5",
+          "bose-qc-ultra"
+        ],
+        "text": "What does each headphone cost at retail right now?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "If the QuietComfort Ultra falls below 349 dollars on sale, its price score rises enough that the call flips. Weighting measured cancellation alone above everything also flips the call.",
+    "priceFlipThresholdUsd": 349
+  }
+}

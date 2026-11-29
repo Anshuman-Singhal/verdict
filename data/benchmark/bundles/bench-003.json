@@ -1,0 +1,724 @@
+{
+  "claims": [
+    {
+      "criterionId": "total-monthly-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "The listing states the rent and the included utility directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-wp-001"
+      ],
+      "id": "cl-201",
+      "importance": "high",
+      "optionId": "west-philadelphia-apt",
+      "text": "The West Philadelphia apartment rents for 1150 dollars per month with water included in the rent."
+    },
+    {
+      "criterionId": "commute-access",
+      "critic": {
+        "downgrade": "Narrowed from door to door at all hours to the walking time the map data states.",
+        "notes": "The draft claimed a 12 minute door to door commute at all hours. Map data supports the walking time only, so the claim was narrowed to the walk itself.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-wp-003"
+      ],
+      "id": "cl-202",
+      "importance": "high",
+      "optionId": "west-philadelphia-apt",
+      "text": "The walk from the West Philadelphia apartment to campus takes about 12 minutes."
+    },
+    {
+      "criterionId": "safety-comfort",
+      "critic": {
+        "downgrade": "Narrowed from a general safety statement to the specific dataset figures for the blocks involved.",
+        "notes": "The draft called the area generally safe at night. The dataset supports only the specific block figures, so the claim was narrowed to them.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-wp-004"
+      ],
+      "id": "cl-203",
+      "importance": "medium",
+      "optionId": "west-philadelphia-apt",
+      "text": "Blocks within two streets of the West Philadelphia apartment reported incident rates near the city median over the past year."
+    },
+    {
+      "criterionId": "building-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "The review summary describes the building condition and laundry directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-wp-005"
+      ],
+      "id": "cl-204",
+      "importance": "medium",
+      "optionId": "west-philadelphia-apt",
+      "text": "The West Philadelphia building is a clean older walk-up with coin laundry in the basement."
+    },
+    {
+      "criterionId": "building-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "No cited source states a renovation date. The review summary describes an older building and gives no renovation year, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-wp-005"
+      ],
+      "id": "cl-205",
+      "importance": "low",
+      "optionId": "west-philadelphia-apt",
+      "text": "The West Philadelphia building was fully renovated in 2024."
+    },
+    {
+      "criterionId": "lease-flexibility",
+      "critic": {
+        "downgrade": null,
+        "notes": "The listing terms state both provisions directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-wp-006"
+      ],
+      "id": "cl-206",
+      "importance": "low",
+      "optionId": "west-philadelphia-apt",
+      "text": "The West Philadelphia lease allows subletting with landlord approval and sets a one month early termination fee."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "The listing states the rent and the amenity fee directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-cc-001"
+      ],
+      "id": "cl-207",
+      "importance": "medium",
+      "optionId": "center-city-apt",
+      "text": "The Center City apartment rents for 1475 dollars per month plus a 50 dollar monthly amenity fee."
+    },
+    {
+      "criterionId": "commute-access",
+      "critic": {
+        "downgrade": null,
+        "notes": "The official transit schedule states the ride time and the off-peak headway.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-cc-003"
+      ],
+      "id": "cl-208",
+      "importance": "medium",
+      "optionId": "center-city-apt",
+      "text": "The Center City commute is a 15 minute trolley ride, with trolleys every 20 minutes after 9 PM."
+    },
+    {
+      "criterionId": "safety-comfort",
+      "critic": {
+        "downgrade": null,
+        "notes": "City open data states the block figures directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-cc-004"
+      ],
+      "id": "cl-209",
+      "importance": "medium",
+      "optionId": "center-city-apt",
+      "text": "Blocks around the Center City apartment reported incident rates below the city median over the past year, on well lit commercial streets."
+    },
+    {
+      "criterionId": "building-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "The named review describes the building year and each amenity.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-cc-005"
+      ],
+      "id": "cl-210",
+      "importance": "high",
+      "optionId": "center-city-apt",
+      "text": "The Center City building, built in 2019, has a 24 hour front desk, a gym, a package room, and in-unit laundry."
+    },
+    {
+      "criterionId": "lease-flexibility",
+      "critic": {
+        "downgrade": null,
+        "notes": "The leasing terms state both provisions directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "evidenceIds": [
+        "ev-cc-006"
+      ],
+      "id": "cl-211",
+      "importance": "low",
+      "optionId": "center-city-apt",
+      "text": "The Center City lease prohibits subletting and sets a two month early termination fee."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "total-monthly-cost",
+      "criterionName": "Total monthly cost",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-201"
+          ],
+          "optionId": "west-philadelphia-apt",
+          "rationale": "Rent of 1150 dollars plus about 85 dollars of electric lands far under the 1300 dollar soft ceiling, with no transit pass needed. This is the largest gap in the comparison.",
+          "score": 9.0
+        },
+        {
+          "claimIds": [
+            "cl-207"
+          ],
+          "optionId": "center-city-apt",
+          "rationale": "Rent of 1475 dollars plus a 50 dollar amenity fee and about 95 dollars of electric sits well over the soft ceiling before any transit pass. The cost gap drives the call.",
+          "score": 5.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "commute-access",
+      "criterionName": "Commute and campus access",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-202"
+          ],
+          "optionId": "west-philadelphia-apt",
+          "rationale": "A 12 minute walk has no schedule to depend on, which matters on late library nights. The claim was narrowed to walking time, and it still leads this criterion.",
+          "score": 9.0
+        },
+        {
+          "claimIds": [
+            "cl-208"
+          ],
+          "optionId": "center-city-apt",
+          "rationale": "A 15 minute ride is fine at peak times, but 20 minute off-peak headways stretch the real door to door trip. Total time lands near 25 to 35 minutes late at night.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "safety-comfort",
+      "criterionName": "Safety and late-night comfort",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-203"
+          ],
+          "optionId": "west-philadelphia-apt",
+          "rationale": "Block figures near the city median are middling, not alarming, on the dataset. The narrowed claim carries less weight than a stronger sourced result would.",
+          "score": 6.0
+        },
+        {
+          "claimIds": [
+            "cl-209"
+          ],
+          "optionId": "center-city-apt",
+          "rationale": "Below median incident rates on well lit commercial streets is the better sourced safety picture. The gap on this criterion is one point, the closest in the comparison.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.2
+    },
+    {
+      "criterionId": "building-quality",
+      "criterionName": "Building quality and amenities",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-204"
+          ],
+          "optionId": "west-philadelphia-apt",
+          "rationale": "A clean older walk-up with coin laundry is serviceable, and the renovation claim did not survive critique. Slow maintenance is a noted drag.",
+          "score": 6.0
+        },
+        {
+          "claimIds": [
+            "cl-210"
+          ],
+          "optionId": "center-city-apt",
+          "rationale": "A 2019 building with front desk, gym, package room, and in-unit laundry wins this criterion clearly. It is the headline tradeoff against the call.",
+          "score": 9.0
+        }
+      ],
+      "weight": 0.15
+    },
+    {
+      "criterionId": "lease-flexibility",
+      "criterionName": "Lease flexibility",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-206"
+          ],
+          "optionId": "west-philadelphia-apt",
+          "rationale": "Sublet approval plus a one month exit fee is workable flexibility for a final year that may end with a move. Terms are plain in the listing.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-211"
+          ],
+          "optionId": "center-city-apt",
+          "rationale": "No subletting and a two month exit fee is the stricter lease. It matters only if plans change mid year.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.1
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "Final school year at Penn. Budget soft ceiling 1,300 dollars per month. Frequent late returns from the library. Roommate-free living. 12 month lease.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [
+      "monthly cost",
+      "commute",
+      "safety"
+    ],
+    "id": "apartment-westphilly-vs-centercity",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "One bedroom in West Philadelphia, a 12 minute walk to campus, in an older walk-up building.",
+        "headlineFacts": [
+          "1150 dollars per month",
+          "12 minute walk to campus"
+        ],
+        "id": "west-philadelphia-apt",
+        "name": "West Philadelphia one bedroom (1150 dollars per month)"
+      },
+      {
+        "description": "One bedroom in a newer Center City building with a gym and package room, 25 minutes to campus by transit.",
+        "headlineFacts": [
+          "1475 dollars per month",
+          "Gym and package room"
+        ],
+        "id": "center-city-apt",
+        "name": "Center City one bedroom (1475 dollars per month)"
+      }
+    ],
+    "question": "One-bedroom near Penn for the final school year: a West Philadelphia apartment at 1,150 dollars per month, 12 minute walk to campus, or a Center City apartment at 1,475 dollars per month, 25 minutes by transit, newer building with gym and package room. Which lease to sign?",
+    "title": "West Philadelphia or Center City for the final school year?"
+  },
+  "evidence": [
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-wp-001",
+      "optionId": "west-philadelphia-apt",
+      "quote": "Rent 1150 dollars per month. No broker fee. Water included, tenant pays electric and internet.",
+      "rawValue": 1150,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Apartments.com listing",
+        "retrievedAt": "2026-10-15",
+        "sourceType": "listing",
+        "title": "West Philadelphia one bedroom listing",
+        "url": "https://www.apartments.com/west-philadelphia-one-bedroom"
+      },
+      "stance": "supports",
+      "summary": "The listing states 1150 dollars rent with water included."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-wp-002",
+      "optionId": "west-philadelphia-apt",
+      "quote": "Estimated monthly electric for a one bedroom in this building class is about 85 dollars.",
+      "rawValue": 85,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "PECO estimator dataset",
+        "retrievedAt": "2026-10-12",
+        "sourceType": "dataset",
+        "title": "Utility cost estimator, Philadelphia one bedroom",
+        "url": "https://www.peco.com/utility-estimator-philadelphia"
+      },
+      "stance": "supports",
+      "summary": "A utility estimator puts electric near 85 dollars a month for this apartment class."
+    },
+    {
+      "criterionId": "commute-access",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-wp-003",
+      "optionId": "west-philadelphia-apt",
+      "quote": "Walking route: 0.6 miles, about 12 minutes at an average walking pace.",
+      "rawValue": 12,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Google Maps route data",
+        "retrievedAt": "2026-10-15",
+        "sourceType": "dataset",
+        "title": "Walking route, West Philadelphia address to Penn campus",
+        "url": "https://maps.google.com/west-philly-to-penn-walk"
+      },
+      "stance": "supports",
+      "summary": "Map data gives a 12 minute, 0.6 mile walk to campus."
+    },
+    {
+      "criterionId": "safety-comfort",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-wp-004",
+      "optionId": "west-philadelphia-apt",
+      "quote": "Blocks within two streets of the address reported incident rates near the city median for the past year, with most reports logged before midnight.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "City of Philadelphia open data portal",
+        "retrievedAt": "2026-10-10",
+        "sourceType": "dataset",
+        "title": "Reported incidents by block, Philadelphia open data",
+        "url": "https://www.opendataphilly.org/incidents-by-block"
+      },
+      "stance": "supports",
+      "summary": "City open data puts the blocks near the address near the city median for reported incidents."
+    },
+    {
+      "criterionId": "building-quality",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-wp-005",
+      "optionId": "west-philadelphia-apt",
+      "quote": "Residents describe a clean, older walk-up with coin laundry in the basement and responsive but slow maintenance. Reliability adjusted down because the quote is a summary paraphrase.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Google reviews summary",
+        "retrievedAt": "2026-10-13",
+        "sourceType": "review",
+        "title": "Resident reviews, West Philadelphia building",
+        "url": "https://www.google.com/maps/west-philly-building-reviews"
+      },
+      "stance": "supports",
+      "summary": "A review summary describes a clean older walk-up with coin laundry and slow maintenance."
+    },
+    {
+      "criterionId": "lease-flexibility",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-wp-006",
+      "optionId": "west-philadelphia-apt",
+      "quote": "12 month lease. Subletting allowed with landlord approval. Early termination fee equal to one month of rent.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Listing terms page",
+        "retrievedAt": "2026-10-15",
+        "sourceType": "listing",
+        "title": "Lease terms excerpt, West Philadelphia apartment",
+        "url": "https://www.apartments.com/west-philadelphia-lease-terms"
+      },
+      "stance": "supports",
+      "summary": "Listing terms allow subletting with approval and set a one month early termination fee."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-cc-001",
+      "optionId": "center-city-apt",
+      "quote": "Rent 1475 dollars per month. Amenity fee 50 dollars per month. Tenant pays electric and internet.",
+      "rawValue": 1475,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Apartments.com listing",
+        "retrievedAt": "2026-10-15",
+        "sourceType": "listing",
+        "title": "Center City one bedroom listing",
+        "url": "https://www.apartments.com/center-city-one-bedroom"
+      },
+      "stance": "opposes",
+      "summary": "The listing states 1475 dollars rent plus a 50 dollar monthly amenity fee."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-cc-002",
+      "optionId": "center-city-apt",
+      "quote": "Estimated monthly electric for a one bedroom in this building class is about 95 dollars.",
+      "rawValue": 95,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "PECO estimator dataset",
+        "retrievedAt": "2026-10-12",
+        "sourceType": "dataset",
+        "title": "Utility cost estimator, Center City one bedroom",
+        "url": "https://www.peco.com/utility-estimator-center-city"
+      },
+      "stance": "supports",
+      "summary": "A utility estimator puts electric near 95 dollars a month for this apartment class."
+    },
+    {
+      "criterionId": "commute-access",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-cc-003",
+      "optionId": "center-city-apt",
+      "quote": "Trolleys run every 10 minutes at peak and every 20 minutes after 9 PM. Ride time to campus is about 15 minutes.",
+      "rawValue": 20,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "SEPTA official schedule",
+        "retrievedAt": "2026-10-15",
+        "sourceType": "official-page",
+        "title": "SEPTA trolley schedule, Center City to Penn",
+        "url": "https://www.septa.org/schedules/trolley-center-city-penn"
+      },
+      "stance": "supports",
+      "summary": "The transit schedule shows a 15 minute ride with 20 minute off-peak headways."
+    },
+    {
+      "criterionId": "safety-comfort",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-cc-004",
+      "optionId": "center-city-apt",
+      "quote": "Blocks around the address reported incident rates below the city median for the past year, on well lit commercial streets.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "City of Philadelphia open data portal",
+        "retrievedAt": "2026-10-10",
+        "sourceType": "dataset",
+        "title": "Reported incidents by block, Center City",
+        "url": "https://www.opendataphilly.org/incidents-center-city"
+      },
+      "stance": "supports",
+      "summary": "City open data puts the blocks near the address below the city median for reported incidents."
+    },
+    {
+      "criterionId": "building-quality",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-cc-005",
+      "optionId": "center-city-apt",
+      "quote": "A 2019 building with a 24 hour front desk, gym, package room, and in-unit laundry.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "The Philadelphia Inquirer review",
+        "retrievedAt": "2026-10-11",
+        "sourceType": "review",
+        "title": "Building review, Center City tower",
+        "url": "https://www.inquirer.com/real-estate/center-city-tower-review"
+      },
+      "stance": "supports",
+      "summary": "A named review describes a 2019 building with front desk, gym, package room, and in-unit laundry."
+    },
+    {
+      "criterionId": "lease-flexibility",
+      "decisionId": "apartment-westphilly-vs-centercity",
+      "id": "ev-cc-006",
+      "optionId": "center-city-apt",
+      "quote": "12 month lease. Subletting is not permitted. Early termination fee equal to two months of rent.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Building leasing page",
+        "retrievedAt": "2026-10-15",
+        "sourceType": "listing",
+        "title": "Lease terms excerpt, Center City apartment",
+        "url": "https://www.center-city-tower.example.com/lease-terms"
+      },
+      "stance": "opposes",
+      "summary": "Leasing terms prohibit subletting and set a two month early termination fee."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "west-philadelphia-apt",
+    "confidence": 66
+  },
+  "fixtureId": "apartment-westphilly-vs-centercity",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Rent plus utilities plus a transit pass, against the 1300 dollar soft ceiling.",
+        "id": "total-monthly-cost",
+        "name": "Total monthly cost",
+        "weight": 0.3
+      },
+      {
+        "description": "Door to door time to campus in both directions, including off-peak transit waits.",
+        "id": "commute-access",
+        "name": "Commute and campus access",
+        "weight": 0.25
+      },
+      {
+        "description": "Block level safety data and comfort walking home late from the library.",
+        "id": "safety-comfort",
+        "name": "Safety and late-night comfort",
+        "weight": 0.2
+      },
+      {
+        "description": "Condition, laundry, gym, package handling, and maintenance.",
+        "id": "building-quality",
+        "name": "Building quality and amenities",
+        "weight": 0.15
+      },
+      {
+        "description": "Subletting, early termination, and term options in the lease.",
+        "id": "lease-flexibility",
+        "name": "Lease flexibility",
+        "weight": 0.1
+      }
+    ],
+    "decisionId": "apartment-westphilly-vs-centercity",
+    "gatherTasks": [
+      {
+        "criterionId": "total-monthly-cost",
+        "id": "gt1",
+        "optionId": "west-philadelphia-apt",
+        "subQuestionId": "sq1",
+        "task": "Find rent, fees, and utility estimates for the West Philadelphia apartment"
+      },
+      {
+        "criterionId": "commute-access",
+        "id": "gt2",
+        "optionId": "west-philadelphia-apt",
+        "subQuestionId": "sq2",
+        "task": "Find walk time and route facts for the West Philadelphia apartment"
+      },
+      {
+        "criterionId": "safety-comfort",
+        "id": "gt3",
+        "optionId": "west-philadelphia-apt",
+        "subQuestionId": "sq3",
+        "task": "Find safety dataset figures for the blocks near the West Philadelphia apartment"
+      },
+      {
+        "criterionId": "building-quality",
+        "id": "gt4",
+        "optionId": "west-philadelphia-apt",
+        "subQuestionId": "sq4",
+        "task": "Find building condition and amenity reviews for the West Philadelphia apartment"
+      },
+      {
+        "criterionId": "lease-flexibility",
+        "id": "gt5",
+        "optionId": "west-philadelphia-apt",
+        "subQuestionId": "sq5",
+        "task": "Find lease terms for the West Philadelphia apartment"
+      },
+      {
+        "criterionId": "total-monthly-cost",
+        "id": "gt6",
+        "optionId": "center-city-apt",
+        "subQuestionId": "sq1",
+        "task": "Find rent, fees, and utility estimates for the Center City apartment"
+      },
+      {
+        "criterionId": "commute-access",
+        "id": "gt7",
+        "optionId": "center-city-apt",
+        "subQuestionId": "sq2",
+        "task": "Find transit schedule facts for the Center City commute"
+      },
+      {
+        "criterionId": "safety-comfort",
+        "id": "gt8",
+        "optionId": "center-city-apt",
+        "subQuestionId": "sq3",
+        "task": "Find safety dataset figures for the blocks near the Center City apartment"
+      },
+      {
+        "criterionId": "building-quality",
+        "id": "gt9",
+        "optionId": "center-city-apt",
+        "subQuestionId": "sq4",
+        "task": "Find building condition and amenity reviews for the Center City apartment"
+      },
+      {
+        "criterionId": "lease-flexibility",
+        "id": "gt10",
+        "optionId": "center-city-apt",
+        "subQuestionId": "sq5",
+        "task": "Find lease terms for the Center City apartment"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "west-philadelphia-apt",
+          "center-city-apt"
+        ],
+        "text": "What is the full monthly cost of each apartment including utilities and transit?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "west-philadelphia-apt",
+          "center-city-apt"
+        ],
+        "text": "How long is each commute in practice, including off-peak waits?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "west-philadelphia-apt",
+          "center-city-apt"
+        ],
+        "text": "What does block level data say about late night safety near each building?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "west-philadelphia-apt",
+          "center-city-apt"
+        ],
+        "text": "How do building condition and amenities compare?"
+      },
+      {
+        "id": "sq5",
+        "optionIds": [
+          "west-philadelphia-apt",
+          "center-city-apt"
+        ],
+        "text": "What exit and sublet options does each lease allow?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "If the Center City rent falls below 1325 dollars per month, its cost score rises enough to close most of the margin. Weighting late night safety above cost also narrows the call, because the safety scores are within one point.",
+    "priceFlipThresholdUsd": 1325
+  }
+}

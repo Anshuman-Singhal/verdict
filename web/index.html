@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdict, AI Research Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/app/css/tokens.css">
+<link rel="stylesheet" href="/app/css/app.css">
+<link rel="stylesheet" href="/app/css/print.css">
+</head>
+<body>
+<div class="page">
+  <div id="app-header"></div>
+  <p class="folio-line" id="folio-line"></p>
+
+  <main>
+    <section id="view-intake"></section>
+    <section id="view-run" hidden></section>
+    <section id="view-report" hidden></section>
+    <section id="view-benchmark" hidden></section>
+  </main>
+
+  <footer class="footer-line">
+    <span>Prepared by Verdict. Decision support based on cited sources, not professional advice.</span>
+    <span>Fixture demo: all demo runs use authored evidence bundles with retrievedAt snapshot dates.</span>
+  </footer>
+</div>
+
+<div id="drawer-root"></div>
+<div id="popover-root"></div>
+
+<script src="/app/js/store.js"></script>
+<script src="/app/js/api-client.js"></script>
+<script src="/app/js/components/header.js"></script>
+<script src="/app/js/components/fixture-picker.js"></script>
+<script src="/app/js/components/decision-form.js"></script>
+<script src="/app/js/components/agent-track.js"></script>
+<script src="/app/js/components/activity-feed.js"></script>
+<script src="/app/js/components/evidence-drawer.js"></script>
+<script src="/app/js/components/score-table.js"></script>
+<script src="/app/js/components/tradeoff-list.js"></script>
+<script src="/app/js/components/citation-list.js"></script>
+<script src="/app/js/components/verdict-card.js"></script>
+<script src="/app/js/components/share-bar.js"></script>
+<script src="/app/js/components/benchmark-table.js"></script>
+<script src="/app/js/components/calibration-chart.js"></script>
+<script src="/app/js/views/intake-view.js"></script>
+<script src="/app/js/views/run-view.js"></script>
+<script src="/app/js/views/report-view.js"></script>
+<script src="/app/js/views/benchmark-view.js"></script>
+<script src="/app/js/app.js"></script>
+</body>
+</html>

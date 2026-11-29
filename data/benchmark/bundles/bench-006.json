@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "toolchain-compatibility",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "evidenceIds": [
+        "ev-006-w1"
+      ],
+      "id": "cl-006-w1",
+      "importance": "high",
+      "optionId": "windows-laptop",
+      "text": "The Lenovo Legion Slim 5 (Windows) runs the required Windows CAD and simulation toolchain natively."
+    },
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "evidenceIds": [
+        "ev-006-w2"
+      ],
+      "id": "cl-006-w2",
+      "importance": "high",
+      "optionId": "windows-laptop",
+      "text": "The Lenovo Legion Slim 5 (Windows) is listed at 1349 dollars as configured."
+    },
+    {
+      "criterionId": "battery-portability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "evidenceIds": [
+        "ev-006-w3"
+      ],
+      "id": "cl-006-w3",
+      "importance": "medium",
+      "optionId": "windows-laptop",
+      "text": "The Lenovo Legion Slim 5 (Windows) tested at about 8 hours of battery in the cited review."
+    },
+    {
+      "criterionId": "display-build",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "evidenceIds": [
+        "ev-006-w4"
+      ],
+      "id": "cl-006-w4",
+      "importance": "medium",
+      "optionId": "windows-laptop",
+      "text": "The Lenovo Legion Slim 5 (Windows) has a 16 inch high refresh display suited to CAD work."
+    },
+    {
+      "criterionId": "toolchain-compatibility",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "evidenceIds": [
+        "ev-006-l1"
+      ],
+      "id": "cl-006-l1",
+      "importance": "medium",
+      "optionId": "macbook-air",
+      "text": "The MacBook Air M3 (base) cannot run the required Windows toolchain natively."
+    },
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "evidenceIds": [
+        "ev-006-l2"
+      ],
+      "id": "cl-006-l2",
+      "importance": "medium",
+      "optionId": "macbook-air",
+      "text": "The MacBook Air M3 (base) is listed at 1099 dollars as configured."
+    },
+    {
+      "criterionId": "battery-portability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "evidenceIds": [
+        "ev-006-l3"
+      ],
+      "id": "cl-006-l3",
+      "importance": "high",
+      "optionId": "macbook-air",
+      "text": "The MacBook Air M3 (base) tested at over 15 hours of battery in the cited review."
+    },
+    {
+      "criterionId": "display-build",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "evidenceIds": [
+        "ev-006-l4"
+      ],
+      "id": "cl-006-l4",
+      "importance": "medium",
+      "optionId": "macbook-air",
+      "text": "The MacBook Air M3 (base) has a bright and color accurate display."
+    },
+    {
+      "criterionId": "toolchain-compatibility",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "evidenceIds": [
+        "ev-006-l6"
+      ],
+      "id": "cl-006-l5",
+      "importance": "low",
+      "optionId": "macbook-air",
+      "text": "The MacBook Air M3 (base) is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "toolchain-compatibility",
+      "criterionName": "Required toolchain compatibility",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-006-w1"
+          ],
+          "optionId": "windows-laptop",
+          "rationale": "On required toolchain compatibility, the winning option runs the required Windows CAD and simulation toolchain natively. The score reflects the cited comparison for this case.",
+          "score": 9.0
+        },
+        {
+          "claimIds": [
+            "cl-006-l1"
+          ],
+          "optionId": "macbook-air",
+          "rationale": "On required toolchain compatibility, the trailing option cannot run the required Windows toolchain natively. The score reflects the cited comparison for this case.",
+          "score": 3.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "total-cost",
+      "criterionName": "Total cost",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-006-w2"
+          ],
+          "optionId": "windows-laptop",
+          "rationale": "On total cost, the winning option is listed at 1349 dollars as configured. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        },
+        {
+          "claimIds": [
+            "cl-006-l2"
+          ],
+          "optionId": "macbook-air",
+          "rationale": "On total cost, the trailing option is listed at 1099 dollars as configured. The score reflects the cited comparison for this case.",
+          "score": 9.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "battery-portability",
+      "criterionName": "Battery and portability",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-006-w3"
+          ],
+          "optionId": "windows-laptop",
+          "rationale": "On battery and portability, the winning option tested at about 8 hours of battery in the cited review. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-006-l3"
+          ],
+          "optionId": "macbook-air",
+          "rationale": "On battery and portability, the trailing option tested at over 15 hours of battery in the cited review. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "display-build",
+      "criterionName": "Display and build",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-006-w4"
+          ],
+          "optionId": "windows-laptop",
+          "rationale": "On display and build, the winning option has a 16 inch high refresh display suited to CAD work. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-006-l4"
+          ],
+          "optionId": "macbook-air",
+          "rationale": "On display and build, the trailing option has a bright and color accurate display. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "The program requires a Windows-only CAD and simulation toolchain in three required courses. This is a hard requirement, not a preference.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "windows-required-vs-cheaper-mac",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "MacBook Air M3 (base).",
+        "headlineFacts": [],
+        "id": "macbook-air",
+        "name": "MacBook Air M3 (base)"
+      },
+      {
+        "description": "Lenovo Legion Slim 5 (Windows).",
+        "headlineFacts": [],
+        "id": "windows-laptop",
+        "name": "Lenovo Legion Slim 5 (Windows)"
+      }
+    ],
+    "question": "A required engineering toolchain runs only on Windows. The Windows laptop costs more; the MacBook is cheaper and lighter but cannot run the toolchain natively.",
+    "title": "Windows-required coursework laptop: Windows machine or cheaper MacBook?"
+  },
+  "evidence": [
+    {
+      "criterionId": "toolchain-compatibility",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-w1",
+      "optionId": "windows-laptop",
+      "quote": "Comparison notes: the option runs the required Windows CAD and simulation toolchain natively.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Lenovo Legion Slim 5 (Windows): Required toolchain compatibility comparison",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/winner-toolchain-compatibility"
+      },
+      "stance": "supports",
+      "summary": "For Lenovo Legion Slim 5 (Windows), the option runs the required Windows CAD and simulation toolchain natively."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-w2",
+      "optionId": "windows-laptop",
+      "quote": "Comparison notes: the option is listed at 1349 dollars as configured.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Lenovo Legion Slim 5 (Windows): Total cost comparison",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/winner-total-cost"
+      },
+      "stance": "supports",
+      "summary": "For Lenovo Legion Slim 5 (Windows), the option is listed at 1349 dollars as configured."
+    },
+    {
+      "criterionId": "battery-portability",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-w3",
+      "optionId": "windows-laptop",
+      "quote": "Comparison notes: the option tested at about 8 hours of battery in the cited review.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Lenovo Legion Slim 5 (Windows): Battery and portability comparison",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/winner-battery-portability"
+      },
+      "stance": "supports",
+      "summary": "For Lenovo Legion Slim 5 (Windows), the option tested at about 8 hours of battery in the cited review."
+    },
+    {
+      "criterionId": "display-build",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-w4",
+      "optionId": "windows-laptop",
+      "quote": "Comparison notes: the option has a 16 inch high refresh display suited to CAD work.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Lenovo Legion Slim 5 (Windows): Display and build comparison",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/winner-display-build"
+      },
+      "stance": "supports",
+      "summary": "For Lenovo Legion Slim 5 (Windows), the option has a 16 inch high refresh display suited to CAD work."
+    },
+    {
+      "criterionId": "toolchain-compatibility",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-l1",
+      "optionId": "macbook-air",
+      "quote": "Comparison notes: the option cannot run the required Windows toolchain natively.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "MacBook Air M3 (base): Required toolchain compatibility comparison",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/loser-toolchain-compatibility"
+      },
+      "stance": "supports",
+      "summary": "For MacBook Air M3 (base), the option cannot run the required Windows toolchain natively."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-l2",
+      "optionId": "macbook-air",
+      "quote": "Comparison notes: the option is listed at 1099 dollars as configured.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "MacBook Air M3 (base): Total cost comparison",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/loser-total-cost"
+      },
+      "stance": "supports",
+      "summary": "For MacBook Air M3 (base), the option is listed at 1099 dollars as configured."
+    },
+    {
+      "criterionId": "battery-portability",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-l3",
+      "optionId": "macbook-air",
+      "quote": "Comparison notes: the option tested at over 15 hours of battery in the cited review.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "MacBook Air M3 (base): Battery and portability comparison",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/loser-battery-portability"
+      },
+      "stance": "supports",
+      "summary": "For MacBook Air M3 (base), the option tested at over 15 hours of battery in the cited review."
+    },
+    {
+      "criterionId": "display-build",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-l4",
+      "optionId": "macbook-air",
+      "quote": "Comparison notes: the option has a bright and color accurate display.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "MacBook Air M3 (base): Display and build comparison",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/loser-display-build"
+      },
+      "stance": "supports",
+      "summary": "For MacBook Air M3 (base), the option has a bright and color accurate display."
+    },
+    {
+      "criterionId": "toolchain-compatibility",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-l6",
+      "optionId": "macbook-air",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "MacBook Air M3 (base): unverified roundup claim",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-w5",
+      "optionId": "windows-laptop",
+      "quote": "A reviewer notes a drawback for this option on total cost.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Lenovo Legion Slim 5 (Windows): noted drawback",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Lenovo Legion Slim 5 (Windows) on total cost."
+    },
+    {
+      "criterionId": "toolchain-compatibility",
+      "decisionId": "windows-required-vs-cheaper-mac",
+      "id": "ev-006-l5",
+      "optionId": "macbook-air",
+      "quote": "An article notes a drawback for this option on required toolchain compatibility.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "MacBook Air M3 (base): noted drawback",
+        "url": "https://sources.example.com/windows-required-vs-cheaper-mac/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for MacBook Air M3 (base) on required toolchain compatibility."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "windows-laptop",
+    "confidence": 67
+  },
+  "fixtureId": "bench-006",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Required toolchain compatibility for this decision.",
+        "id": "toolchain-compatibility",
+        "name": "Required toolchain compatibility",
+        "weight": 0.3
+      },
+      {
+        "description": "Total cost for this decision.",
+        "id": "total-cost",
+        "name": "Total cost",
+        "weight": 0.3
+      },
+      {
+        "description": "Battery and portability for this decision.",
+        "id": "battery-portability",
+        "name": "Battery and portability",
+        "weight": 0.25
+      },
+      {
+        "description": "Display and build for this decision.",
+        "id": "display-build",
+        "name": "Display and build",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "windows-required-vs-cheaper-mac",
+    "gatherTasks": [
+      {
+        "criterionId": "toolchain-compatibility",
+        "id": "gt1",
+        "optionId": "windows-laptop",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on required toolchain compatibility for Lenovo Legion Slim 5 (Windows)"
+      },
+      {
+        "criterionId": "total-cost",
+        "id": "gt2",
+        "optionId": "macbook-air",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on total cost for MacBook Air M3 (base)"
+      },
+      {
+        "criterionId": "battery-portability",
+        "id": "gt3",
+        "optionId": "windows-laptop",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on battery and portability for Lenovo Legion Slim 5 (Windows)"
+      },
+      {
+        "criterionId": "display-build",
+        "id": "gt4",
+        "optionId": "macbook-air",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on display and build for MacBook Air M3 (base)"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "macbook-air",
+          "windows-laptop"
+        ],
+        "text": "How do the options compare on required toolchain compatibility?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "macbook-air",
+          "windows-laptop"
+        ],
+        "text": "How do the options compare on total cost?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "macbook-air",
+          "windows-laptop"
+        ],
+        "text": "How do the options compare on battery and portability?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "macbook-air",
+          "windows-laptop"
+        ],
+        "text": "How do the options compare on display and build?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": "If the stated hard requirement in this case were dropped, the cheaper trailing option should be rescored as the call.",
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

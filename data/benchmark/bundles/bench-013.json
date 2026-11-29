@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "total-monthly-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "roommate-vs-solo",
+      "evidenceIds": [
+        "ev-013-w1"
+      ],
+      "id": "cl-013-w1",
+      "importance": "high",
+      "optionId": "roommate-apt",
+      "text": "The Two bedroom shared with a friend, near campus costs 780 dollars per month per person on the listing."
+    },
+    {
+      "criterionId": "commute",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "roommate-vs-solo",
+      "evidenceIds": [
+        "ev-013-w2"
+      ],
+      "id": "cl-013-w2",
+      "importance": "high",
+      "optionId": "roommate-apt",
+      "text": "The Two bedroom shared with a friend, near campus is a 10 minute walk to campus on map data."
+    },
+    {
+      "criterionId": "living-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "roommate-vs-solo",
+      "evidenceIds": [
+        "ev-013-w3"
+      ],
+      "id": "cl-013-w3",
+      "importance": "medium",
+      "optionId": "roommate-apt",
+      "text": "The Two bedroom shared with a friend, near campus shares the unit with a known friend with aligned habits."
+    },
+    {
+      "criterionId": "lease-terms",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "roommate-vs-solo",
+      "evidenceIds": [
+        "ev-013-w4"
+      ],
+      "id": "cl-013-w4",
+      "importance": "medium",
+      "optionId": "roommate-apt",
+      "text": "The Two bedroom shared with a friend, near campus offers a 12 month lease with sublet approval."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "roommate-vs-solo",
+      "evidenceIds": [
+        "ev-013-l1"
+      ],
+      "id": "cl-013-l1",
+      "importance": "medium",
+      "optionId": "solo-studio",
+      "text": "The Solo studio, farther from campus costs 1250 dollars per month on the listing."
+    },
+    {
+      "criterionId": "commute",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "roommate-vs-solo",
+      "evidenceIds": [
+        "ev-013-l2"
+      ],
+      "id": "cl-013-l2",
+      "importance": "medium",
+      "optionId": "solo-studio",
+      "text": "The Solo studio, farther from campus is a 30 minute transit trip to campus."
+    },
+    {
+      "criterionId": "living-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "roommate-vs-solo",
+      "evidenceIds": [
+        "ev-013-l3"
+      ],
+      "id": "cl-013-l3",
+      "importance": "high",
+      "optionId": "solo-studio",
+      "text": "The Solo studio, farther from campus offers full privacy and quiet."
+    },
+    {
+      "criterionId": "lease-terms",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "roommate-vs-solo",
+      "evidenceIds": [
+        "ev-013-l4"
+      ],
+      "id": "cl-013-l4",
+      "importance": "medium",
+      "optionId": "solo-studio",
+      "text": "The Solo studio, farther from campus offers a 12 month lease without subletting."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "roommate-vs-solo",
+      "evidenceIds": [
+        "ev-013-l6"
+      ],
+      "id": "cl-013-l5",
+      "importance": "low",
+      "optionId": "solo-studio",
+      "text": "The Solo studio, farther from campus is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "total-monthly-cost",
+      "criterionName": "Total monthly cost",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-013-w1"
+          ],
+          "optionId": "roommate-apt",
+          "rationale": "On total monthly cost, the winning option costs 780 dollars per month per person on the listing. The score reflects the cited comparison for this case.",
+          "score": 9.0
+        },
+        {
+          "claimIds": [
+            "cl-013-l1"
+          ],
+          "optionId": "solo-studio",
+          "rationale": "On total monthly cost, the trailing option costs 1250 dollars per month on the listing. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "commute",
+      "criterionName": "Commute",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-013-w2"
+          ],
+          "optionId": "roommate-apt",
+          "rationale": "On commute, the winning option is a 10 minute walk to campus on map data. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-013-l2"
+          ],
+          "optionId": "solo-studio",
+          "rationale": "On commute, the trailing option is a 30 minute transit trip to campus. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "living-fit",
+      "criterionName": "Living fit",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-013-w3"
+          ],
+          "optionId": "roommate-apt",
+          "rationale": "On living fit, the winning option shares the unit with a known friend with aligned habits. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-013-l3"
+          ],
+          "optionId": "solo-studio",
+          "rationale": "On living fit, the trailing option offers full privacy and quiet. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "lease-terms",
+      "criterionName": "Lease terms",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-013-w4"
+          ],
+          "optionId": "roommate-apt",
+          "rationale": "On lease terms, the winning option offers a 12 month lease with sublet approval. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-013-l4"
+          ],
+          "optionId": "solo-studio",
+          "rationale": "On lease terms, the trailing option offers a 12 month lease without subletting. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "The roommate is a known friend with aligned habits. Budget matters because hours for part time work are limited.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "roommate-vs-solo",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Two bedroom shared with a friend, near campus.",
+        "headlineFacts": [],
+        "id": "roommate-apt",
+        "name": "Two bedroom shared with a friend, near campus"
+      },
+      {
+        "description": "Solo studio, farther from campus.",
+        "headlineFacts": [],
+        "id": "solo-studio",
+        "name": "Solo studio, farther from campus"
+      }
+    ],
+    "question": "A senior chooses between a two bedroom shared with a known roommate near campus and a solo studio farther away at higher total cost.",
+    "title": "Roommate apartment or solo studio for senior year?"
+  },
+  "evidence": [
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-w1",
+      "optionId": "roommate-apt",
+      "quote": "Comparison notes: the option costs 780 dollars per month per person on the listing.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Two bedroom shared with a friend, near campus: Total monthly cost comparison",
+        "url": "https://sources.example.com/roommate-vs-solo/winner-total-monthly-cost"
+      },
+      "stance": "supports",
+      "summary": "For Two bedroom shared with a friend, near campus, the option costs 780 dollars per month per person on the listing."
+    },
+    {
+      "criterionId": "commute",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-w2",
+      "optionId": "roommate-apt",
+      "quote": "Comparison notes: the option is a 10 minute walk to campus on map data.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Two bedroom shared with a friend, near campus: Commute comparison",
+        "url": "https://sources.example.com/roommate-vs-solo/winner-commute"
+      },
+      "stance": "supports",
+      "summary": "For Two bedroom shared with a friend, near campus, the option is a 10 minute walk to campus on map data."
+    },
+    {
+      "criterionId": "living-fit",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-w3",
+      "optionId": "roommate-apt",
+      "quote": "Comparison notes: the option shares the unit with a known friend with aligned habits.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Two bedroom shared with a friend, near campus: Living fit comparison",
+        "url": "https://sources.example.com/roommate-vs-solo/winner-living-fit"
+      },
+      "stance": "supports",
+      "summary": "For Two bedroom shared with a friend, near campus, the option shares the unit with a known friend with aligned habits."
+    },
+    {
+      "criterionId": "lease-terms",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-w4",
+      "optionId": "roommate-apt",
+      "quote": "Comparison notes: the option offers a 12 month lease with sublet approval.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Two bedroom shared with a friend, near campus: Lease terms comparison",
+        "url": "https://sources.example.com/roommate-vs-solo/winner-lease-terms"
+      },
+      "stance": "supports",
+      "summary": "For Two bedroom shared with a friend, near campus, the option offers a 12 month lease with sublet approval."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-l1",
+      "optionId": "solo-studio",
+      "quote": "Comparison notes: the option costs 1250 dollars per month on the listing.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Solo studio, farther from campus: Total monthly cost comparison",
+        "url": "https://sources.example.com/roommate-vs-solo/loser-total-monthly-cost"
+      },
+      "stance": "supports",
+      "summary": "For Solo studio, farther from campus, the option costs 1250 dollars per month on the listing."
+    },
+    {
+      "criterionId": "commute",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-l2",
+      "optionId": "solo-studio",
+      "quote": "Comparison notes: the option is a 30 minute transit trip to campus.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Solo studio, farther from campus: Commute comparison",
+        "url": "https://sources.example.com/roommate-vs-solo/loser-commute"
+      },
+      "stance": "supports",
+      "summary": "For Solo studio, farther from campus, the option is a 30 minute transit trip to campus."
+    },
+    {
+      "criterionId": "living-fit",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-l3",
+      "optionId": "solo-studio",
+      "quote": "Comparison notes: the option offers full privacy and quiet.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Solo studio, farther from campus: Living fit comparison",
+        "url": "https://sources.example.com/roommate-vs-solo/loser-living-fit"
+      },
+      "stance": "supports",
+      "summary": "For Solo studio, farther from campus, the option offers full privacy and quiet."
+    },
+    {
+      "criterionId": "lease-terms",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-l4",
+      "optionId": "solo-studio",
+      "quote": "Comparison notes: the option offers a 12 month lease without subletting.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Solo studio, farther from campus: Lease terms comparison",
+        "url": "https://sources.example.com/roommate-vs-solo/loser-lease-terms"
+      },
+      "stance": "supports",
+      "summary": "For Solo studio, farther from campus, the option offers a 12 month lease without subletting."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-l6",
+      "optionId": "solo-studio",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Solo studio, farther from campus: unverified roundup claim",
+        "url": "https://sources.example.com/roommate-vs-solo/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "commute",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-w5",
+      "optionId": "roommate-apt",
+      "quote": "A reviewer notes a drawback for this option on commute.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Two bedroom shared with a friend, near campus: noted drawback",
+        "url": "https://sources.example.com/roommate-vs-solo/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Two bedroom shared with a friend, near campus on commute."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "roommate-vs-solo",
+      "id": "ev-013-l5",
+      "optionId": "solo-studio",
+      "quote": "An article notes a drawback for this option on total monthly cost.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Solo studio, farther from campus: noted drawback",
+        "url": "https://sources.example.com/roommate-vs-solo/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Solo studio, farther from campus on total monthly cost."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "roommate-apt",
+    "confidence": 70
+  },
+  "fixtureId": "bench-013",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Total monthly cost for this decision.",
+        "id": "total-monthly-cost",
+        "name": "Total monthly cost",
+        "weight": 0.3
+      },
+      {
+        "description": "Commute for this decision.",
+        "id": "commute",
+        "name": "Commute",
+        "weight": 0.3
+      },
+      {
+        "description": "Living fit for this decision.",
+        "id": "living-fit",
+        "name": "Living fit",
+        "weight": 0.25
+      },
+      {
+        "description": "Lease terms for this decision.",
+        "id": "lease-terms",
+        "name": "Lease terms",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "roommate-vs-solo",
+    "gatherTasks": [
+      {
+        "criterionId": "total-monthly-cost",
+        "id": "gt1",
+        "optionId": "roommate-apt",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on total monthly cost for Two bedroom shared with a friend, near campus"
+      },
+      {
+        "criterionId": "commute",
+        "id": "gt2",
+        "optionId": "solo-studio",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on commute for Solo studio, farther from campus"
+      },
+      {
+        "criterionId": "living-fit",
+        "id": "gt3",
+        "optionId": "roommate-apt",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on living fit for Two bedroom shared with a friend, near campus"
+      },
+      {
+        "criterionId": "lease-terms",
+        "id": "gt4",
+        "optionId": "solo-studio",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on lease terms for Solo studio, farther from campus"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "roommate-apt",
+          "solo-studio"
+        ],
+        "text": "How do the options compare on total monthly cost?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "roommate-apt",
+          "solo-studio"
+        ],
+        "text": "How do the options compare on commute?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "roommate-apt",
+          "solo-studio"
+        ],
+        "text": "How do the options compare on living fit?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "roommate-apt",
+          "solo-studio"
+        ],
+        "text": "How do the options compare on lease terms?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

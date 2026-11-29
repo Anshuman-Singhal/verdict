@@ -1,0 +1,548 @@
+{
+  "claims": [
+    {
+      "criterionId": "render-performance",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "creator-laptop-clear-win",
+      "evidenceIds": [
+        "ev-007-w1"
+      ],
+      "id": "cl-007-w1",
+      "importance": "high",
+      "optionId": "creator-laptop",
+      "text": "The ASUS ProArt Studiobook (creator configuration) renders the cited 4K timeline in about half the ultrabook time."
+    },
+    {
+      "criterionId": "display-accuracy",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "creator-laptop-clear-win",
+      "evidenceIds": [
+        "ev-007-w2"
+      ],
+      "id": "cl-007-w2",
+      "importance": "high",
+      "optionId": "creator-laptop",
+      "text": "The ASUS ProArt Studiobook (creator configuration) ships with a factory calibrated OLED panel covering full DCI-P3."
+    },
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "creator-laptop-clear-win",
+      "evidenceIds": [
+        "ev-007-w3"
+      ],
+      "id": "cl-007-w3",
+      "importance": "medium",
+      "optionId": "creator-laptop",
+      "text": "The ASUS ProArt Studiobook (creator configuration) is listed at 1599 dollars as configured."
+    },
+    {
+      "criterionId": "portability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "creator-laptop-clear-win",
+      "evidenceIds": [
+        "ev-007-w4"
+      ],
+      "id": "cl-007-w4",
+      "importance": "medium",
+      "optionId": "creator-laptop",
+      "text": "The ASUS ProArt Studiobook (creator configuration) weighs about 4.6 pounds."
+    },
+    {
+      "criterionId": "render-performance",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "creator-laptop-clear-win",
+      "evidenceIds": [
+        "ev-007-l1"
+      ],
+      "id": "cl-007-l1",
+      "importance": "medium",
+      "optionId": "ultrabook",
+      "text": "The LG gram 16 (general configuration) renders the cited 4K timeline at about twice the creator laptop time."
+    },
+    {
+      "criterionId": "display-accuracy",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "creator-laptop-clear-win",
+      "evidenceIds": [
+        "ev-007-l2"
+      ],
+      "id": "cl-007-l2",
+      "importance": "medium",
+      "optionId": "ultrabook",
+      "text": "The LG gram 16 (general configuration) uses a good IPS panel with partial DCI-P3 coverage."
+    },
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "creator-laptop-clear-win",
+      "evidenceIds": [
+        "ev-007-l3"
+      ],
+      "id": "cl-007-l3",
+      "importance": "high",
+      "optionId": "ultrabook",
+      "text": "The LG gram 16 (general configuration) is listed at 1299 dollars as configured."
+    },
+    {
+      "criterionId": "portability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "creator-laptop-clear-win",
+      "evidenceIds": [
+        "ev-007-l4"
+      ],
+      "id": "cl-007-l4",
+      "importance": "medium",
+      "optionId": "ultrabook",
+      "text": "The LG gram 16 (general configuration) weighs about 2.6 pounds."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "render-performance",
+      "criterionName": "Render performance",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-007-w1"
+          ],
+          "optionId": "creator-laptop",
+          "rationale": "On render performance, the winning option renders the cited 4K timeline in about half the ultrabook time. The score reflects the cited comparison for this case.",
+          "score": 9.0
+        },
+        {
+          "claimIds": [
+            "cl-007-l1"
+          ],
+          "optionId": "ultrabook",
+          "rationale": "On render performance, the trailing option renders the cited 4K timeline at about twice the creator laptop time. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "display-accuracy",
+      "criterionName": "Display accuracy",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-007-w2"
+          ],
+          "optionId": "creator-laptop",
+          "rationale": "On display accuracy, the winning option ships with a factory calibrated OLED panel covering full DCI-P3. The score reflects the cited comparison for this case.",
+          "score": 9.0
+        },
+        {
+          "claimIds": [
+            "cl-007-l2"
+          ],
+          "optionId": "ultrabook",
+          "rationale": "On display accuracy, the trailing option uses a good IPS panel with partial DCI-P3 coverage. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "total-cost",
+      "criterionName": "Total cost",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-007-w3"
+          ],
+          "optionId": "creator-laptop",
+          "rationale": "On total cost, the winning option is listed at 1599 dollars as configured. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-007-l3"
+          ],
+          "optionId": "ultrabook",
+          "rationale": "On total cost, the trailing option is listed at 1299 dollars as configured. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "portability",
+      "criterionName": "Portability",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-007-w4"
+          ],
+          "optionId": "creator-laptop",
+          "rationale": "On portability, the winning option weighs about 4.6 pounds. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-007-l4"
+          ],
+          "optionId": "ultrabook",
+          "rationale": "On portability, the trailing option weighs about 2.6 pounds. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "The student edits client video weekly and is paid per project, so render time and color accuracy dominate.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "creator-laptop-clear-win",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "ASUS ProArt Studiobook (creator configuration).",
+        "headlineFacts": [],
+        "id": "creator-laptop",
+        "name": "ASUS ProArt Studiobook (creator configuration)"
+      },
+      {
+        "description": "LG gram 16 (general configuration).",
+        "headlineFacts": [],
+        "id": "ultrabook",
+        "name": "LG gram 16 (general configuration)"
+      }
+    ],
+    "question": "A student editing 4K video weekly chooses between a creator laptop with a color accurate OLED and a discrete GPU, and a general purpose ultrabook.",
+    "title": "Creator laptop for video work: which machine for a student editor?"
+  },
+  "evidence": [
+    {
+      "criterionId": "render-performance",
+      "decisionId": "creator-laptop-clear-win",
+      "id": "ev-007-w1",
+      "optionId": "creator-laptop",
+      "quote": "Comparison notes: the option renders the cited 4K timeline in about half the ultrabook time.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "ASUS ProArt Studiobook (creator configuration): Render performance comparison",
+        "url": "https://sources.example.com/creator-laptop-clear-win/winner-render-performance"
+      },
+      "stance": "supports",
+      "summary": "For ASUS ProArt Studiobook (creator configuration), the option renders the cited 4K timeline in about half the ultrabook time."
+    },
+    {
+      "criterionId": "display-accuracy",
+      "decisionId": "creator-laptop-clear-win",
+      "id": "ev-007-w2",
+      "optionId": "creator-laptop",
+      "quote": "Comparison notes: the option ships with a factory calibrated OLED panel covering full DCI-P3.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "ASUS ProArt Studiobook (creator configuration): Display accuracy comparison",
+        "url": "https://sources.example.com/creator-laptop-clear-win/winner-display-accuracy"
+      },
+      "stance": "supports",
+      "summary": "For ASUS ProArt Studiobook (creator configuration), the option ships with a factory calibrated OLED panel covering full DCI-P3."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "creator-laptop-clear-win",
+      "id": "ev-007-w3",
+      "optionId": "creator-laptop",
+      "quote": "Comparison notes: the option is listed at 1599 dollars as configured.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "ASUS ProArt Studiobook (creator configuration): Total cost comparison",
+        "url": "https://sources.example.com/creator-laptop-clear-win/winner-total-cost"
+      },
+      "stance": "supports",
+      "summary": "For ASUS ProArt Studiobook (creator configuration), the option is listed at 1599 dollars as configured."
+    },
+    {
+      "criterionId": "portability",
+      "decisionId": "creator-laptop-clear-win",
+      "id": "ev-007-w4",
+      "optionId": "creator-laptop",
+      "quote": "Comparison notes: the option weighs about 4.6 pounds.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "ASUS ProArt Studiobook (creator configuration): Portability comparison",
+        "url": "https://sources.example.com/creator-laptop-clear-win/winner-portability"
+      },
+      "stance": "supports",
+      "summary": "For ASUS ProArt Studiobook (creator configuration), the option weighs about 4.6 pounds."
+    },
+    {
+      "criterionId": "render-performance",
+      "decisionId": "creator-laptop-clear-win",
+      "id": "ev-007-l1",
+      "optionId": "ultrabook",
+      "quote": "Comparison notes: the option renders the cited 4K timeline at about twice the creator laptop time.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "LG gram 16 (general configuration): Render performance comparison",
+        "url": "https://sources.example.com/creator-laptop-clear-win/loser-render-performance"
+      },
+      "stance": "supports",
+      "summary": "For LG gram 16 (general configuration), the option renders the cited 4K timeline at about twice the creator laptop time."
+    },
+    {
+      "criterionId": "display-accuracy",
+      "decisionId": "creator-laptop-clear-win",
+      "id": "ev-007-l2",
+      "optionId": "ultrabook",
+      "quote": "Comparison notes: the option uses a good IPS panel with partial DCI-P3 coverage.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "LG gram 16 (general configuration): Display accuracy comparison",
+        "url": "https://sources.example.com/creator-laptop-clear-win/loser-display-accuracy"
+      },
+      "stance": "supports",
+      "summary": "For LG gram 16 (general configuration), the option uses a good IPS panel with partial DCI-P3 coverage."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "creator-laptop-clear-win",
+      "id": "ev-007-l3",
+      "optionId": "ultrabook",
+      "quote": "Comparison notes: the option is listed at 1299 dollars as configured.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "LG gram 16 (general configuration): Total cost comparison",
+        "url": "https://sources.example.com/creator-laptop-clear-win/loser-total-cost"
+      },
+      "stance": "supports",
+      "summary": "For LG gram 16 (general configuration), the option is listed at 1299 dollars as configured."
+    },
+    {
+      "criterionId": "portability",
+      "decisionId": "creator-laptop-clear-win",
+      "id": "ev-007-l4",
+      "optionId": "ultrabook",
+      "quote": "Comparison notes: the option weighs about 2.6 pounds.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "LG gram 16 (general configuration): Portability comparison",
+        "url": "https://sources.example.com/creator-laptop-clear-win/loser-portability"
+      },
+      "stance": "supports",
+      "summary": "For LG gram 16 (general configuration), the option weighs about 2.6 pounds."
+    },
+    {
+      "criterionId": "display-accuracy",
+      "decisionId": "creator-laptop-clear-win",
+      "id": "ev-007-w5",
+      "optionId": "creator-laptop",
+      "quote": "A reviewer notes a drawback for this option on display accuracy.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "ASUS ProArt Studiobook (creator configuration): noted drawback",
+        "url": "https://sources.example.com/creator-laptop-clear-win/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for ASUS ProArt Studiobook (creator configuration) on display accuracy."
+    },
+    {
+      "criterionId": "render-performance",
+      "decisionId": "creator-laptop-clear-win",
+      "id": "ev-007-l5",
+      "optionId": "ultrabook",
+      "quote": "An article notes a drawback for this option on render performance.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "LG gram 16 (general configuration): noted drawback",
+        "url": "https://sources.example.com/creator-laptop-clear-win/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for LG gram 16 (general configuration) on render performance."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "creator-laptop",
+    "confidence": 76
+  },
+  "fixtureId": "bench-007",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Render performance for this decision.",
+        "id": "render-performance",
+        "name": "Render performance",
+        "weight": 0.3
+      },
+      {
+        "description": "Display accuracy for this decision.",
+        "id": "display-accuracy",
+        "name": "Display accuracy",
+        "weight": 0.3
+      },
+      {
+        "description": "Total cost for this decision.",
+        "id": "total-cost",
+        "name": "Total cost",
+        "weight": 0.25
+      },
+      {
+        "description": "Portability for this decision.",
+        "id": "portability",
+        "name": "Portability",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "creator-laptop-clear-win",
+    "gatherTasks": [
+      {
+        "criterionId": "render-performance",
+        "id": "gt1",
+        "optionId": "creator-laptop",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on render performance for ASUS ProArt Studiobook (creator configuration)"
+      },
+      {
+        "criterionId": "display-accuracy",
+        "id": "gt2",
+        "optionId": "ultrabook",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on display accuracy for LG gram 16 (general configuration)"
+      },
+      {
+        "criterionId": "total-cost",
+        "id": "gt3",
+        "optionId": "creator-laptop",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on total cost for ASUS ProArt Studiobook (creator configuration)"
+      },
+      {
+        "criterionId": "portability",
+        "id": "gt4",
+        "optionId": "ultrabook",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on portability for LG gram 16 (general configuration)"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "creator-laptop",
+          "ultrabook"
+        ],
+        "text": "How do the options compare on render performance?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "creator-laptop",
+          "ultrabook"
+        ],
+        "text": "How do the options compare on display accuracy?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "creator-laptop",
+          "ultrabook"
+        ],
+        "text": "How do the options compare on total cost?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "creator-laptop",
+          "ultrabook"
+        ],
+        "text": "How do the options compare on portability?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

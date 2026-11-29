@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "total-monthly-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "evidenceIds": [
+        "ev-016-w1"
+      ],
+      "id": "cl-016-w1",
+      "importance": "high",
+      "optionId": "downtown-apt",
+      "text": "The Downtown apartment, walk to office totals about 1520 dollars per month including utilities."
+    },
+    {
+      "criterionId": "commute",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "evidenceIds": [
+        "ev-016-w2"
+      ],
+      "id": "cl-016-w2",
+      "importance": "high",
+      "optionId": "downtown-apt",
+      "text": "The Downtown apartment, walk to office is a 10 minute walk to the office."
+    },
+    {
+      "criterionId": "space-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "evidenceIds": [
+        "ev-016-w3"
+      ],
+      "id": "cl-016-w3",
+      "importance": "medium",
+      "optionId": "downtown-apt",
+      "text": "The Downtown apartment, walk to office is a compact one bedroom in a newer tower."
+    },
+    {
+      "criterionId": "neighborhood",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "evidenceIds": [
+        "ev-016-w4"
+      ],
+      "id": "cl-016-w4",
+      "importance": "medium",
+      "optionId": "downtown-apt",
+      "text": "The Downtown apartment, walk to office sits in a busy downtown with nightlife nearby."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "evidenceIds": [
+        "ev-016-l1"
+      ],
+      "id": "cl-016-l1",
+      "importance": "medium",
+      "optionId": "suburb-apt",
+      "text": "The Suburb apartment, more space totals about 1480 dollars per month including a transit pass."
+    },
+    {
+      "criterionId": "commute",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "evidenceIds": [
+        "ev-016-l2"
+      ],
+      "id": "cl-016-l2",
+      "importance": "medium",
+      "optionId": "suburb-apt",
+      "text": "The Suburb apartment, more space is a 35 minute train ride to the office."
+    },
+    {
+      "criterionId": "space-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "evidenceIds": [
+        "ev-016-l3"
+      ],
+      "id": "cl-016-l3",
+      "importance": "high",
+      "optionId": "suburb-apt",
+      "text": "The Suburb apartment, more space is a larger one bedroom with a spare room corner."
+    },
+    {
+      "criterionId": "neighborhood",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "evidenceIds": [
+        "ev-016-l4"
+      ],
+      "id": "cl-016-l4",
+      "importance": "medium",
+      "optionId": "suburb-apt",
+      "text": "The Suburb apartment, more space sits in a quiet suburb with parks nearby."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "evidenceIds": [
+        "ev-016-l6"
+      ],
+      "id": "cl-016-l5",
+      "importance": "low",
+      "optionId": "suburb-apt",
+      "text": "The Suburb apartment, more space is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "total-monthly-cost",
+      "criterionName": "Total monthly cost",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-016-w1"
+          ],
+          "optionId": "downtown-apt",
+          "rationale": "On total monthly cost, the winning option totals about 1520 dollars per month including utilities. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-016-l1"
+          ],
+          "optionId": "suburb-apt",
+          "rationale": "On total monthly cost, the trailing option totals about 1480 dollars per month including a transit pass. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "commute",
+      "criterionName": "Commute",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-016-w2"
+          ],
+          "optionId": "downtown-apt",
+          "rationale": "On commute, the winning option is a 10 minute walk to the office. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-016-l2"
+          ],
+          "optionId": "suburb-apt",
+          "rationale": "On commute, the trailing option is a 35 minute train ride to the office. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "space-quality",
+      "criterionName": "Space and quality",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-016-w3"
+          ],
+          "optionId": "downtown-apt",
+          "rationale": "On space and quality, the winning option is a compact one bedroom in a newer tower. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-016-l3"
+          ],
+          "optionId": "suburb-apt",
+          "rationale": "On space and quality, the trailing option is a larger one bedroom with a spare room corner. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "neighborhood",
+      "criterionName": "Neighborhood fit",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-016-w4"
+          ],
+          "optionId": "downtown-apt",
+          "rationale": "On neighborhood fit, the winning option sits in a busy downtown with nightlife nearby. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        },
+        {
+          "claimIds": [
+            "cl-016-l4"
+          ],
+          "optionId": "suburb-apt",
+          "rationale": "On neighborhood fit, the trailing option sits in a quiet suburb with parks nearby. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "The graduate works hybrid three days a week and values both space and a short commute; total costs are within 40 dollars a month.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "downtown-vs-suburb-near-tie",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Downtown apartment, walk to office.",
+        "headlineFacts": [],
+        "id": "downtown-apt",
+        "name": "Downtown apartment, walk to office"
+      },
+      {
+        "description": "Suburb apartment, more space.",
+        "headlineFacts": [],
+        "id": "suburb-apt",
+        "name": "Suburb apartment, more space"
+      }
+    ],
+    "question": "A new graduate chooses between a downtown apartment near the office and a suburb apartment with more space, at similar total monthly cost after transit.",
+    "title": "Downtown or suburb apartment for a first job: a near tie."
+  },
+  "evidence": [
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-w1",
+      "optionId": "downtown-apt",
+      "quote": "Comparison notes: the option totals about 1520 dollars per month including utilities.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Downtown apartment, walk to office: Total monthly cost comparison",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/winner-total-monthly-cost"
+      },
+      "stance": "supports",
+      "summary": "For Downtown apartment, walk to office, the option totals about 1520 dollars per month including utilities."
+    },
+    {
+      "criterionId": "commute",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-w2",
+      "optionId": "downtown-apt",
+      "quote": "Comparison notes: the option is a 10 minute walk to the office.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Downtown apartment, walk to office: Commute comparison",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/winner-commute"
+      },
+      "stance": "supports",
+      "summary": "For Downtown apartment, walk to office, the option is a 10 minute walk to the office."
+    },
+    {
+      "criterionId": "space-quality",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-w3",
+      "optionId": "downtown-apt",
+      "quote": "Comparison notes: the option is a compact one bedroom in a newer tower.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Downtown apartment, walk to office: Space and quality comparison",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/winner-space-quality"
+      },
+      "stance": "supports",
+      "summary": "For Downtown apartment, walk to office, the option is a compact one bedroom in a newer tower."
+    },
+    {
+      "criterionId": "neighborhood",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-w4",
+      "optionId": "downtown-apt",
+      "quote": "Comparison notes: the option sits in a busy downtown with nightlife nearby.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Downtown apartment, walk to office: Neighborhood fit comparison",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/winner-neighborhood"
+      },
+      "stance": "supports",
+      "summary": "For Downtown apartment, walk to office, the option sits in a busy downtown with nightlife nearby."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-l1",
+      "optionId": "suburb-apt",
+      "quote": "Comparison notes: the option totals about 1480 dollars per month including a transit pass.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Suburb apartment, more space: Total monthly cost comparison",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/loser-total-monthly-cost"
+      },
+      "stance": "supports",
+      "summary": "For Suburb apartment, more space, the option totals about 1480 dollars per month including a transit pass."
+    },
+    {
+      "criterionId": "commute",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-l2",
+      "optionId": "suburb-apt",
+      "quote": "Comparison notes: the option is a 35 minute train ride to the office.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Suburb apartment, more space: Commute comparison",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/loser-commute"
+      },
+      "stance": "supports",
+      "summary": "For Suburb apartment, more space, the option is a 35 minute train ride to the office."
+    },
+    {
+      "criterionId": "space-quality",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-l3",
+      "optionId": "suburb-apt",
+      "quote": "Comparison notes: the option is a larger one bedroom with a spare room corner.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Suburb apartment, more space: Space and quality comparison",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/loser-space-quality"
+      },
+      "stance": "supports",
+      "summary": "For Suburb apartment, more space, the option is a larger one bedroom with a spare room corner."
+    },
+    {
+      "criterionId": "neighborhood",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-l4",
+      "optionId": "suburb-apt",
+      "quote": "Comparison notes: the option sits in a quiet suburb with parks nearby.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Suburb apartment, more space: Neighborhood fit comparison",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/loser-neighborhood"
+      },
+      "stance": "supports",
+      "summary": "For Suburb apartment, more space, the option sits in a quiet suburb with parks nearby."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-l6",
+      "optionId": "suburb-apt",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Suburb apartment, more space: unverified roundup claim",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "commute",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-w5",
+      "optionId": "downtown-apt",
+      "quote": "A reviewer notes a drawback for this option on commute.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Downtown apartment, walk to office: noted drawback",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Downtown apartment, walk to office on commute."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "downtown-vs-suburb-near-tie",
+      "id": "ev-016-l5",
+      "optionId": "suburb-apt",
+      "quote": "An article notes a drawback for this option on total monthly cost.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Suburb apartment, more space: noted drawback",
+        "url": "https://sources.example.com/downtown-vs-suburb-near-tie/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Suburb apartment, more space on total monthly cost."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "downtown-apt",
+    "confidence": 54
+  },
+  "fixtureId": "bench-016",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Total monthly cost for this decision.",
+        "id": "total-monthly-cost",
+        "name": "Total monthly cost",
+        "weight": 0.3
+      },
+      {
+        "description": "Commute for this decision.",
+        "id": "commute",
+        "name": "Commute",
+        "weight": 0.3
+      },
+      {
+        "description": "Space and quality for this decision.",
+        "id": "space-quality",
+        "name": "Space and quality",
+        "weight": 0.25
+      },
+      {
+        "description": "Neighborhood fit for this decision.",
+        "id": "neighborhood",
+        "name": "Neighborhood fit",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "downtown-vs-suburb-near-tie",
+    "gatherTasks": [
+      {
+        "criterionId": "total-monthly-cost",
+        "id": "gt1",
+        "optionId": "downtown-apt",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on total monthly cost for Downtown apartment, walk to office"
+      },
+      {
+        "criterionId": "commute",
+        "id": "gt2",
+        "optionId": "suburb-apt",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on commute for Suburb apartment, more space"
+      },
+      {
+        "criterionId": "space-quality",
+        "id": "gt3",
+        "optionId": "downtown-apt",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on space and quality for Downtown apartment, walk to office"
+      },
+      {
+        "criterionId": "neighborhood",
+        "id": "gt4",
+        "optionId": "suburb-apt",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on neighborhood fit for Suburb apartment, more space"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "downtown-apt",
+          "suburb-apt"
+        ],
+        "text": "How do the options compare on total monthly cost?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "downtown-apt",
+          "suburb-apt"
+        ],
+        "text": "How do the options compare on commute?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "downtown-apt",
+          "suburb-apt"
+        ],
+        "text": "How do the options compare on space and quality?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "downtown-apt",
+          "suburb-apt"
+        ],
+        "text": "How do the options compare on neighborhood fit?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

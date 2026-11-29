@@ -1,0 +1,14 @@
+{
+  "description": "Verdict: an AI research analyst for everyday decisions. Multi-agent pipeline with cited evidence, a critic step, a deterministic confidence rubric, and a fixture-based benchmark.",
+  "engines": {
+    "node": ">=18"
+  },
+  "name": "verdict",
+  "private": true,
+  "scripts": {
+    "eval": "node eval/run-benchmark.js",
+    "start": "node server/server.js",
+    "test": "node --test tests/**/*.test.js"
+  },
+  "version": "1.0.0"
+}

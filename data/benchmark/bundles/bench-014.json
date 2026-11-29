@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "total-cost-of-term",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "short-vs-long-lease",
+      "evidenceIds": [
+        "ev-014-w1"
+      ],
+      "id": "cl-014-w1",
+      "importance": "high",
+      "optionId": "short-lease",
+      "text": "The Nine month lease, higher monthly rent costs less in total over the nine months actually needed."
+    },
+    {
+      "criterionId": "flexibility",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "short-vs-long-lease",
+      "evidenceIds": [
+        "ev-014-w2"
+      ],
+      "id": "cl-014-w2",
+      "importance": "high",
+      "optionId": "short-lease",
+      "text": "The Nine month lease, higher monthly rent ends in June with no exit fee."
+    },
+    {
+      "criterionId": "commute",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "short-vs-long-lease",
+      "evidenceIds": [
+        "ev-014-w3"
+      ],
+      "id": "cl-014-w3",
+      "importance": "medium",
+      "optionId": "short-lease",
+      "text": "The Nine month lease, higher monthly rent is a 15 minute walk to campus."
+    },
+    {
+      "criterionId": "building-quality",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "short-vs-long-lease",
+      "evidenceIds": [
+        "ev-014-w4"
+      ],
+      "id": "cl-014-w4",
+      "importance": "medium",
+      "optionId": "short-lease",
+      "text": "The Nine month lease, higher monthly rent is in an older building with basic amenities."
+    },
+    {
+      "criterionId": "total-cost-of-term",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "short-vs-long-lease",
+      "evidenceIds": [
+        "ev-014-l1"
+      ],
+      "id": "cl-014-l1",
+      "importance": "medium",
+      "optionId": "long-lease",
+      "text": "The Twelve month lease, lower monthly rent costs more in total once the unused summer months are counted."
+    },
+    {
+      "criterionId": "flexibility",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "short-vs-long-lease",
+      "evidenceIds": [
+        "ev-014-l2"
+      ],
+      "id": "cl-014-l2",
+      "importance": "medium",
+      "optionId": "long-lease",
+      "text": "The Twelve month lease, lower monthly rent prohibits subletting, so the summer months are sunk cost."
+    },
+    {
+      "criterionId": "commute",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "short-vs-long-lease",
+      "evidenceIds": [
+        "ev-014-l3"
+      ],
+      "id": "cl-014-l3",
+      "importance": "high",
+      "optionId": "long-lease",
+      "text": "The Twelve month lease, lower monthly rent is a 12 minute walk to campus."
+    },
+    {
+      "criterionId": "building-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "short-vs-long-lease",
+      "evidenceIds": [
+        "ev-014-l4"
+      ],
+      "id": "cl-014-l4",
+      "importance": "medium",
+      "optionId": "long-lease",
+      "text": "The Twelve month lease, lower monthly rent is in a newer building with a gym."
+    },
+    {
+      "criterionId": "total-cost-of-term",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "short-vs-long-lease",
+      "evidenceIds": [
+        "ev-014-l6"
+      ],
+      "id": "cl-014-l5",
+      "importance": "low",
+      "optionId": "long-lease",
+      "text": "The Twelve month lease, lower monthly rent is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "total-cost-of-term",
+      "criterionName": "Total cost of the full term",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-014-w1"
+          ],
+          "optionId": "short-lease",
+          "rationale": "On total cost of the full term, the winning option costs less in total over the nine months actually needed. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-014-l1"
+          ],
+          "optionId": "long-lease",
+          "rationale": "On total cost of the full term, the trailing option costs more in total once the unused summer months are counted. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "flexibility",
+      "criterionName": "Flexibility",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-014-w2"
+          ],
+          "optionId": "short-lease",
+          "rationale": "On flexibility, the winning option ends in June with no exit fee. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-014-l2"
+          ],
+          "optionId": "long-lease",
+          "rationale": "On flexibility, the trailing option prohibits subletting, so the summer months are sunk cost. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "commute",
+      "criterionName": "Commute",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-014-w3"
+          ],
+          "optionId": "short-lease",
+          "rationale": "On commute, the winning option is a 15 minute walk to campus. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-014-l3"
+          ],
+          "optionId": "long-lease",
+          "rationale": "On commute, the trailing option is a 12 minute walk to campus. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "building-quality",
+      "criterionName": "Building quality",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-014-w4"
+          ],
+          "optionId": "short-lease",
+          "rationale": "On building quality, the winning option is in an older building with basic amenities. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-014-l4"
+          ],
+          "optionId": "long-lease",
+          "rationale": "On building quality, the trailing option is in a newer building with a gym. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "The move date is fixed by a job start in June. Subletting the twelve month lease is not permitted.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "short-vs-long-lease",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Nine month lease, higher monthly rent.",
+        "headlineFacts": [],
+        "id": "short-lease",
+        "name": "Nine month lease, higher monthly rent"
+      },
+      {
+        "description": "Twelve month lease, lower monthly rent.",
+        "headlineFacts": [],
+        "id": "long-lease",
+        "name": "Twelve month lease, lower monthly rent"
+      }
+    ],
+    "question": "A graduating senior leaves the city in June. A nine month lease costs more per month; a twelve month lease is cheaper monthly but runs past the move.",
+    "title": "Nine month lease at a premium or twelve month lease for a graduating senior?"
+  },
+  "evidence": [
+    {
+      "criterionId": "total-cost-of-term",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-w1",
+      "optionId": "short-lease",
+      "quote": "Comparison notes: the option costs less in total over the nine months actually needed.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Nine month lease, higher monthly rent: Total cost of the full term comparison",
+        "url": "https://sources.example.com/short-vs-long-lease/winner-total-cost-of-term"
+      },
+      "stance": "supports",
+      "summary": "For Nine month lease, higher monthly rent, the option costs less in total over the nine months actually needed."
+    },
+    {
+      "criterionId": "flexibility",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-w2",
+      "optionId": "short-lease",
+      "quote": "Comparison notes: the option ends in June with no exit fee.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Nine month lease, higher monthly rent: Flexibility comparison",
+        "url": "https://sources.example.com/short-vs-long-lease/winner-flexibility"
+      },
+      "stance": "supports",
+      "summary": "For Nine month lease, higher monthly rent, the option ends in June with no exit fee."
+    },
+    {
+      "criterionId": "commute",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-w3",
+      "optionId": "short-lease",
+      "quote": "Comparison notes: the option is a 15 minute walk to campus.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Nine month lease, higher monthly rent: Commute comparison",
+        "url": "https://sources.example.com/short-vs-long-lease/winner-commute"
+      },
+      "stance": "supports",
+      "summary": "For Nine month lease, higher monthly rent, the option is a 15 minute walk to campus."
+    },
+    {
+      "criterionId": "building-quality",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-w4",
+      "optionId": "short-lease",
+      "quote": "Comparison notes: the option is in an older building with basic amenities.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Nine month lease, higher monthly rent: Building quality comparison",
+        "url": "https://sources.example.com/short-vs-long-lease/winner-building-quality"
+      },
+      "stance": "supports",
+      "summary": "For Nine month lease, higher monthly rent, the option is in an older building with basic amenities."
+    },
+    {
+      "criterionId": "total-cost-of-term",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-l1",
+      "optionId": "long-lease",
+      "quote": "Comparison notes: the option costs more in total once the unused summer months are counted.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Twelve month lease, lower monthly rent: Total cost of the full term comparison",
+        "url": "https://sources.example.com/short-vs-long-lease/loser-total-cost-of-term"
+      },
+      "stance": "supports",
+      "summary": "For Twelve month lease, lower monthly rent, the option costs more in total once the unused summer months are counted."
+    },
+    {
+      "criterionId": "flexibility",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-l2",
+      "optionId": "long-lease",
+      "quote": "Comparison notes: the option prohibits subletting, so the summer months are sunk cost.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Twelve month lease, lower monthly rent: Flexibility comparison",
+        "url": "https://sources.example.com/short-vs-long-lease/loser-flexibility"
+      },
+      "stance": "supports",
+      "summary": "For Twelve month lease, lower monthly rent, the option prohibits subletting, so the summer months are sunk cost."
+    },
+    {
+      "criterionId": "commute",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-l3",
+      "optionId": "long-lease",
+      "quote": "Comparison notes: the option is a 12 minute walk to campus.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Twelve month lease, lower monthly rent: Commute comparison",
+        "url": "https://sources.example.com/short-vs-long-lease/loser-commute"
+      },
+      "stance": "supports",
+      "summary": "For Twelve month lease, lower monthly rent, the option is a 12 minute walk to campus."
+    },
+    {
+      "criterionId": "building-quality",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-l4",
+      "optionId": "long-lease",
+      "quote": "Comparison notes: the option is in a newer building with a gym.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Twelve month lease, lower monthly rent: Building quality comparison",
+        "url": "https://sources.example.com/short-vs-long-lease/loser-building-quality"
+      },
+      "stance": "supports",
+      "summary": "For Twelve month lease, lower monthly rent, the option is in a newer building with a gym."
+    },
+    {
+      "criterionId": "total-cost-of-term",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-l6",
+      "optionId": "long-lease",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Twelve month lease, lower monthly rent: unverified roundup claim",
+        "url": "https://sources.example.com/short-vs-long-lease/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "flexibility",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-w5",
+      "optionId": "short-lease",
+      "quote": "A reviewer notes a drawback for this option on flexibility.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Nine month lease, higher monthly rent: noted drawback",
+        "url": "https://sources.example.com/short-vs-long-lease/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Nine month lease, higher monthly rent on flexibility."
+    },
+    {
+      "criterionId": "total-cost-of-term",
+      "decisionId": "short-vs-long-lease",
+      "id": "ev-014-l5",
+      "optionId": "long-lease",
+      "quote": "An article notes a drawback for this option on total cost of the full term.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Twelve month lease, lower monthly rent: noted drawback",
+        "url": "https://sources.example.com/short-vs-long-lease/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Twelve month lease, lower monthly rent on total cost of the full term."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "short-lease",
+    "confidence": 65
+  },
+  "fixtureId": "bench-014",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Total cost of the full term for this decision.",
+        "id": "total-cost-of-term",
+        "name": "Total cost of the full term",
+        "weight": 0.3
+      },
+      {
+        "description": "Flexibility for this decision.",
+        "id": "flexibility",
+        "name": "Flexibility",
+        "weight": 0.3
+      },
+      {
+        "description": "Commute for this decision.",
+        "id": "commute",
+        "name": "Commute",
+        "weight": 0.25
+      },
+      {
+        "description": "Building quality for this decision.",
+        "id": "building-quality",
+        "name": "Building quality",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "short-vs-long-lease",
+    "gatherTasks": [
+      {
+        "criterionId": "total-cost-of-term",
+        "id": "gt1",
+        "optionId": "short-lease",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on total cost of the full term for Nine month lease, higher monthly rent"
+      },
+      {
+        "criterionId": "flexibility",
+        "id": "gt2",
+        "optionId": "long-lease",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on flexibility for Twelve month lease, lower monthly rent"
+      },
+      {
+        "criterionId": "commute",
+        "id": "gt3",
+        "optionId": "short-lease",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on commute for Nine month lease, higher monthly rent"
+      },
+      {
+        "criterionId": "building-quality",
+        "id": "gt4",
+        "optionId": "long-lease",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on building quality for Twelve month lease, lower monthly rent"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "short-lease",
+          "long-lease"
+        ],
+        "text": "How do the options compare on total cost of the full term?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "short-lease",
+          "long-lease"
+        ],
+        "text": "How do the options compare on flexibility?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "short-lease",
+          "long-lease"
+        ],
+        "text": "How do the options compare on commute?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "short-lease",
+          "long-lease"
+        ],
+        "text": "How do the options compare on building quality?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

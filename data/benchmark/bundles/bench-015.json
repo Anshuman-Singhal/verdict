@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "parking-access",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "parking-requirement",
+      "evidenceIds": [
+        "ev-015-w1"
+      ],
+      "id": "cl-015-w1",
+      "importance": "high",
+      "optionId": "parking-apt",
+      "text": "The Apartment with included parking space includes a reserved parking space in the rent."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "parking-requirement",
+      "evidenceIds": [
+        "ev-015-w2"
+      ],
+      "id": "cl-015-w2",
+      "importance": "high",
+      "optionId": "parking-apt",
+      "text": "The Apartment with included parking space rents for 1390 dollars per month on the listing."
+    },
+    {
+      "criterionId": "commute",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "parking-requirement",
+      "evidenceIds": [
+        "ev-015-w3"
+      ],
+      "id": "cl-015-w3",
+      "importance": "medium",
+      "optionId": "parking-apt",
+      "text": "The Apartment with included parking space is a 20 minute transit trip to campus."
+    },
+    {
+      "criterionId": "building-quality",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "parking-requirement",
+      "evidenceIds": [
+        "ev-015-w4"
+      ],
+      "id": "cl-015-w4",
+      "importance": "medium",
+      "optionId": "parking-apt",
+      "text": "The Apartment with included parking space is in a newer building with in-unit laundry."
+    },
+    {
+      "criterionId": "parking-access",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "parking-requirement",
+      "evidenceIds": [
+        "ev-015-l1"
+      ],
+      "id": "cl-015-l1",
+      "importance": "medium",
+      "optionId": "street-apt",
+      "text": "The Cheaper apartment, no parking has no parking, and street permits in the area have a waitlist."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "parking-requirement",
+      "evidenceIds": [
+        "ev-015-l2"
+      ],
+      "id": "cl-015-l2",
+      "importance": "medium",
+      "optionId": "street-apt",
+      "text": "The Cheaper apartment, no parking rents for 1180 dollars per month on the listing."
+    },
+    {
+      "criterionId": "commute",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "parking-requirement",
+      "evidenceIds": [
+        "ev-015-l3"
+      ],
+      "id": "cl-015-l3",
+      "importance": "high",
+      "optionId": "street-apt",
+      "text": "The Cheaper apartment, no parking is a 12 minute walk to campus."
+    },
+    {
+      "criterionId": "building-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "parking-requirement",
+      "evidenceIds": [
+        "ev-015-l4"
+      ],
+      "id": "cl-015-l4",
+      "importance": "medium",
+      "optionId": "street-apt",
+      "text": "The Cheaper apartment, no parking is in an older building with shared laundry."
+    },
+    {
+      "criterionId": "parking-access",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "parking-requirement",
+      "evidenceIds": [
+        "ev-015-l6"
+      ],
+      "id": "cl-015-l5",
+      "importance": "low",
+      "optionId": "street-apt",
+      "text": "The Cheaper apartment, no parking is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "parking-access",
+      "criterionName": "Parking access",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-015-w1"
+          ],
+          "optionId": "parking-apt",
+          "rationale": "On parking access, the winning option includes a reserved parking space in the rent. The score reflects the cited comparison for this case.",
+          "score": 9.0
+        },
+        {
+          "claimIds": [
+            "cl-015-l1"
+          ],
+          "optionId": "street-apt",
+          "rationale": "On parking access, the trailing option has no parking, and street permits in the area have a waitlist. The score reflects the cited comparison for this case.",
+          "score": 3.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "criterionName": "Total monthly cost",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-015-w2"
+          ],
+          "optionId": "parking-apt",
+          "rationale": "On total monthly cost, the winning option rents for 1390 dollars per month on the listing. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        },
+        {
+          "claimIds": [
+            "cl-015-l2"
+          ],
+          "optionId": "street-apt",
+          "rationale": "On total monthly cost, the trailing option rents for 1180 dollars per month on the listing. The score reflects the cited comparison for this case.",
+          "score": 9.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "commute",
+      "criterionName": "Commute",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-015-w3"
+          ],
+          "optionId": "parking-apt",
+          "rationale": "On commute, the winning option is a 20 minute transit trip to campus. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-015-l3"
+          ],
+          "optionId": "street-apt",
+          "rationale": "On commute, the trailing option is a 12 minute walk to campus. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "building-quality",
+      "criterionName": "Building quality",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-015-w4"
+          ],
+          "optionId": "parking-apt",
+          "rationale": "On building quality, the winning option is in a newer building with in-unit laundry. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-015-l4"
+          ],
+          "optionId": "street-apt",
+          "rationale": "On building quality, the trailing option is in an older building with shared laundry. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "Keeping the car is a hard requirement: it is used weekly for a family obligation outside transit range.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "parking-requirement",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Cheaper apartment, no parking.",
+        "headlineFacts": [],
+        "id": "street-apt",
+        "name": "Cheaper apartment, no parking"
+      },
+      {
+        "description": "Apartment with included parking space.",
+        "headlineFacts": [],
+        "id": "parking-apt",
+        "name": "Apartment with included parking space"
+      }
+    ],
+    "question": "A graduate with a car they must keep chooses between an apartment with an included parking space and a cheaper apartment with no parking, where street parking is scarce.",
+    "title": "Apartment with parking or cheaper apartment without parking?"
+  },
+  "evidence": [
+    {
+      "criterionId": "parking-access",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-w1",
+      "optionId": "parking-apt",
+      "quote": "Comparison notes: the option includes a reserved parking space in the rent.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Apartment with included parking space: Parking access comparison",
+        "url": "https://sources.example.com/parking-requirement/winner-parking-access"
+      },
+      "stance": "supports",
+      "summary": "For Apartment with included parking space, the option includes a reserved parking space in the rent."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-w2",
+      "optionId": "parking-apt",
+      "quote": "Comparison notes: the option rents for 1390 dollars per month on the listing.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Apartment with included parking space: Total monthly cost comparison",
+        "url": "https://sources.example.com/parking-requirement/winner-total-monthly-cost"
+      },
+      "stance": "supports",
+      "summary": "For Apartment with included parking space, the option rents for 1390 dollars per month on the listing."
+    },
+    {
+      "criterionId": "commute",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-w3",
+      "optionId": "parking-apt",
+      "quote": "Comparison notes: the option is a 20 minute transit trip to campus.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Apartment with included parking space: Commute comparison",
+        "url": "https://sources.example.com/parking-requirement/winner-commute"
+      },
+      "stance": "supports",
+      "summary": "For Apartment with included parking space, the option is a 20 minute transit trip to campus."
+    },
+    {
+      "criterionId": "building-quality",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-w4",
+      "optionId": "parking-apt",
+      "quote": "Comparison notes: the option is in a newer building with in-unit laundry.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Apartment with included parking space: Building quality comparison",
+        "url": "https://sources.example.com/parking-requirement/winner-building-quality"
+      },
+      "stance": "supports",
+      "summary": "For Apartment with included parking space, the option is in a newer building with in-unit laundry."
+    },
+    {
+      "criterionId": "parking-access",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-l1",
+      "optionId": "street-apt",
+      "quote": "Comparison notes: the option has no parking, and street permits in the area have a waitlist.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Cheaper apartment, no parking: Parking access comparison",
+        "url": "https://sources.example.com/parking-requirement/loser-parking-access"
+      },
+      "stance": "supports",
+      "summary": "For Cheaper apartment, no parking, the option has no parking, and street permits in the area have a waitlist."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-l2",
+      "optionId": "street-apt",
+      "quote": "Comparison notes: the option rents for 1180 dollars per month on the listing.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Cheaper apartment, no parking: Total monthly cost comparison",
+        "url": "https://sources.example.com/parking-requirement/loser-total-monthly-cost"
+      },
+      "stance": "supports",
+      "summary": "For Cheaper apartment, no parking, the option rents for 1180 dollars per month on the listing."
+    },
+    {
+      "criterionId": "commute",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-l3",
+      "optionId": "street-apt",
+      "quote": "Comparison notes: the option is a 12 minute walk to campus.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Cheaper apartment, no parking: Commute comparison",
+        "url": "https://sources.example.com/parking-requirement/loser-commute"
+      },
+      "stance": "supports",
+      "summary": "For Cheaper apartment, no parking, the option is a 12 minute walk to campus."
+    },
+    {
+      "criterionId": "building-quality",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-l4",
+      "optionId": "street-apt",
+      "quote": "Comparison notes: the option is in an older building with shared laundry.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Cheaper apartment, no parking: Building quality comparison",
+        "url": "https://sources.example.com/parking-requirement/loser-building-quality"
+      },
+      "stance": "supports",
+      "summary": "For Cheaper apartment, no parking, the option is in an older building with shared laundry."
+    },
+    {
+      "criterionId": "parking-access",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-l6",
+      "optionId": "street-apt",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Cheaper apartment, no parking: unverified roundup claim",
+        "url": "https://sources.example.com/parking-requirement/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "total-monthly-cost",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-w5",
+      "optionId": "parking-apt",
+      "quote": "A reviewer notes a drawback for this option on total monthly cost.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Apartment with included parking space: noted drawback",
+        "url": "https://sources.example.com/parking-requirement/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Apartment with included parking space on total monthly cost."
+    },
+    {
+      "criterionId": "parking-access",
+      "decisionId": "parking-requirement",
+      "id": "ev-015-l5",
+      "optionId": "street-apt",
+      "quote": "An article notes a drawback for this option on parking access.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Cheaper apartment, no parking: noted drawback",
+        "url": "https://sources.example.com/parking-requirement/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Cheaper apartment, no parking on parking access."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "parking-apt",
+    "confidence": 69
+  },
+  "fixtureId": "bench-015",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Parking access for this decision.",
+        "id": "parking-access",
+        "name": "Parking access",
+        "weight": 0.3
+      },
+      {
+        "description": "Total monthly cost for this decision.",
+        "id": "total-monthly-cost",
+        "name": "Total monthly cost",
+        "weight": 0.3
+      },
+      {
+        "description": "Commute for this decision.",
+        "id": "commute",
+        "name": "Commute",
+        "weight": 0.25
+      },
+      {
+        "description": "Building quality for this decision.",
+        "id": "building-quality",
+        "name": "Building quality",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "parking-requirement",
+    "gatherTasks": [
+      {
+        "criterionId": "parking-access",
+        "id": "gt1",
+        "optionId": "parking-apt",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on parking access for Apartment with included parking space"
+      },
+      {
+        "criterionId": "total-monthly-cost",
+        "id": "gt2",
+        "optionId": "street-apt",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on total monthly cost for Cheaper apartment, no parking"
+      },
+      {
+        "criterionId": "commute",
+        "id": "gt3",
+        "optionId": "parking-apt",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on commute for Apartment with included parking space"
+      },
+      {
+        "criterionId": "building-quality",
+        "id": "gt4",
+        "optionId": "street-apt",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on building quality for Cheaper apartment, no parking"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "street-apt",
+          "parking-apt"
+        ],
+        "text": "How do the options compare on parking access?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "street-apt",
+          "parking-apt"
+        ],
+        "text": "How do the options compare on total monthly cost?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "street-apt",
+          "parking-apt"
+        ],
+        "text": "How do the options compare on commute?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "street-apt",
+          "parking-apt"
+        ],
+        "text": "How do the options compare on building quality?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": "If the stated hard requirement in this case were dropped, the cheaper trailing option should be rescored as the call.",
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

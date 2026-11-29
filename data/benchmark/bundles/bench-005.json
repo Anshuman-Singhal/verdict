@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "gaming-performance",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "evidenceIds": [
+        "ev-005-w1"
+      ],
+      "id": "cl-005-w1",
+      "importance": "high",
+      "optionId": "gaming-laptop",
+      "text": "The Acer Predator Helios Neo 16 (student configuration) runs current PC titles at high settings on its discrete GPU."
+    },
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "evidenceIds": [
+        "ev-005-w2"
+      ],
+      "id": "cl-005-w2",
+      "importance": "high",
+      "optionId": "gaming-laptop",
+      "text": "The Acer Predator Helios Neo 16 (student configuration) is listed at 1099 dollars in the student configuration."
+    },
+    {
+      "criterionId": "portability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "evidenceIds": [
+        "ev-005-w3"
+      ],
+      "id": "cl-005-w3",
+      "importance": "medium",
+      "optionId": "gaming-laptop",
+      "text": "The Acer Predator Helios Neo 16 (student configuration) weighs about 5.7 pounds, heavy for daily carry."
+    },
+    {
+      "criterionId": "build-support",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "evidenceIds": [
+        "ev-005-w4"
+      ],
+      "id": "cl-005-w4",
+      "importance": "medium",
+      "optionId": "gaming-laptop",
+      "text": "The Acer Predator Helios Neo 16 (student configuration) carries a one year warranty with campus service options."
+    },
+    {
+      "criterionId": "gaming-performance",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "evidenceIds": [
+        "ev-005-l1"
+      ],
+      "id": "cl-005-l1",
+      "importance": "medium",
+      "optionId": "air-m2",
+      "text": "The MacBook Air M2 (16 GB, 512 GB) cannot run the Windows-only titles in the student's library natively."
+    },
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "evidenceIds": [
+        "ev-005-l2"
+      ],
+      "id": "cl-005-l2",
+      "importance": "medium",
+      "optionId": "air-m2",
+      "text": "The MacBook Air M2 (16 GB, 512 GB) is listed at 999 dollars as configured."
+    },
+    {
+      "criterionId": "portability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "evidenceIds": [
+        "ev-005-l3"
+      ],
+      "id": "cl-005-l3",
+      "importance": "high",
+      "optionId": "air-m2",
+      "text": "The MacBook Air M2 (16 GB, 512 GB) weighs 2.7 pounds for daily carry."
+    },
+    {
+      "criterionId": "build-support",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "evidenceIds": [
+        "ev-005-l4"
+      ],
+      "id": "cl-005-l4",
+      "importance": "medium",
+      "optionId": "air-m2",
+      "text": "The MacBook Air M2 (16 GB, 512 GB) has strong resale and support coverage."
+    },
+    {
+      "criterionId": "gaming-performance",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "evidenceIds": [
+        "ev-005-l6"
+      ],
+      "id": "cl-005-l5",
+      "importance": "low",
+      "optionId": "air-m2",
+      "text": "The MacBook Air M2 (16 GB, 512 GB) is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "gaming-performance",
+      "criterionName": "Gaming performance",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-005-w1"
+          ],
+          "optionId": "gaming-laptop",
+          "rationale": "On gaming performance, the winning option runs current PC titles at high settings on its discrete GPU. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-005-l1"
+          ],
+          "optionId": "air-m2",
+          "rationale": "On gaming performance, the trailing option cannot run the Windows-only titles in the student's library natively. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "total-cost",
+      "criterionName": "Total cost",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-005-w2"
+          ],
+          "optionId": "gaming-laptop",
+          "rationale": "On total cost, the winning option is listed at 1099 dollars in the student configuration. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-005-l2"
+          ],
+          "optionId": "air-m2",
+          "rationale": "On total cost, the trailing option is listed at 999 dollars as configured. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "portability",
+      "criterionName": "Portability",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-005-w3"
+          ],
+          "optionId": "gaming-laptop",
+          "rationale": "On portability, the winning option weighs about 5.7 pounds, heavy for daily carry. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-005-l3"
+          ],
+          "optionId": "air-m2",
+          "rationale": "On portability, the trailing option weighs 2.7 pounds for daily carry. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "build-support",
+      "criterionName": "Build and support",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-005-w4"
+          ],
+          "optionId": "gaming-laptop",
+          "rationale": "On build and support, the winning option carries a one year warranty with campus service options. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-005-l4"
+          ],
+          "optionId": "air-m2",
+          "rationale": "On build and support, the trailing option has strong resale and support coverage. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "The student plays current PC titles weekly and also carries the laptop to class daily.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "gaming-laptop-vs-air-m2",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Acer Predator Helios Neo 16 (student configuration).",
+        "headlineFacts": [],
+        "id": "gaming-laptop",
+        "name": "Acer Predator Helios Neo 16 (student configuration)"
+      },
+      {
+        "description": "MacBook Air M2 (16 GB, 512 GB).",
+        "headlineFacts": [],
+        "id": "air-m2",
+        "name": "MacBook Air M2 (16 GB, 512 GB)"
+      }
+    ],
+    "question": "A student needs one machine for coursework and regular gaming. The Windows laptop runs the games natively; the Air M2 is lighter and cheaper.",
+    "title": "Gaming-capable Windows laptop or MacBook Air M2 for a student who games?"
+  },
+  "evidence": [
+    {
+      "criterionId": "gaming-performance",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-w1",
+      "optionId": "gaming-laptop",
+      "quote": "Comparison notes: the option runs current PC titles at high settings on its discrete GPU.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Acer Predator Helios Neo 16 (student configuration): Gaming performance comparison",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/winner-gaming-performance"
+      },
+      "stance": "supports",
+      "summary": "For Acer Predator Helios Neo 16 (student configuration), the option runs current PC titles at high settings on its discrete GPU."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-w2",
+      "optionId": "gaming-laptop",
+      "quote": "Comparison notes: the option is listed at 1099 dollars in the student configuration.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Acer Predator Helios Neo 16 (student configuration): Total cost comparison",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/winner-total-cost"
+      },
+      "stance": "supports",
+      "summary": "For Acer Predator Helios Neo 16 (student configuration), the option is listed at 1099 dollars in the student configuration."
+    },
+    {
+      "criterionId": "portability",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-w3",
+      "optionId": "gaming-laptop",
+      "quote": "Comparison notes: the option weighs about 5.7 pounds, heavy for daily carry.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Acer Predator Helios Neo 16 (student configuration): Portability comparison",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/winner-portability"
+      },
+      "stance": "supports",
+      "summary": "For Acer Predator Helios Neo 16 (student configuration), the option weighs about 5.7 pounds, heavy for daily carry."
+    },
+    {
+      "criterionId": "build-support",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-w4",
+      "optionId": "gaming-laptop",
+      "quote": "Comparison notes: the option carries a one year warranty with campus service options.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Acer Predator Helios Neo 16 (student configuration): Build and support comparison",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/winner-build-support"
+      },
+      "stance": "supports",
+      "summary": "For Acer Predator Helios Neo 16 (student configuration), the option carries a one year warranty with campus service options."
+    },
+    {
+      "criterionId": "gaming-performance",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-l1",
+      "optionId": "air-m2",
+      "quote": "Comparison notes: the option cannot run the Windows-only titles in the student's library natively.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "MacBook Air M2 (16 GB, 512 GB): Gaming performance comparison",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/loser-gaming-performance"
+      },
+      "stance": "supports",
+      "summary": "For MacBook Air M2 (16 GB, 512 GB), the option cannot run the Windows-only titles in the student's library natively."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-l2",
+      "optionId": "air-m2",
+      "quote": "Comparison notes: the option is listed at 999 dollars as configured.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "MacBook Air M2 (16 GB, 512 GB): Total cost comparison",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/loser-total-cost"
+      },
+      "stance": "supports",
+      "summary": "For MacBook Air M2 (16 GB, 512 GB), the option is listed at 999 dollars as configured."
+    },
+    {
+      "criterionId": "portability",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-l3",
+      "optionId": "air-m2",
+      "quote": "Comparison notes: the option weighs 2.7 pounds for daily carry.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "MacBook Air M2 (16 GB, 512 GB): Portability comparison",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/loser-portability"
+      },
+      "stance": "supports",
+      "summary": "For MacBook Air M2 (16 GB, 512 GB), the option weighs 2.7 pounds for daily carry."
+    },
+    {
+      "criterionId": "build-support",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-l4",
+      "optionId": "air-m2",
+      "quote": "Comparison notes: the option has strong resale and support coverage.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "MacBook Air M2 (16 GB, 512 GB): Build and support comparison",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/loser-build-support"
+      },
+      "stance": "supports",
+      "summary": "For MacBook Air M2 (16 GB, 512 GB), the option has strong resale and support coverage."
+    },
+    {
+      "criterionId": "gaming-performance",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-l6",
+      "optionId": "air-m2",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "MacBook Air M2 (16 GB, 512 GB): unverified roundup claim",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-w5",
+      "optionId": "gaming-laptop",
+      "quote": "A reviewer notes a drawback for this option on total cost.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Acer Predator Helios Neo 16 (student configuration): noted drawback",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Acer Predator Helios Neo 16 (student configuration) on total cost."
+    },
+    {
+      "criterionId": "gaming-performance",
+      "decisionId": "gaming-laptop-vs-air-m2",
+      "id": "ev-005-l5",
+      "optionId": "air-m2",
+      "quote": "An article notes a drawback for this option on gaming performance.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "MacBook Air M2 (16 GB, 512 GB): noted drawback",
+        "url": "https://sources.example.com/gaming-laptop-vs-air-m2/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for MacBook Air M2 (16 GB, 512 GB) on gaming performance."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "gaming-laptop",
+    "confidence": 67
+  },
+  "fixtureId": "bench-005",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Gaming performance for this decision.",
+        "id": "gaming-performance",
+        "name": "Gaming performance",
+        "weight": 0.3
+      },
+      {
+        "description": "Total cost for this decision.",
+        "id": "total-cost",
+        "name": "Total cost",
+        "weight": 0.3
+      },
+      {
+        "description": "Portability for this decision.",
+        "id": "portability",
+        "name": "Portability",
+        "weight": 0.25
+      },
+      {
+        "description": "Build and support for this decision.",
+        "id": "build-support",
+        "name": "Build and support",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "gaming-laptop-vs-air-m2",
+    "gatherTasks": [
+      {
+        "criterionId": "gaming-performance",
+        "id": "gt1",
+        "optionId": "gaming-laptop",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on gaming performance for Acer Predator Helios Neo 16 (student configuration)"
+      },
+      {
+        "criterionId": "total-cost",
+        "id": "gt2",
+        "optionId": "air-m2",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on total cost for MacBook Air M2 (16 GB, 512 GB)"
+      },
+      {
+        "criterionId": "portability",
+        "id": "gt3",
+        "optionId": "gaming-laptop",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on portability for Acer Predator Helios Neo 16 (student configuration)"
+      },
+      {
+        "criterionId": "build-support",
+        "id": "gt4",
+        "optionId": "air-m2",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on build and support for MacBook Air M2 (16 GB, 512 GB)"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "gaming-laptop",
+          "air-m2"
+        ],
+        "text": "How do the options compare on gaming performance?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "gaming-laptop",
+          "air-m2"
+        ],
+        "text": "How do the options compare on total cost?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "gaming-laptop",
+          "air-m2"
+        ],
+        "text": "How do the options compare on portability?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "gaming-laptop",
+          "air-m2"
+        ],
+        "text": "How do the options compare on build and support?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

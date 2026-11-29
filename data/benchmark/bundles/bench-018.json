@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "price-value",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-sale-flip",
+      "evidenceIds": [
+        "ev-018-w1"
+      ],
+      "id": "cl-018-w1",
+      "importance": "high",
+      "optionId": "sale-earbuds",
+      "text": "The Premium wireless earbuds, sale price are listed at 179 dollars during the cited sale."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-sale-flip",
+      "evidenceIds": [
+        "ev-018-w2"
+      ],
+      "id": "cl-018-w2",
+      "importance": "high",
+      "optionId": "sale-earbuds",
+      "text": "The Premium wireless earbuds, sale price cancel enough noise for a quiet apartment setting."
+    },
+    {
+      "criterionId": "comfort",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-sale-flip",
+      "evidenceIds": [
+        "ev-018-w3"
+      ],
+      "id": "cl-018-w3",
+      "importance": "medium",
+      "optionId": "sale-earbuds",
+      "text": "The Premium wireless earbuds, sale price are comfortable for the student's typical one hour sessions."
+    },
+    {
+      "criterionId": "battery",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "earbuds-sale-flip",
+      "evidenceIds": [
+        "ev-018-w4"
+      ],
+      "id": "cl-018-w4",
+      "importance": "medium",
+      "optionId": "sale-earbuds",
+      "text": "The Premium wireless earbuds, sale price run about 6 hours per charge with a charging case."
+    },
+    {
+      "criterionId": "price-value",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-sale-flip",
+      "evidenceIds": [
+        "ev-018-l1"
+      ],
+      "id": "cl-018-l1",
+      "importance": "medium",
+      "optionId": "full-over-ear",
+      "text": "The Over-ear noise cancelling headphones, full price are listed at 328 dollars, above the budget ceiling."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-sale-flip",
+      "evidenceIds": [
+        "ev-018-l2"
+      ],
+      "id": "cl-018-l2",
+      "importance": "medium",
+      "optionId": "full-over-ear",
+      "text": "The Over-ear noise cancelling headphones, full price measure strongest on cancellation in the cited tests."
+    },
+    {
+      "criterionId": "comfort",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-sale-flip",
+      "evidenceIds": [
+        "ev-018-l3"
+      ],
+      "id": "cl-018-l3",
+      "importance": "high",
+      "optionId": "full-over-ear",
+      "text": "The Over-ear noise cancelling headphones, full price stay comfortable through long sessions."
+    },
+    {
+      "criterionId": "battery",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-sale-flip",
+      "evidenceIds": [
+        "ev-018-l4"
+      ],
+      "id": "cl-018-l4",
+      "importance": "medium",
+      "optionId": "full-over-ear",
+      "text": "The Over-ear noise cancelling headphones, full price run about 26 tested hours per charge."
+    },
+    {
+      "criterionId": "price-value",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "earbuds-sale-flip",
+      "evidenceIds": [
+        "ev-018-l6"
+      ],
+      "id": "cl-018-l5",
+      "importance": "low",
+      "optionId": "full-over-ear",
+      "text": "The Over-ear noise cancelling headphones, full price is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "price-value",
+      "criterionName": "Price and value",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-018-w1"
+          ],
+          "optionId": "sale-earbuds",
+          "rationale": "On price and value, the winning option are listed at 179 dollars during the cited sale. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-018-l1"
+          ],
+          "optionId": "full-over-ear",
+          "rationale": "On price and value, the trailing option are listed at 328 dollars, above the budget ceiling. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "criterionName": "Noise cancellation",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-018-w2"
+          ],
+          "optionId": "sale-earbuds",
+          "rationale": "On noise cancellation, the winning option cancel enough noise for a quiet apartment setting. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-018-l2"
+          ],
+          "optionId": "full-over-ear",
+          "rationale": "On noise cancellation, the trailing option measure strongest on cancellation in the cited tests. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "comfort",
+      "criterionName": "Comfort for long wear",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-018-w3"
+          ],
+          "optionId": "sale-earbuds",
+          "rationale": "On comfort for long wear, the winning option are comfortable for the student's typical one hour sessions. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-018-l3"
+          ],
+          "optionId": "full-over-ear",
+          "rationale": "On comfort for long wear, the trailing option stay comfortable through long sessions. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "battery",
+      "criterionName": "Battery life",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-018-w4"
+          ],
+          "optionId": "sale-earbuds",
+          "rationale": "On battery life, the winning option run about 6 hours per charge with a charging case. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-018-l4"
+          ],
+          "optionId": "full-over-ear",
+          "rationale": "On battery life, the trailing option run about 26 tested hours per charge. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "Budget ceiling is 300 dollars. The student mostly studies in a quiet apartment, so cancellation demands are moderate.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "earbuds-sale-flip",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Premium wireless earbuds, sale price.",
+        "headlineFacts": [],
+        "id": "sale-earbuds",
+        "name": "Premium wireless earbuds, sale price"
+      },
+      {
+        "description": "Over-ear noise cancelling headphones, full price.",
+        "headlineFacts": [],
+        "id": "full-over-ear",
+        "name": "Over-ear noise cancelling headphones, full price"
+      }
+    ],
+    "question": "A student chooses between premium earbuds discounted to 179 dollars in a sale and over-ear headphones at 328 dollars.",
+    "title": "Earbuds on sale or over-ear at full price for a student?"
+  },
+  "evidence": [
+    {
+      "criterionId": "price-value",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-w1",
+      "optionId": "sale-earbuds",
+      "quote": "Comparison notes: the option are listed at 179 dollars during the cited sale.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Premium wireless earbuds, sale price: Price and value comparison",
+        "url": "https://sources.example.com/earbuds-sale-flip/winner-price-value"
+      },
+      "stance": "supports",
+      "summary": "For Premium wireless earbuds, sale price, the option are listed at 179 dollars during the cited sale."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-w2",
+      "optionId": "sale-earbuds",
+      "quote": "Comparison notes: the option cancel enough noise for a quiet apartment setting.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Premium wireless earbuds, sale price: Noise cancellation comparison",
+        "url": "https://sources.example.com/earbuds-sale-flip/winner-noise-cancellation"
+      },
+      "stance": "supports",
+      "summary": "For Premium wireless earbuds, sale price, the option cancel enough noise for a quiet apartment setting."
+    },
+    {
+      "criterionId": "comfort",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-w3",
+      "optionId": "sale-earbuds",
+      "quote": "Comparison notes: the option are comfortable for the student's typical one hour sessions.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Premium wireless earbuds, sale price: Comfort for long wear comparison",
+        "url": "https://sources.example.com/earbuds-sale-flip/winner-comfort"
+      },
+      "stance": "supports",
+      "summary": "For Premium wireless earbuds, sale price, the option are comfortable for the student's typical one hour sessions."
+    },
+    {
+      "criterionId": "battery",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-w4",
+      "optionId": "sale-earbuds",
+      "quote": "Comparison notes: the option run about 6 hours per charge with a charging case.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Premium wireless earbuds, sale price: Battery life comparison",
+        "url": "https://sources.example.com/earbuds-sale-flip/winner-battery"
+      },
+      "stance": "supports",
+      "summary": "For Premium wireless earbuds, sale price, the option run about 6 hours per charge with a charging case."
+    },
+    {
+      "criterionId": "price-value",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-l1",
+      "optionId": "full-over-ear",
+      "quote": "Comparison notes: the option are listed at 328 dollars, above the budget ceiling.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Over-ear noise cancelling headphones, full price: Price and value comparison",
+        "url": "https://sources.example.com/earbuds-sale-flip/loser-price-value"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear noise cancelling headphones, full price, the option are listed at 328 dollars, above the budget ceiling."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-l2",
+      "optionId": "full-over-ear",
+      "quote": "Comparison notes: the option measure strongest on cancellation in the cited tests.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Over-ear noise cancelling headphones, full price: Noise cancellation comparison",
+        "url": "https://sources.example.com/earbuds-sale-flip/loser-noise-cancellation"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear noise cancelling headphones, full price, the option measure strongest on cancellation in the cited tests."
+    },
+    {
+      "criterionId": "comfort",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-l3",
+      "optionId": "full-over-ear",
+      "quote": "Comparison notes: the option stay comfortable through long sessions.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Over-ear noise cancelling headphones, full price: Comfort for long wear comparison",
+        "url": "https://sources.example.com/earbuds-sale-flip/loser-comfort"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear noise cancelling headphones, full price, the option stay comfortable through long sessions."
+    },
+    {
+      "criterionId": "battery",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-l4",
+      "optionId": "full-over-ear",
+      "quote": "Comparison notes: the option run about 26 tested hours per charge.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Over-ear noise cancelling headphones, full price: Battery life comparison",
+        "url": "https://sources.example.com/earbuds-sale-flip/loser-battery"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear noise cancelling headphones, full price, the option run about 26 tested hours per charge."
+    },
+    {
+      "criterionId": "price-value",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-l6",
+      "optionId": "full-over-ear",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Over-ear noise cancelling headphones, full price: unverified roundup claim",
+        "url": "https://sources.example.com/earbuds-sale-flip/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-w5",
+      "optionId": "sale-earbuds",
+      "quote": "A reviewer notes a drawback for this option on noise cancellation.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Premium wireless earbuds, sale price: noted drawback",
+        "url": "https://sources.example.com/earbuds-sale-flip/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Premium wireless earbuds, sale price on noise cancellation."
+    },
+    {
+      "criterionId": "price-value",
+      "decisionId": "earbuds-sale-flip",
+      "id": "ev-018-l5",
+      "optionId": "full-over-ear",
+      "quote": "An article notes a drawback for this option on price and value.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Over-ear noise cancelling headphones, full price: noted drawback",
+        "url": "https://sources.example.com/earbuds-sale-flip/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Over-ear noise cancelling headphones, full price on price and value."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "sale-earbuds",
+    "confidence": 65
+  },
+  "fixtureId": "bench-018",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Price and value for this decision.",
+        "id": "price-value",
+        "name": "Price and value",
+        "weight": 0.3
+      },
+      {
+        "description": "Noise cancellation for this decision.",
+        "id": "noise-cancellation",
+        "name": "Noise cancellation",
+        "weight": 0.3
+      },
+      {
+        "description": "Comfort for long wear for this decision.",
+        "id": "comfort",
+        "name": "Comfort for long wear",
+        "weight": 0.25
+      },
+      {
+        "description": "Battery life for this decision.",
+        "id": "battery",
+        "name": "Battery life",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "earbuds-sale-flip",
+    "gatherTasks": [
+      {
+        "criterionId": "price-value",
+        "id": "gt1",
+        "optionId": "sale-earbuds",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on price and value for Premium wireless earbuds, sale price"
+      },
+      {
+        "criterionId": "noise-cancellation",
+        "id": "gt2",
+        "optionId": "full-over-ear",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on noise cancellation for Over-ear noise cancelling headphones, full price"
+      },
+      {
+        "criterionId": "comfort",
+        "id": "gt3",
+        "optionId": "sale-earbuds",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on comfort for long wear for Premium wireless earbuds, sale price"
+      },
+      {
+        "criterionId": "battery",
+        "id": "gt4",
+        "optionId": "full-over-ear",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on battery life for Over-ear noise cancelling headphones, full price"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "sale-earbuds",
+          "full-over-ear"
+        ],
+        "text": "How do the options compare on price and value?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "sale-earbuds",
+          "full-over-ear"
+        ],
+        "text": "How do the options compare on noise cancellation?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "sale-earbuds",
+          "full-over-ear"
+        ],
+        "text": "How do the options compare on comfort for long wear?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "sale-earbuds",
+          "full-over-ear"
+        ],
+        "text": "How do the options compare on battery life?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

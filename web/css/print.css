@@ -1,0 +1,19 @@
+/* Print rules (PLAN 7.4, DESIGN 9.6): the report card alone on the sheet. */
+@media print {
+  body { background: #FFFFFF; }
+  .masthead, .masthead-rule-top, .folio-line, .share-bar, .briefing-log,
+  .log-summary-band, .agent-track, .run-actions, .footer-line, .no-print {
+    display: none !important;
+  }
+  .page { max-width: none; padding: 0; }
+  .card-wrap { max-width: none; margin: 0; }
+  .verdict-card {
+    box-shadow: none; border: 1px solid #C9C4B4; padding: 24px;
+    background: #FFFFFF; animation: none;
+  }
+  .score-table-wrap, .tradeoff-table-wrap { break-inside: avoid; }
+  .tradeoff-table tr, .plain-list li, .numbered-list li { break-inside: avoid; }
+  sup.cite { color: #9E2B1E; }
+  a { color: #171512; text-decoration: none; }
+}
+@page { margin: 20mm; }

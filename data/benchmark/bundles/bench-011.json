@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "location-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "austin-constraint-offer",
+      "evidenceIds": [
+        "ev-011-w1"
+      ],
+      "id": "cl-011-w1",
+      "importance": "high",
+      "optionId": "austin-offer",
+      "text": "The Operations Analyst, Austin based company is based in Austin, meeting the stated requirement directly."
+    },
+    {
+      "criterionId": "total-comp",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "austin-constraint-offer",
+      "evidenceIds": [
+        "ev-011-w2"
+      ],
+      "id": "cl-011-w2",
+      "importance": "high",
+      "optionId": "austin-offer",
+      "text": "The Operations Analyst, Austin based company pays 92,000 dollars in first year cash on the offer letter."
+    },
+    {
+      "criterionId": "role-growth",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "austin-constraint-offer",
+      "evidenceIds": [
+        "ev-011-w3"
+      ],
+      "id": "cl-011-w3",
+      "importance": "medium",
+      "optionId": "austin-offer",
+      "text": "The Operations Analyst, Austin based company offers a broad operations scope on a growing team."
+    },
+    {
+      "criterionId": "team-support",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "austin-constraint-offer",
+      "evidenceIds": [
+        "ev-011-w4"
+      ],
+      "id": "cl-011-w4",
+      "importance": "medium",
+      "optionId": "austin-offer",
+      "text": "The Operations Analyst, Austin based company has the full team on site in Austin."
+    },
+    {
+      "criterionId": "location-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "austin-constraint-offer",
+      "evidenceIds": [
+        "ev-011-l1"
+      ],
+      "id": "cl-011-l1",
+      "importance": "medium",
+      "optionId": "remote-offer",
+      "text": "The Operations Analyst, remote-first company requires monthly travel to another state for team weeks."
+    },
+    {
+      "criterionId": "total-comp",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "austin-constraint-offer",
+      "evidenceIds": [
+        "ev-011-l2"
+      ],
+      "id": "cl-011-l2",
+      "importance": "medium",
+      "optionId": "remote-offer",
+      "text": "The Operations Analyst, remote-first company pays 108,000 dollars in first year cash on the offer letter."
+    },
+    {
+      "criterionId": "role-growth",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "austin-constraint-offer",
+      "evidenceIds": [
+        "ev-011-l3"
+      ],
+      "id": "cl-011-l3",
+      "importance": "high",
+      "optionId": "remote-offer",
+      "text": "The Operations Analyst, remote-first company offers a narrower operations scope."
+    },
+    {
+      "criterionId": "team-support",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "austin-constraint-offer",
+      "evidenceIds": [
+        "ev-011-l4"
+      ],
+      "id": "cl-011-l4",
+      "importance": "medium",
+      "optionId": "remote-offer",
+      "text": "The Operations Analyst, remote-first company has a distributed team with strong written culture."
+    },
+    {
+      "criterionId": "location-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "austin-constraint-offer",
+      "evidenceIds": [
+        "ev-011-l6"
+      ],
+      "id": "cl-011-l5",
+      "importance": "low",
+      "optionId": "remote-offer",
+      "text": "The Operations Analyst, remote-first company is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "location-fit",
+      "criterionName": "Location fit",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-011-w1"
+          ],
+          "optionId": "austin-offer",
+          "rationale": "On location fit, the winning option is based in Austin, meeting the stated requirement directly. The score reflects the cited comparison for this case.",
+          "score": 9.0
+        },
+        {
+          "claimIds": [
+            "cl-011-l1"
+          ],
+          "optionId": "remote-offer",
+          "rationale": "On location fit, the trailing option requires monthly travel to another state for team weeks. The score reflects the cited comparison for this case.",
+          "score": 4.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "total-comp",
+      "criterionName": "Total first-year compensation",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-011-w2"
+          ],
+          "optionId": "austin-offer",
+          "rationale": "On total first-year compensation, the winning option pays 92,000 dollars in first year cash on the offer letter. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        },
+        {
+          "claimIds": [
+            "cl-011-l2"
+          ],
+          "optionId": "remote-offer",
+          "rationale": "On total first-year compensation, the trailing option pays 108,000 dollars in first year cash on the offer letter. The score reflects the cited comparison for this case.",
+          "score": 9.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "role-growth",
+      "criterionName": "Role growth",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-011-w3"
+          ],
+          "optionId": "austin-offer",
+          "rationale": "On role growth, the winning option offers a broad operations scope on a growing team. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-011-l3"
+          ],
+          "optionId": "remote-offer",
+          "rationale": "On role growth, the trailing option offers a narrower operations scope. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "team-support",
+      "criterionName": "Team support",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-011-w4"
+          ],
+          "optionId": "austin-offer",
+          "rationale": "On team support, the winning option has the full team on site in Austin. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-011-l4"
+          ],
+          "optionId": "remote-offer",
+          "rationale": "On team support, the trailing option has a distributed team with strong written culture. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "Living in Austin for the next two years is a hard requirement stated by the graduate. Travel back monthly would be required by the remote role's team weeks.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "austin-constraint-offer",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Operations Analyst, remote-first company.",
+        "headlineFacts": [],
+        "id": "remote-offer",
+        "name": "Operations Analyst, remote-first company"
+      },
+      {
+        "description": "Operations Analyst, Austin based company.",
+        "headlineFacts": [],
+        "id": "austin-offer",
+        "name": "Operations Analyst, Austin based company"
+      }
+    ],
+    "question": "A graduate must live in Austin for family reasons. One offer pays more and is remote-first from another state; the Austin offer pays less and is based in Austin.",
+    "title": "Two offers, one must be in Austin: higher paid remote or Austin based?"
+  },
+  "evidence": [
+    {
+      "criterionId": "location-fit",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-w1",
+      "optionId": "austin-offer",
+      "quote": "Comparison notes: the option is based in Austin, meeting the stated requirement directly.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Operations Analyst, Austin based company: Location fit comparison",
+        "url": "https://sources.example.com/austin-constraint-offer/winner-location-fit"
+      },
+      "stance": "supports",
+      "summary": "For Operations Analyst, Austin based company, the option is based in Austin, meeting the stated requirement directly."
+    },
+    {
+      "criterionId": "total-comp",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-w2",
+      "optionId": "austin-offer",
+      "quote": "Comparison notes: the option pays 92,000 dollars in first year cash on the offer letter.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Operations Analyst, Austin based company: Total first-year compensation comparison",
+        "url": "https://sources.example.com/austin-constraint-offer/winner-total-comp"
+      },
+      "stance": "supports",
+      "summary": "For Operations Analyst, Austin based company, the option pays 92,000 dollars in first year cash on the offer letter."
+    },
+    {
+      "criterionId": "role-growth",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-w3",
+      "optionId": "austin-offer",
+      "quote": "Comparison notes: the option offers a broad operations scope on a growing team.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Operations Analyst, Austin based company: Role growth comparison",
+        "url": "https://sources.example.com/austin-constraint-offer/winner-role-growth"
+      },
+      "stance": "supports",
+      "summary": "For Operations Analyst, Austin based company, the option offers a broad operations scope on a growing team."
+    },
+    {
+      "criterionId": "team-support",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-w4",
+      "optionId": "austin-offer",
+      "quote": "Comparison notes: the option has the full team on site in Austin.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Operations Analyst, Austin based company: Team support comparison",
+        "url": "https://sources.example.com/austin-constraint-offer/winner-team-support"
+      },
+      "stance": "supports",
+      "summary": "For Operations Analyst, Austin based company, the option has the full team on site in Austin."
+    },
+    {
+      "criterionId": "location-fit",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-l1",
+      "optionId": "remote-offer",
+      "quote": "Comparison notes: the option requires monthly travel to another state for team weeks.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Operations Analyst, remote-first company: Location fit comparison",
+        "url": "https://sources.example.com/austin-constraint-offer/loser-location-fit"
+      },
+      "stance": "supports",
+      "summary": "For Operations Analyst, remote-first company, the option requires monthly travel to another state for team weeks."
+    },
+    {
+      "criterionId": "total-comp",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-l2",
+      "optionId": "remote-offer",
+      "quote": "Comparison notes: the option pays 108,000 dollars in first year cash on the offer letter.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Operations Analyst, remote-first company: Total first-year compensation comparison",
+        "url": "https://sources.example.com/austin-constraint-offer/loser-total-comp"
+      },
+      "stance": "supports",
+      "summary": "For Operations Analyst, remote-first company, the option pays 108,000 dollars in first year cash on the offer letter."
+    },
+    {
+      "criterionId": "role-growth",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-l3",
+      "optionId": "remote-offer",
+      "quote": "Comparison notes: the option offers a narrower operations scope.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Operations Analyst, remote-first company: Role growth comparison",
+        "url": "https://sources.example.com/austin-constraint-offer/loser-role-growth"
+      },
+      "stance": "supports",
+      "summary": "For Operations Analyst, remote-first company, the option offers a narrower operations scope."
+    },
+    {
+      "criterionId": "team-support",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-l4",
+      "optionId": "remote-offer",
+      "quote": "Comparison notes: the option has a distributed team with strong written culture.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Operations Analyst, remote-first company: Team support comparison",
+        "url": "https://sources.example.com/austin-constraint-offer/loser-team-support"
+      },
+      "stance": "supports",
+      "summary": "For Operations Analyst, remote-first company, the option has a distributed team with strong written culture."
+    },
+    {
+      "criterionId": "location-fit",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-l6",
+      "optionId": "remote-offer",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Operations Analyst, remote-first company: unverified roundup claim",
+        "url": "https://sources.example.com/austin-constraint-offer/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "total-comp",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-w5",
+      "optionId": "austin-offer",
+      "quote": "A reviewer notes a drawback for this option on total first-year compensation.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Operations Analyst, Austin based company: noted drawback",
+        "url": "https://sources.example.com/austin-constraint-offer/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Operations Analyst, Austin based company on total first-year compensation."
+    },
+    {
+      "criterionId": "location-fit",
+      "decisionId": "austin-constraint-offer",
+      "id": "ev-011-l5",
+      "optionId": "remote-offer",
+      "quote": "An article notes a drawback for this option on location fit.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Operations Analyst, remote-first company: noted drawback",
+        "url": "https://sources.example.com/austin-constraint-offer/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Operations Analyst, remote-first company on location fit."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "austin-offer",
+    "confidence": 67
+  },
+  "fixtureId": "bench-011",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Location fit for this decision.",
+        "id": "location-fit",
+        "name": "Location fit",
+        "weight": 0.3
+      },
+      {
+        "description": "Total first-year compensation for this decision.",
+        "id": "total-comp",
+        "name": "Total first-year compensation",
+        "weight": 0.3
+      },
+      {
+        "description": "Role growth for this decision.",
+        "id": "role-growth",
+        "name": "Role growth",
+        "weight": 0.25
+      },
+      {
+        "description": "Team support for this decision.",
+        "id": "team-support",
+        "name": "Team support",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "austin-constraint-offer",
+    "gatherTasks": [
+      {
+        "criterionId": "location-fit",
+        "id": "gt1",
+        "optionId": "austin-offer",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on location fit for Operations Analyst, Austin based company"
+      },
+      {
+        "criterionId": "total-comp",
+        "id": "gt2",
+        "optionId": "remote-offer",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on total first-year compensation for Operations Analyst, remote-first company"
+      },
+      {
+        "criterionId": "role-growth",
+        "id": "gt3",
+        "optionId": "austin-offer",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on role growth for Operations Analyst, Austin based company"
+      },
+      {
+        "criterionId": "team-support",
+        "id": "gt4",
+        "optionId": "remote-offer",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on team support for Operations Analyst, remote-first company"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "remote-offer",
+          "austin-offer"
+        ],
+        "text": "How do the options compare on location fit?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "remote-offer",
+          "austin-offer"
+        ],
+        "text": "How do the options compare on total first-year compensation?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "remote-offer",
+          "austin-offer"
+        ],
+        "text": "How do the options compare on role growth?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "remote-offer",
+          "austin-offer"
+        ],
+        "text": "How do the options compare on team support?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": "If the stated hard requirement in this case were dropped, the cheaper trailing option should be rescored as the call.",
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

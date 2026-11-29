@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "portfolio-output",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "research-program-vs-internship",
+      "evidenceIds": [
+        "ev-010-w1"
+      ],
+      "id": "cl-010-w1",
+      "importance": "high",
+      "optionId": "industry-internship",
+      "text": "The Industry internship, mid-size software company ships a production feature used by customers by summer end."
+    },
+    {
+      "criterionId": "mentorship",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "research-program-vs-internship",
+      "evidenceIds": [
+        "ev-010-w2"
+      ],
+      "id": "cl-010-w2",
+      "importance": "high",
+      "optionId": "industry-internship",
+      "text": "The Industry internship, mid-size software company pairs the intern with a staff engineer mentor."
+    },
+    {
+      "criterionId": "compensation",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "research-program-vs-internship",
+      "evidenceIds": [
+        "ev-010-w3"
+      ],
+      "id": "cl-010-w3",
+      "importance": "medium",
+      "optionId": "industry-internship",
+      "text": "The Industry internship, mid-size software company pays a market intern salary for 12 weeks."
+    },
+    {
+      "criterionId": "optionality",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "research-program-vs-internship",
+      "evidenceIds": [
+        "ev-010-w4"
+      ],
+      "id": "cl-010-w4",
+      "importance": "medium",
+      "optionId": "industry-internship",
+      "text": "The Industry internship, mid-size software company converts to a return offer path in most cohorts."
+    },
+    {
+      "criterionId": "portfolio-output",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "research-program-vs-internship",
+      "evidenceIds": [
+        "ev-010-l1"
+      ],
+      "id": "cl-010-l1",
+      "importance": "medium",
+      "optionId": "research-program",
+      "text": "The University summer research program ends with a workshop paper submission."
+    },
+    {
+      "criterionId": "mentorship",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "research-program-vs-internship",
+      "evidenceIds": [
+        "ev-010-l2"
+      ],
+      "id": "cl-010-l2",
+      "importance": "medium",
+      "optionId": "research-program",
+      "text": "The University summer research program pairs the student with a faculty mentor."
+    },
+    {
+      "criterionId": "compensation",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "research-program-vs-internship",
+      "evidenceIds": [
+        "ev-010-l3"
+      ],
+      "id": "cl-010-l3",
+      "importance": "high",
+      "optionId": "research-program",
+      "text": "The University summer research program pays a fixed stipend below intern market rates."
+    },
+    {
+      "criterionId": "optionality",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "research-program-vs-internship",
+      "evidenceIds": [
+        "ev-010-l4"
+      ],
+      "id": "cl-010-l4",
+      "importance": "medium",
+      "optionId": "research-program",
+      "text": "The University summer research program strengthens research applications more than industry ones."
+    },
+    {
+      "criterionId": "portfolio-output",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "research-program-vs-internship",
+      "evidenceIds": [
+        "ev-010-l6"
+      ],
+      "id": "cl-010-l5",
+      "importance": "low",
+      "optionId": "research-program",
+      "text": "The University summer research program is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "portfolio-output",
+      "criterionName": "Portfolio output",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-010-w1"
+          ],
+          "optionId": "industry-internship",
+          "rationale": "On portfolio output, the winning option ships a production feature used by customers by summer end. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-010-l1"
+          ],
+          "optionId": "research-program",
+          "rationale": "On portfolio output, the trailing option ends with a workshop paper submission. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "mentorship",
+      "criterionName": "Mentorship",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-010-w2"
+          ],
+          "optionId": "industry-internship",
+          "rationale": "On mentorship, the winning option pairs the intern with a staff engineer mentor. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-010-l2"
+          ],
+          "optionId": "research-program",
+          "rationale": "On mentorship, the trailing option pairs the student with a faculty mentor. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "compensation",
+      "criterionName": "Compensation",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-010-w3"
+          ],
+          "optionId": "industry-internship",
+          "rationale": "On compensation, the winning option pays a market intern salary for 12 weeks. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-010-l3"
+          ],
+          "optionId": "research-program",
+          "rationale": "On compensation, the trailing option pays a fixed stipend below intern market rates. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "optionality",
+      "criterionName": "Senior year optionality",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-010-w4"
+          ],
+          "optionId": "industry-internship",
+          "rationale": "On senior year optionality, the winning option converts to a return offer path in most cohorts. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-010-l4"
+          ],
+          "optionId": "research-program",
+          "rationale": "On senior year optionality, the trailing option strengthens research applications more than industry ones. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "The student plans to apply to both research roles and industry roles senior year, and values a shipped project and a letter from a known mentor.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "research-program-vs-internship",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Industry internship, mid-size software company.",
+        "headlineFacts": [],
+        "id": "industry-internship",
+        "name": "Industry internship, mid-size software company"
+      },
+      {
+        "description": "University summer research program.",
+        "headlineFacts": [],
+        "id": "research-program",
+        "name": "University summer research program"
+      }
+    ],
+    "question": "A junior chooses between a university research program with a stipend and an industry internship at a mid-size software company.",
+    "title": "Summer research program or industry internship for a junior?"
+  },
+  "evidence": [
+    {
+      "criterionId": "portfolio-output",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-w1",
+      "optionId": "industry-internship",
+      "quote": "Comparison notes: the option ships a production feature used by customers by summer end.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Industry internship, mid-size software company: Portfolio output comparison",
+        "url": "https://sources.example.com/research-program-vs-internship/winner-portfolio-output"
+      },
+      "stance": "supports",
+      "summary": "For Industry internship, mid-size software company, the option ships a production feature used by customers by summer end."
+    },
+    {
+      "criterionId": "mentorship",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-w2",
+      "optionId": "industry-internship",
+      "quote": "Comparison notes: the option pairs the intern with a staff engineer mentor.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Industry internship, mid-size software company: Mentorship comparison",
+        "url": "https://sources.example.com/research-program-vs-internship/winner-mentorship"
+      },
+      "stance": "supports",
+      "summary": "For Industry internship, mid-size software company, the option pairs the intern with a staff engineer mentor."
+    },
+    {
+      "criterionId": "compensation",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-w3",
+      "optionId": "industry-internship",
+      "quote": "Comparison notes: the option pays a market intern salary for 12 weeks.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Industry internship, mid-size software company: Compensation comparison",
+        "url": "https://sources.example.com/research-program-vs-internship/winner-compensation"
+      },
+      "stance": "supports",
+      "summary": "For Industry internship, mid-size software company, the option pays a market intern salary for 12 weeks."
+    },
+    {
+      "criterionId": "optionality",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-w4",
+      "optionId": "industry-internship",
+      "quote": "Comparison notes: the option converts to a return offer path in most cohorts.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Industry internship, mid-size software company: Senior year optionality comparison",
+        "url": "https://sources.example.com/research-program-vs-internship/winner-optionality"
+      },
+      "stance": "supports",
+      "summary": "For Industry internship, mid-size software company, the option converts to a return offer path in most cohorts."
+    },
+    {
+      "criterionId": "portfolio-output",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-l1",
+      "optionId": "research-program",
+      "quote": "Comparison notes: the option ends with a workshop paper submission.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "University summer research program: Portfolio output comparison",
+        "url": "https://sources.example.com/research-program-vs-internship/loser-portfolio-output"
+      },
+      "stance": "supports",
+      "summary": "For University summer research program, the option ends with a workshop paper submission."
+    },
+    {
+      "criterionId": "mentorship",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-l2",
+      "optionId": "research-program",
+      "quote": "Comparison notes: the option pairs the student with a faculty mentor.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "University summer research program: Mentorship comparison",
+        "url": "https://sources.example.com/research-program-vs-internship/loser-mentorship"
+      },
+      "stance": "supports",
+      "summary": "For University summer research program, the option pairs the student with a faculty mentor."
+    },
+    {
+      "criterionId": "compensation",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-l3",
+      "optionId": "research-program",
+      "quote": "Comparison notes: the option pays a fixed stipend below intern market rates.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "University summer research program: Compensation comparison",
+        "url": "https://sources.example.com/research-program-vs-internship/loser-compensation"
+      },
+      "stance": "supports",
+      "summary": "For University summer research program, the option pays a fixed stipend below intern market rates."
+    },
+    {
+      "criterionId": "optionality",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-l4",
+      "optionId": "research-program",
+      "quote": "Comparison notes: the option strengthens research applications more than industry ones.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "University summer research program: Senior year optionality comparison",
+        "url": "https://sources.example.com/research-program-vs-internship/loser-optionality"
+      },
+      "stance": "supports",
+      "summary": "For University summer research program, the option strengthens research applications more than industry ones."
+    },
+    {
+      "criterionId": "portfolio-output",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-l6",
+      "optionId": "research-program",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "University summer research program: unverified roundup claim",
+        "url": "https://sources.example.com/research-program-vs-internship/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "mentorship",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-w5",
+      "optionId": "industry-internship",
+      "quote": "A reviewer notes a drawback for this option on mentorship.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Industry internship, mid-size software company: noted drawback",
+        "url": "https://sources.example.com/research-program-vs-internship/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Industry internship, mid-size software company on mentorship."
+    },
+    {
+      "criterionId": "portfolio-output",
+      "decisionId": "research-program-vs-internship",
+      "id": "ev-010-l5",
+      "optionId": "research-program",
+      "quote": "An article notes a drawback for this option on portfolio output.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "University summer research program: noted drawback",
+        "url": "https://sources.example.com/research-program-vs-internship/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for University summer research program on portfolio output."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "industry-internship",
+    "confidence": 67
+  },
+  "fixtureId": "bench-010",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Portfolio output for this decision.",
+        "id": "portfolio-output",
+        "name": "Portfolio output",
+        "weight": 0.3
+      },
+      {
+        "description": "Mentorship for this decision.",
+        "id": "mentorship",
+        "name": "Mentorship",
+        "weight": 0.3
+      },
+      {
+        "description": "Compensation for this decision.",
+        "id": "compensation",
+        "name": "Compensation",
+        "weight": 0.25
+      },
+      {
+        "description": "Senior year optionality for this decision.",
+        "id": "optionality",
+        "name": "Senior year optionality",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "research-program-vs-internship",
+    "gatherTasks": [
+      {
+        "criterionId": "portfolio-output",
+        "id": "gt1",
+        "optionId": "industry-internship",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on portfolio output for Industry internship, mid-size software company"
+      },
+      {
+        "criterionId": "mentorship",
+        "id": "gt2",
+        "optionId": "research-program",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on mentorship for University summer research program"
+      },
+      {
+        "criterionId": "compensation",
+        "id": "gt3",
+        "optionId": "industry-internship",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on compensation for Industry internship, mid-size software company"
+      },
+      {
+        "criterionId": "optionality",
+        "id": "gt4",
+        "optionId": "research-program",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on senior year optionality for University summer research program"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "industry-internship",
+          "research-program"
+        ],
+        "text": "How do the options compare on portfolio output?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "industry-internship",
+          "research-program"
+        ],
+        "text": "How do the options compare on mentorship?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "industry-internship",
+          "research-program"
+        ],
+        "text": "How do the options compare on compensation?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "industry-internship",
+          "research-program"
+        ],
+        "text": "How do the options compare on senior year optionality?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

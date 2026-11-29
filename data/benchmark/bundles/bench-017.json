@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "noise-cancellation",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-vs-overear",
+      "evidenceIds": [
+        "ev-017-w1"
+      ],
+      "id": "cl-017-w1",
+      "importance": "high",
+      "optionId": "over-ear",
+      "text": "The Over-ear noise cancelling headphones measure strongest on cancellation in the cited tests."
+    },
+    {
+      "criterionId": "comfort",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-vs-overear",
+      "evidenceIds": [
+        "ev-017-w2"
+      ],
+      "id": "cl-017-w2",
+      "importance": "high",
+      "optionId": "over-ear",
+      "text": "The Over-ear noise cancelling headphones stay comfortable through long home study sessions."
+    },
+    {
+      "criterionId": "portability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-vs-overear",
+      "evidenceIds": [
+        "ev-017-w3"
+      ],
+      "id": "cl-017-w3",
+      "importance": "medium",
+      "optionId": "over-ear",
+      "text": "The Over-ear noise cancelling headphones are bulky to carry on the train."
+    },
+    {
+      "criterionId": "price-value",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "earbuds-vs-overear",
+      "evidenceIds": [
+        "ev-017-w4"
+      ],
+      "id": "cl-017-w4",
+      "importance": "medium",
+      "optionId": "over-ear",
+      "text": "The Over-ear noise cancelling headphones are listed at 348 dollars."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-vs-overear",
+      "evidenceIds": [
+        "ev-017-l1"
+      ],
+      "id": "cl-017-l1",
+      "importance": "medium",
+      "optionId": "earbuds",
+      "text": "The Premium wireless earbuds cancel noticeably less noise on the train measurements."
+    },
+    {
+      "criterionId": "comfort",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-vs-overear",
+      "evidenceIds": [
+        "ev-017-l2"
+      ],
+      "id": "cl-017-l2",
+      "importance": "medium",
+      "optionId": "earbuds",
+      "text": "The Premium wireless earbuds can ache after two hours for some wearers."
+    },
+    {
+      "criterionId": "portability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-vs-overear",
+      "evidenceIds": [
+        "ev-017-l3"
+      ],
+      "id": "cl-017-l3",
+      "importance": "high",
+      "optionId": "earbuds",
+      "text": "The Premium wireless earbuds fit in a pocket for the commute."
+    },
+    {
+      "criterionId": "price-value",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "earbuds-vs-overear",
+      "evidenceIds": [
+        "ev-017-l4"
+      ],
+      "id": "cl-017-l4",
+      "importance": "medium",
+      "optionId": "earbuds",
+      "text": "The Premium wireless earbuds are listed at 249 dollars."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "earbuds-vs-overear",
+      "evidenceIds": [
+        "ev-017-l6"
+      ],
+      "id": "cl-017-l5",
+      "importance": "low",
+      "optionId": "earbuds",
+      "text": "The Premium wireless earbuds is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "noise-cancellation",
+      "criterionName": "Noise cancellation",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-017-w1"
+          ],
+          "optionId": "over-ear",
+          "rationale": "On noise cancellation, the winning option measure strongest on cancellation in the cited tests. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-017-l1"
+          ],
+          "optionId": "earbuds",
+          "rationale": "On noise cancellation, the trailing option cancel noticeably less noise on the train measurements. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "comfort",
+      "criterionName": "Comfort for long wear",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-017-w2"
+          ],
+          "optionId": "over-ear",
+          "rationale": "On comfort for long wear, the winning option stay comfortable through long home study sessions. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-017-l2"
+          ],
+          "optionId": "earbuds",
+          "rationale": "On comfort for long wear, the trailing option can ache after two hours for some wearers. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "portability",
+      "criterionName": "Portability",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-017-w3"
+          ],
+          "optionId": "over-ear",
+          "rationale": "On portability, the winning option are bulky to carry on the train. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-017-l3"
+          ],
+          "optionId": "earbuds",
+          "rationale": "On portability, the trailing option fit in a pocket for the commute. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "price-value",
+      "criterionName": "Price and value",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-017-w4"
+          ],
+          "optionId": "over-ear",
+          "rationale": "On price and value, the winning option are listed at 348 dollars. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-017-l4"
+          ],
+          "optionId": "earbuds",
+          "rationale": "On price and value, the trailing option are listed at 249 dollars. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "Use splits evenly between a noisy train commute and long home study sessions. Pocket carry matters but is not decisive.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "earbuds-vs-overear",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Premium wireless earbuds.",
+        "headlineFacts": [],
+        "id": "earbuds",
+        "name": "Premium wireless earbuds"
+      },
+      {
+        "description": "Over-ear noise cancelling headphones.",
+        "headlineFacts": [],
+        "id": "over-ear",
+        "name": "Over-ear noise cancelling headphones"
+      }
+    ],
+    "question": "A graduate commuting by train and studying at home chooses between premium earbuds and over-ear noise cancelling headphones.",
+    "title": "Earbuds or over-ear headphones for a commuter who studies at home?"
+  },
+  "evidence": [
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-w1",
+      "optionId": "over-ear",
+      "quote": "Comparison notes: the option measure strongest on cancellation in the cited tests.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Over-ear noise cancelling headphones: Noise cancellation comparison",
+        "url": "https://sources.example.com/earbuds-vs-overear/winner-noise-cancellation"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear noise cancelling headphones, the option measure strongest on cancellation in the cited tests."
+    },
+    {
+      "criterionId": "comfort",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-w2",
+      "optionId": "over-ear",
+      "quote": "Comparison notes: the option stay comfortable through long home study sessions.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Over-ear noise cancelling headphones: Comfort for long wear comparison",
+        "url": "https://sources.example.com/earbuds-vs-overear/winner-comfort"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear noise cancelling headphones, the option stay comfortable through long home study sessions."
+    },
+    {
+      "criterionId": "portability",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-w3",
+      "optionId": "over-ear",
+      "quote": "Comparison notes: the option are bulky to carry on the train.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Over-ear noise cancelling headphones: Portability comparison",
+        "url": "https://sources.example.com/earbuds-vs-overear/winner-portability"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear noise cancelling headphones, the option are bulky to carry on the train."
+    },
+    {
+      "criterionId": "price-value",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-w4",
+      "optionId": "over-ear",
+      "quote": "Comparison notes: the option are listed at 348 dollars.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Over-ear noise cancelling headphones: Price and value comparison",
+        "url": "https://sources.example.com/earbuds-vs-overear/winner-price-value"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear noise cancelling headphones, the option are listed at 348 dollars."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-l1",
+      "optionId": "earbuds",
+      "quote": "Comparison notes: the option cancel noticeably less noise on the train measurements.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Premium wireless earbuds: Noise cancellation comparison",
+        "url": "https://sources.example.com/earbuds-vs-overear/loser-noise-cancellation"
+      },
+      "stance": "supports",
+      "summary": "For Premium wireless earbuds, the option cancel noticeably less noise on the train measurements."
+    },
+    {
+      "criterionId": "comfort",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-l2",
+      "optionId": "earbuds",
+      "quote": "Comparison notes: the option can ache after two hours for some wearers.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Premium wireless earbuds: Comfort for long wear comparison",
+        "url": "https://sources.example.com/earbuds-vs-overear/loser-comfort"
+      },
+      "stance": "supports",
+      "summary": "For Premium wireless earbuds, the option can ache after two hours for some wearers."
+    },
+    {
+      "criterionId": "portability",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-l3",
+      "optionId": "earbuds",
+      "quote": "Comparison notes: the option fit in a pocket for the commute.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Premium wireless earbuds: Portability comparison",
+        "url": "https://sources.example.com/earbuds-vs-overear/loser-portability"
+      },
+      "stance": "supports",
+      "summary": "For Premium wireless earbuds, the option fit in a pocket for the commute."
+    },
+    {
+      "criterionId": "price-value",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-l4",
+      "optionId": "earbuds",
+      "quote": "Comparison notes: the option are listed at 249 dollars.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Premium wireless earbuds: Price and value comparison",
+        "url": "https://sources.example.com/earbuds-vs-overear/loser-price-value"
+      },
+      "stance": "supports",
+      "summary": "For Premium wireless earbuds, the option are listed at 249 dollars."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-l6",
+      "optionId": "earbuds",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Premium wireless earbuds: unverified roundup claim",
+        "url": "https://sources.example.com/earbuds-vs-overear/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "comfort",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-w5",
+      "optionId": "over-ear",
+      "quote": "A reviewer notes a drawback for this option on comfort for long wear.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Over-ear noise cancelling headphones: noted drawback",
+        "url": "https://sources.example.com/earbuds-vs-overear/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Over-ear noise cancelling headphones on comfort for long wear."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "earbuds-vs-overear",
+      "id": "ev-017-l5",
+      "optionId": "earbuds",
+      "quote": "An article notes a drawback for this option on noise cancellation.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Premium wireless earbuds: noted drawback",
+        "url": "https://sources.example.com/earbuds-vs-overear/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Premium wireless earbuds on noise cancellation."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "over-ear",
+    "confidence": 67
+  },
+  "fixtureId": "bench-017",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Noise cancellation for this decision.",
+        "id": "noise-cancellation",
+        "name": "Noise cancellation",
+        "weight": 0.3
+      },
+      {
+        "description": "Comfort for long wear for this decision.",
+        "id": "comfort",
+        "name": "Comfort for long wear",
+        "weight": 0.3
+      },
+      {
+        "description": "Portability for this decision.",
+        "id": "portability",
+        "name": "Portability",
+        "weight": 0.25
+      },
+      {
+        "description": "Price and value for this decision.",
+        "id": "price-value",
+        "name": "Price and value",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "earbuds-vs-overear",
+    "gatherTasks": [
+      {
+        "criterionId": "noise-cancellation",
+        "id": "gt1",
+        "optionId": "over-ear",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on noise cancellation for Over-ear noise cancelling headphones"
+      },
+      {
+        "criterionId": "comfort",
+        "id": "gt2",
+        "optionId": "earbuds",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on comfort for long wear for Premium wireless earbuds"
+      },
+      {
+        "criterionId": "portability",
+        "id": "gt3",
+        "optionId": "over-ear",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on portability for Over-ear noise cancelling headphones"
+      },
+      {
+        "criterionId": "price-value",
+        "id": "gt4",
+        "optionId": "earbuds",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on price and value for Premium wireless earbuds"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "earbuds",
+          "over-ear"
+        ],
+        "text": "How do the options compare on noise cancellation?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "earbuds",
+          "over-ear"
+        ],
+        "text": "How do the options compare on comfort for long wear?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "earbuds",
+          "over-ear"
+        ],
+        "text": "How do the options compare on portability?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "earbuds",
+          "over-ear"
+        ],
+        "text": "How do the options compare on price and value?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

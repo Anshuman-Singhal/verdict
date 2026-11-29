@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "typing-feel",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "keyboard-choice",
+      "evidenceIds": [
+        "ev-020-w1"
+      ],
+      "id": "cl-020-w1",
+      "importance": "high",
+      "optionId": "mechanical-kb",
+      "text": "The Mechanical keyboard, tactile switches rate highest on typing feel in the cited reviews."
+    },
+    {
+      "criterionId": "noise",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "keyboard-choice",
+      "evidenceIds": [
+        "ev-020-w2"
+      ],
+      "id": "cl-020-w2",
+      "importance": "high",
+      "optionId": "mechanical-kb",
+      "text": "The Mechanical keyboard, tactile switches are clearly audible through a shared living space."
+    },
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "keyboard-choice",
+      "evidenceIds": [
+        "ev-020-w3"
+      ],
+      "id": "cl-020-w3",
+      "importance": "medium",
+      "optionId": "mechanical-kb",
+      "text": "The Mechanical keyboard, tactile switches cost 149 dollars on the listing."
+    },
+    {
+      "criterionId": "desk-fit",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "keyboard-choice",
+      "evidenceIds": [
+        "ev-020-w4"
+      ],
+      "id": "cl-020-w4",
+      "importance": "medium",
+      "optionId": "mechanical-kb",
+      "text": "The Mechanical keyboard, tactile switches are heavy and stay on the desk."
+    },
+    {
+      "criterionId": "typing-feel",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "keyboard-choice",
+      "evidenceIds": [
+        "ev-020-l1"
+      ],
+      "id": "cl-020-l1",
+      "importance": "medium",
+      "optionId": "lowprofile-kb",
+      "text": "The Low-profile keyboard, quiet switches rate well on typing feel in the cited reviews."
+    },
+    {
+      "criterionId": "noise",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "keyboard-choice",
+      "evidenceIds": [
+        "ev-020-l2"
+      ],
+      "id": "cl-020-l2",
+      "importance": "medium",
+      "optionId": "lowprofile-kb",
+      "text": "The Low-profile keyboard, quiet switches are quiet enough for evening work in shared space."
+    },
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "keyboard-choice",
+      "evidenceIds": [
+        "ev-020-l3"
+      ],
+      "id": "cl-020-l3",
+      "importance": "high",
+      "optionId": "lowprofile-kb",
+      "text": "The Low-profile keyboard, quiet switches cost 119 dollars on the listing."
+    },
+    {
+      "criterionId": "desk-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "keyboard-choice",
+      "evidenceIds": [
+        "ev-020-l4"
+      ],
+      "id": "cl-020-l4",
+      "importance": "medium",
+      "optionId": "lowprofile-kb",
+      "text": "The Low-profile keyboard, quiet switches are slim and easy to move between rooms."
+    },
+    {
+      "criterionId": "typing-feel",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "keyboard-choice",
+      "evidenceIds": [
+        "ev-020-l6"
+      ],
+      "id": "cl-020-l5",
+      "importance": "low",
+      "optionId": "lowprofile-kb",
+      "text": "The Low-profile keyboard, quiet switches is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "typing-feel",
+      "criterionName": "Typing feel",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-020-w1"
+          ],
+          "optionId": "mechanical-kb",
+          "rationale": "On typing feel, the winning option rate highest on typing feel in the cited reviews. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-020-l1"
+          ],
+          "optionId": "lowprofile-kb",
+          "rationale": "On typing feel, the trailing option rate well on typing feel in the cited reviews. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "noise",
+      "criterionName": "Noise in a shared space",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-020-w2"
+          ],
+          "optionId": "mechanical-kb",
+          "rationale": "On noise in a shared space, the winning option are clearly audible through a shared living space. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-020-l2"
+          ],
+          "optionId": "lowprofile-kb",
+          "rationale": "On noise in a shared space, the trailing option are quiet enough for evening work in shared space. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "total-cost",
+      "criterionName": "Total cost",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-020-w3"
+          ],
+          "optionId": "mechanical-kb",
+          "rationale": "On total cost, the winning option cost 149 dollars on the listing. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-020-l3"
+          ],
+          "optionId": "lowprofile-kb",
+          "rationale": "On total cost, the trailing option cost 119 dollars on the listing. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "desk-fit",
+      "criterionName": "Desk fit and portability",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-020-w4"
+          ],
+          "optionId": "mechanical-kb",
+          "rationale": "On desk fit and portability, the winning option are heavy and stay on the desk. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-020-l4"
+          ],
+          "optionId": "lowprofile-kb",
+          "rationale": "On desk fit and portability, the trailing option are slim and easy to move between rooms. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "Typing feel and sound both matter: work happens in a shared living space in the evenings.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "keyboard-choice",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Mechanical keyboard, tactile switches.",
+        "headlineFacts": [],
+        "id": "mechanical-kb",
+        "name": "Mechanical keyboard, tactile switches"
+      },
+      {
+        "description": "Low-profile keyboard, quiet switches.",
+        "headlineFacts": [],
+        "id": "lowprofile-kb",
+        "name": "Low-profile keyboard, quiet switches"
+      }
+    ],
+    "question": "A graduate who writes and codes all day chooses between a mechanical keyboard and a low-profile keyboard for a shared apartment desk.",
+    "title": "Mechanical or low-profile keyboard for a writer and coder?"
+  },
+  "evidence": [
+    {
+      "criterionId": "typing-feel",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-w1",
+      "optionId": "mechanical-kb",
+      "quote": "Comparison notes: the option rate highest on typing feel in the cited reviews.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Mechanical keyboard, tactile switches: Typing feel comparison",
+        "url": "https://sources.example.com/keyboard-choice/winner-typing-feel"
+      },
+      "stance": "supports",
+      "summary": "For Mechanical keyboard, tactile switches, the option rate highest on typing feel in the cited reviews."
+    },
+    {
+      "criterionId": "noise",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-w2",
+      "optionId": "mechanical-kb",
+      "quote": "Comparison notes: the option are clearly audible through a shared living space.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Mechanical keyboard, tactile switches: Noise in a shared space comparison",
+        "url": "https://sources.example.com/keyboard-choice/winner-noise"
+      },
+      "stance": "supports",
+      "summary": "For Mechanical keyboard, tactile switches, the option are clearly audible through a shared living space."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-w3",
+      "optionId": "mechanical-kb",
+      "quote": "Comparison notes: the option cost 149 dollars on the listing.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Mechanical keyboard, tactile switches: Total cost comparison",
+        "url": "https://sources.example.com/keyboard-choice/winner-total-cost"
+      },
+      "stance": "supports",
+      "summary": "For Mechanical keyboard, tactile switches, the option cost 149 dollars on the listing."
+    },
+    {
+      "criterionId": "desk-fit",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-w4",
+      "optionId": "mechanical-kb",
+      "quote": "Comparison notes: the option are heavy and stay on the desk.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Mechanical keyboard, tactile switches: Desk fit and portability comparison",
+        "url": "https://sources.example.com/keyboard-choice/winner-desk-fit"
+      },
+      "stance": "supports",
+      "summary": "For Mechanical keyboard, tactile switches, the option are heavy and stay on the desk."
+    },
+    {
+      "criterionId": "typing-feel",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-l1",
+      "optionId": "lowprofile-kb",
+      "quote": "Comparison notes: the option rate well on typing feel in the cited reviews.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Low-profile keyboard, quiet switches: Typing feel comparison",
+        "url": "https://sources.example.com/keyboard-choice/loser-typing-feel"
+      },
+      "stance": "supports",
+      "summary": "For Low-profile keyboard, quiet switches, the option rate well on typing feel in the cited reviews."
+    },
+    {
+      "criterionId": "noise",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-l2",
+      "optionId": "lowprofile-kb",
+      "quote": "Comparison notes: the option are quiet enough for evening work in shared space.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Low-profile keyboard, quiet switches: Noise in a shared space comparison",
+        "url": "https://sources.example.com/keyboard-choice/loser-noise"
+      },
+      "stance": "supports",
+      "summary": "For Low-profile keyboard, quiet switches, the option are quiet enough for evening work in shared space."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-l3",
+      "optionId": "lowprofile-kb",
+      "quote": "Comparison notes: the option cost 119 dollars on the listing.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Low-profile keyboard, quiet switches: Total cost comparison",
+        "url": "https://sources.example.com/keyboard-choice/loser-total-cost"
+      },
+      "stance": "supports",
+      "summary": "For Low-profile keyboard, quiet switches, the option cost 119 dollars on the listing."
+    },
+    {
+      "criterionId": "desk-fit",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-l4",
+      "optionId": "lowprofile-kb",
+      "quote": "Comparison notes: the option are slim and easy to move between rooms.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Low-profile keyboard, quiet switches: Desk fit and portability comparison",
+        "url": "https://sources.example.com/keyboard-choice/loser-desk-fit"
+      },
+      "stance": "supports",
+      "summary": "For Low-profile keyboard, quiet switches, the option are slim and easy to move between rooms."
+    },
+    {
+      "criterionId": "typing-feel",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-l6",
+      "optionId": "lowprofile-kb",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Low-profile keyboard, quiet switches: unverified roundup claim",
+        "url": "https://sources.example.com/keyboard-choice/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "noise",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-w5",
+      "optionId": "mechanical-kb",
+      "quote": "A reviewer notes a drawback for this option on noise in a shared space.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Mechanical keyboard, tactile switches: noted drawback",
+        "url": "https://sources.example.com/keyboard-choice/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Mechanical keyboard, tactile switches on noise in a shared space."
+    },
+    {
+      "criterionId": "typing-feel",
+      "decisionId": "keyboard-choice",
+      "id": "ev-020-l5",
+      "optionId": "lowprofile-kb",
+      "quote": "An article notes a drawback for this option on typing feel.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Low-profile keyboard, quiet switches: noted drawback",
+        "url": "https://sources.example.com/keyboard-choice/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Low-profile keyboard, quiet switches on typing feel."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "mechanical-kb",
+    "confidence": 67
+  },
+  "fixtureId": "bench-020",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Typing feel for this decision.",
+        "id": "typing-feel",
+        "name": "Typing feel",
+        "weight": 0.3
+      },
+      {
+        "description": "Noise in a shared space for this decision.",
+        "id": "noise",
+        "name": "Noise in a shared space",
+        "weight": 0.3
+      },
+      {
+        "description": "Total cost for this decision.",
+        "id": "total-cost",
+        "name": "Total cost",
+        "weight": 0.25
+      },
+      {
+        "description": "Desk fit and portability for this decision.",
+        "id": "desk-fit",
+        "name": "Desk fit and portability",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "keyboard-choice",
+    "gatherTasks": [
+      {
+        "criterionId": "typing-feel",
+        "id": "gt1",
+        "optionId": "mechanical-kb",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on typing feel for Mechanical keyboard, tactile switches"
+      },
+      {
+        "criterionId": "noise",
+        "id": "gt2",
+        "optionId": "lowprofile-kb",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on noise in a shared space for Low-profile keyboard, quiet switches"
+      },
+      {
+        "criterionId": "total-cost",
+        "id": "gt3",
+        "optionId": "mechanical-kb",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on total cost for Mechanical keyboard, tactile switches"
+      },
+      {
+        "criterionId": "desk-fit",
+        "id": "gt4",
+        "optionId": "lowprofile-kb",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on desk fit and portability for Low-profile keyboard, quiet switches"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "mechanical-kb",
+          "lowprofile-kb"
+        ],
+        "text": "How do the options compare on typing feel?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "mechanical-kb",
+          "lowprofile-kb"
+        ],
+        "text": "How do the options compare on noise in a shared space?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "mechanical-kb",
+          "lowprofile-kb"
+        ],
+        "text": "How do the options compare on total cost?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "mechanical-kb",
+          "lowprofile-kb"
+        ],
+        "text": "How do the options compare on desk fit and portability?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

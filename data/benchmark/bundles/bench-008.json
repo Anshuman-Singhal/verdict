@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "travel-ultraportable-near-tie",
+      "evidenceIds": [
+        "ev-008-w1"
+      ],
+      "id": "cl-008-w1",
+      "importance": "high",
+      "optionId": "travel-a",
+      "text": "The HP EliteBook 840 (travel configuration) is listed at 1249 dollars in the travel configuration."
+    },
+    {
+      "criterionId": "battery-portability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "travel-ultraportable-near-tie",
+      "evidenceIds": [
+        "ev-008-w2"
+      ],
+      "id": "cl-008-w2",
+      "importance": "high",
+      "optionId": "travel-a",
+      "text": "The HP EliteBook 840 (travel configuration) tested at about 13 hours of battery and weighs 2.9 pounds."
+    },
+    {
+      "criterionId": "keyboard-build",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "travel-ultraportable-near-tie",
+      "evidenceIds": [
+        "ev-008-w3"
+      ],
+      "id": "cl-008-w3",
+      "importance": "medium",
+      "optionId": "travel-a",
+      "text": "The HP EliteBook 840 (travel configuration) has a well regarded keyboard in the cited review."
+    },
+    {
+      "criterionId": "support",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "travel-ultraportable-near-tie",
+      "evidenceIds": [
+        "ev-008-w4"
+      ],
+      "id": "cl-008-w4",
+      "importance": "medium",
+      "optionId": "travel-a",
+      "text": "The HP EliteBook 840 (travel configuration) includes a three year on-site warranty."
+    },
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "travel-ultraportable-near-tie",
+      "evidenceIds": [
+        "ev-008-l1"
+      ],
+      "id": "cl-008-l1",
+      "importance": "medium",
+      "optionId": "travel-b",
+      "text": "The Lenovo ThinkPad X1 Carbon (travel configuration) is listed at 1279 dollars in the travel configuration."
+    },
+    {
+      "criterionId": "battery-portability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "travel-ultraportable-near-tie",
+      "evidenceIds": [
+        "ev-008-l2"
+      ],
+      "id": "cl-008-l2",
+      "importance": "medium",
+      "optionId": "travel-b",
+      "text": "The Lenovo ThinkPad X1 Carbon (travel configuration) tested at about 12.5 hours of battery and weighs 3.0 pounds."
+    },
+    {
+      "criterionId": "keyboard-build",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "travel-ultraportable-near-tie",
+      "evidenceIds": [
+        "ev-008-l3"
+      ],
+      "id": "cl-008-l3",
+      "importance": "high",
+      "optionId": "travel-b",
+      "text": "The Lenovo ThinkPad X1 Carbon (travel configuration) has a well regarded keyboard in the cited review."
+    },
+    {
+      "criterionId": "support",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "travel-ultraportable-near-tie",
+      "evidenceIds": [
+        "ev-008-l4"
+      ],
+      "id": "cl-008-l4",
+      "importance": "medium",
+      "optionId": "travel-b",
+      "text": "The Lenovo ThinkPad X1 Carbon (travel configuration) includes a three year depot warranty."
+    },
+    {
+      "criterionId": "total-cost",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "travel-ultraportable-near-tie",
+      "evidenceIds": [
+        "ev-008-l6"
+      ],
+      "id": "cl-008-l5",
+      "importance": "low",
+      "optionId": "travel-b",
+      "text": "The Lenovo ThinkPad X1 Carbon (travel configuration) is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "total-cost",
+      "criterionName": "Total cost",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-008-w1"
+          ],
+          "optionId": "travel-a",
+          "rationale": "On total cost, the winning option is listed at 1249 dollars in the travel configuration. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-008-l1"
+          ],
+          "optionId": "travel-b",
+          "rationale": "On total cost, the trailing option is listed at 1279 dollars in the travel configuration. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "battery-portability",
+      "criterionName": "Battery and portability",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-008-w2"
+          ],
+          "optionId": "travel-a",
+          "rationale": "On battery and portability, the winning option tested at about 13 hours of battery and weighs 2.9 pounds. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-008-l2"
+          ],
+          "optionId": "travel-b",
+          "rationale": "On battery and portability, the trailing option tested at about 12.5 hours of battery and weighs 3.0 pounds. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "keyboard-build",
+      "criterionName": "Keyboard and build",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-008-w3"
+          ],
+          "optionId": "travel-a",
+          "rationale": "On keyboard and build, the winning option has a well regarded keyboard in the cited review. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-008-l3"
+          ],
+          "optionId": "travel-b",
+          "rationale": "On keyboard and build, the trailing option has a well regarded keyboard in the cited review. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "support",
+      "criterionName": "Support and warranty",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-008-w4"
+          ],
+          "optionId": "travel-a",
+          "rationale": "On support and warranty, the winning option includes a three year on-site warranty. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        },
+        {
+          "claimIds": [
+            "cl-008-l4"
+          ],
+          "optionId": "travel-b",
+          "rationale": "On support and warranty, the trailing option includes a three year depot warranty. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "Weekly air travel. Both machines meet the budget and the required software list; differences are small on every criterion.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "travel-ultraportable-near-tie",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "HP EliteBook 840 (travel configuration).",
+        "headlineFacts": [],
+        "id": "travel-a",
+        "name": "HP EliteBook 840 (travel configuration)"
+      },
+      {
+        "description": "Lenovo ThinkPad X1 Carbon (travel configuration).",
+        "headlineFacts": [],
+        "id": "travel-b",
+        "name": "Lenovo ThinkPad X1 Carbon (travel configuration)"
+      }
+    ],
+    "question": "A new graduate traveling weekly chooses between two 14 inch ultraportables with near identical prices, weight, and battery results.",
+    "title": "Two travel ultraportables for a consultant: a near tie."
+  },
+  "evidence": [
+    {
+      "criterionId": "total-cost",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-w1",
+      "optionId": "travel-a",
+      "quote": "Comparison notes: the option is listed at 1249 dollars in the travel configuration.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "HP EliteBook 840 (travel configuration): Total cost comparison",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/winner-total-cost"
+      },
+      "stance": "supports",
+      "summary": "For HP EliteBook 840 (travel configuration), the option is listed at 1249 dollars in the travel configuration."
+    },
+    {
+      "criterionId": "battery-portability",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-w2",
+      "optionId": "travel-a",
+      "quote": "Comparison notes: the option tested at about 13 hours of battery and weighs 2.9 pounds.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "HP EliteBook 840 (travel configuration): Battery and portability comparison",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/winner-battery-portability"
+      },
+      "stance": "supports",
+      "summary": "For HP EliteBook 840 (travel configuration), the option tested at about 13 hours of battery and weighs 2.9 pounds."
+    },
+    {
+      "criterionId": "keyboard-build",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-w3",
+      "optionId": "travel-a",
+      "quote": "Comparison notes: the option has a well regarded keyboard in the cited review.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "HP EliteBook 840 (travel configuration): Keyboard and build comparison",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/winner-keyboard-build"
+      },
+      "stance": "supports",
+      "summary": "For HP EliteBook 840 (travel configuration), the option has a well regarded keyboard in the cited review."
+    },
+    {
+      "criterionId": "support",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-w4",
+      "optionId": "travel-a",
+      "quote": "Comparison notes: the option includes a three year on-site warranty.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "HP EliteBook 840 (travel configuration): Support and warranty comparison",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/winner-support"
+      },
+      "stance": "supports",
+      "summary": "For HP EliteBook 840 (travel configuration), the option includes a three year on-site warranty."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-l1",
+      "optionId": "travel-b",
+      "quote": "Comparison notes: the option is listed at 1279 dollars in the travel configuration.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Lenovo ThinkPad X1 Carbon (travel configuration): Total cost comparison",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/loser-total-cost"
+      },
+      "stance": "supports",
+      "summary": "For Lenovo ThinkPad X1 Carbon (travel configuration), the option is listed at 1279 dollars in the travel configuration."
+    },
+    {
+      "criterionId": "battery-portability",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-l2",
+      "optionId": "travel-b",
+      "quote": "Comparison notes: the option tested at about 12.5 hours of battery and weighs 3.0 pounds.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Lenovo ThinkPad X1 Carbon (travel configuration): Battery and portability comparison",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/loser-battery-portability"
+      },
+      "stance": "supports",
+      "summary": "For Lenovo ThinkPad X1 Carbon (travel configuration), the option tested at about 12.5 hours of battery and weighs 3.0 pounds."
+    },
+    {
+      "criterionId": "keyboard-build",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-l3",
+      "optionId": "travel-b",
+      "quote": "Comparison notes: the option has a well regarded keyboard in the cited review.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Lenovo ThinkPad X1 Carbon (travel configuration): Keyboard and build comparison",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/loser-keyboard-build"
+      },
+      "stance": "supports",
+      "summary": "For Lenovo ThinkPad X1 Carbon (travel configuration), the option has a well regarded keyboard in the cited review."
+    },
+    {
+      "criterionId": "support",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-l4",
+      "optionId": "travel-b",
+      "quote": "Comparison notes: the option includes a three year depot warranty.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Lenovo ThinkPad X1 Carbon (travel configuration): Support and warranty comparison",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/loser-support"
+      },
+      "stance": "supports",
+      "summary": "For Lenovo ThinkPad X1 Carbon (travel configuration), the option includes a three year depot warranty."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-l6",
+      "optionId": "travel-b",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Lenovo ThinkPad X1 Carbon (travel configuration): unverified roundup claim",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "battery-portability",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-w5",
+      "optionId": "travel-a",
+      "quote": "A reviewer notes a drawback for this option on battery and portability.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "HP EliteBook 840 (travel configuration): noted drawback",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for HP EliteBook 840 (travel configuration) on battery and portability."
+    },
+    {
+      "criterionId": "total-cost",
+      "decisionId": "travel-ultraportable-near-tie",
+      "id": "ev-008-l5",
+      "optionId": "travel-b",
+      "quote": "An article notes a drawback for this option on total cost.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Lenovo ThinkPad X1 Carbon (travel configuration): noted drawback",
+        "url": "https://sources.example.com/travel-ultraportable-near-tie/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Lenovo ThinkPad X1 Carbon (travel configuration) on total cost."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "travel-a",
+    "confidence": 54
+  },
+  "fixtureId": "bench-008",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Total cost for this decision.",
+        "id": "total-cost",
+        "name": "Total cost",
+        "weight": 0.3
+      },
+      {
+        "description": "Battery and portability for this decision.",
+        "id": "battery-portability",
+        "name": "Battery and portability",
+        "weight": 0.3
+      },
+      {
+        "description": "Keyboard and build for this decision.",
+        "id": "keyboard-build",
+        "name": "Keyboard and build",
+        "weight": 0.25
+      },
+      {
+        "description": "Support and warranty for this decision.",
+        "id": "support",
+        "name": "Support and warranty",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "travel-ultraportable-near-tie",
+    "gatherTasks": [
+      {
+        "criterionId": "total-cost",
+        "id": "gt1",
+        "optionId": "travel-a",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on total cost for HP EliteBook 840 (travel configuration)"
+      },
+      {
+        "criterionId": "battery-portability",
+        "id": "gt2",
+        "optionId": "travel-b",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on battery and portability for Lenovo ThinkPad X1 Carbon (travel configuration)"
+      },
+      {
+        "criterionId": "keyboard-build",
+        "id": "gt3",
+        "optionId": "travel-a",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on keyboard and build for HP EliteBook 840 (travel configuration)"
+      },
+      {
+        "criterionId": "support",
+        "id": "gt4",
+        "optionId": "travel-b",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on support and warranty for Lenovo ThinkPad X1 Carbon (travel configuration)"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "travel-a",
+          "travel-b"
+        ],
+        "text": "How do the options compare on total cost?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "travel-a",
+          "travel-b"
+        ],
+        "text": "How do the options compare on battery and portability?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "travel-a",
+          "travel-b"
+        ],
+        "text": "How do the options compare on keyboard and build?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "travel-a",
+          "travel-b"
+        ],
+        "text": "How do the options compare on support and warranty?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

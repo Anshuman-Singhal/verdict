@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdict, Shared Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/app/css/tokens.css">
+<link rel="stylesheet" href="/app/css/app.css">
+<link rel="stylesheet" href="/app/css/print.css">
+</head>
+<body>
+<div class="page">
+  <div class="masthead-rule-top"></div>
+  <header class="masthead">
+    <div class="masthead-left">
+      <a class="wordmark" href="/">Verdict</a>
+      <span class="masthead-divider" aria-hidden="true"></span>
+      <span class="label descriptor">Shared Report</span>
+    </div>
+    <nav><a href="/">New Decision</a></nav>
+  </header>
+  <p class="folio-line" id="share-folio"></p>
+  <main id="share-main">
+    <p class="loading-line">Loading report.</p>
+  </main>
+  <footer class="footer-line">
+    <span>Made with Verdict.</span>
+    <span><a href="/">Run a decision of your own</a></span>
+  </footer>
+</div>
+<div id="popover-root"></div>
+
+<script src="/app/js/store.js"></script>
+<script src="/app/js/api-client.js"></script>
+<script src="/app/js/components/score-table.js"></script>
+<script src="/app/js/components/tradeoff-list.js"></script>
+<script src="/app/js/components/citation-list.js"></script>
+<script src="/app/js/components/verdict-card.js"></script>
+<script src="/app/js/components/share-bar.js"></script>
+<script src="/app/js/views/share-view.js"></script>
+</body>
+</html>

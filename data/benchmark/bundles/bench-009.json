@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "role-scope",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "two-offers-close-comp",
+      "evidenceIds": [
+        "ev-009-w1"
+      ],
+      "id": "cl-009-w1",
+      "importance": "high",
+      "optionId": "growth-offer",
+      "text": "The Business Analyst, growth-stage company owns a full customer segment analysis from the first quarter."
+    },
+    {
+      "criterionId": "total-comp",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "two-offers-close-comp",
+      "evidenceIds": [
+        "ev-009-w2"
+      ],
+      "id": "cl-009-w2",
+      "importance": "high",
+      "optionId": "growth-offer",
+      "text": "The Business Analyst, growth-stage company pays 118,000 dollars in first year cash on the offer letter."
+    },
+    {
+      "criterionId": "learning",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "two-offers-close-comp",
+      "evidenceIds": [
+        "ev-009-w3"
+      ],
+      "id": "cl-009-w3",
+      "importance": "medium",
+      "optionId": "growth-offer",
+      "text": "The Business Analyst, growth-stage company pairs the analyst with a senior operator on a 5 person team."
+    },
+    {
+      "criterionId": "stability",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "two-offers-close-comp",
+      "evidenceIds": [
+        "ev-009-w4"
+      ],
+      "id": "cl-009-w4",
+      "importance": "medium",
+      "optionId": "growth-offer",
+      "text": "The Business Analyst, growth-stage company is at a funded growth company with normal early stage risk."
+    },
+    {
+      "criterionId": "role-scope",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "two-offers-close-comp",
+      "evidenceIds": [
+        "ev-009-l1"
+      ],
+      "id": "cl-009-l1",
+      "importance": "medium",
+      "optionId": "steady-offer",
+      "text": "The Business Analyst, established firm rotates through reporting queues for the first year."
+    },
+    {
+      "criterionId": "total-comp",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "two-offers-close-comp",
+      "evidenceIds": [
+        "ev-009-l2"
+      ],
+      "id": "cl-009-l2",
+      "importance": "medium",
+      "optionId": "steady-offer",
+      "text": "The Business Analyst, established firm pays 110,000 dollars in first year cash on the offer letter."
+    },
+    {
+      "criterionId": "learning",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "two-offers-close-comp",
+      "evidenceIds": [
+        "ev-009-l3"
+      ],
+      "id": "cl-009-l3",
+      "importance": "high",
+      "optionId": "steady-offer",
+      "text": "The Business Analyst, established firm runs a formal training program with a large cohort."
+    },
+    {
+      "criterionId": "stability",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "two-offers-close-comp",
+      "evidenceIds": [
+        "ev-009-l4"
+      ],
+      "id": "cl-009-l4",
+      "importance": "medium",
+      "optionId": "steady-offer",
+      "text": "The Business Analyst, established firm is at a profitable established firm."
+    },
+    {
+      "criterionId": "role-scope",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "two-offers-close-comp",
+      "evidenceIds": [
+        "ev-009-l6"
+      ],
+      "id": "cl-009-l5",
+      "importance": "low",
+      "optionId": "steady-offer",
+      "text": "The Business Analyst, established firm is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "role-scope",
+      "criterionName": "Role scope",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-009-w1"
+          ],
+          "optionId": "growth-offer",
+          "rationale": "On role scope, the winning option owns a full customer segment analysis from the first quarter. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-009-l1"
+          ],
+          "optionId": "steady-offer",
+          "rationale": "On role scope, the trailing option rotates through reporting queues for the first year. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "total-comp",
+      "criterionName": "Total first-year compensation",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-009-w2"
+          ],
+          "optionId": "growth-offer",
+          "rationale": "On total first-year compensation, the winning option pays 118,000 dollars in first year cash on the offer letter. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-009-l2"
+          ],
+          "optionId": "steady-offer",
+          "rationale": "On total first-year compensation, the trailing option pays 110,000 dollars in first year cash on the offer letter. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "learning",
+      "criterionName": "Learning and mentorship",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-009-w3"
+          ],
+          "optionId": "growth-offer",
+          "rationale": "On learning and mentorship, the winning option pairs the analyst with a senior operator on a 5 person team. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-009-l3"
+          ],
+          "optionId": "steady-offer",
+          "rationale": "On learning and mentorship, the trailing option runs a formal training program with a large cohort. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "stability",
+      "criterionName": "Stability",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-009-w4"
+          ],
+          "optionId": "growth-offer",
+          "rationale": "On stability, the winning option is at a funded growth company with normal early stage risk. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-009-l4"
+          ],
+          "optionId": "steady-offer",
+          "rationale": "On stability, the trailing option is at a profitable established firm. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "The graduate values scope and learning speed over the small cash difference, and has no location constraint.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "two-offers-close-comp",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Business Analyst, established firm.",
+        "headlineFacts": [],
+        "id": "steady-offer",
+        "name": "Business Analyst, established firm"
+      },
+      {
+        "description": "Business Analyst, growth-stage company.",
+        "headlineFacts": [],
+        "id": "growth-offer",
+        "name": "Business Analyst, growth-stage company"
+      }
+    ],
+    "question": "Two new-grad analyst offers differ by only 8000 dollars in first year cash. One joins a small growth team with broader scope; the other a large steady team.",
+    "title": "Two analyst offers with close compensation: growth team or steady team?"
+  },
+  "evidence": [
+    {
+      "criterionId": "role-scope",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-w1",
+      "optionId": "growth-offer",
+      "quote": "Comparison notes: the option owns a full customer segment analysis from the first quarter.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Business Analyst, growth-stage company: Role scope comparison",
+        "url": "https://sources.example.com/two-offers-close-comp/winner-role-scope"
+      },
+      "stance": "supports",
+      "summary": "For Business Analyst, growth-stage company, the option owns a full customer segment analysis from the first quarter."
+    },
+    {
+      "criterionId": "total-comp",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-w2",
+      "optionId": "growth-offer",
+      "quote": "Comparison notes: the option pays 118,000 dollars in first year cash on the offer letter.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Business Analyst, growth-stage company: Total first-year compensation comparison",
+        "url": "https://sources.example.com/two-offers-close-comp/winner-total-comp"
+      },
+      "stance": "supports",
+      "summary": "For Business Analyst, growth-stage company, the option pays 118,000 dollars in first year cash on the offer letter."
+    },
+    {
+      "criterionId": "learning",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-w3",
+      "optionId": "growth-offer",
+      "quote": "Comparison notes: the option pairs the analyst with a senior operator on a 5 person team.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Business Analyst, growth-stage company: Learning and mentorship comparison",
+        "url": "https://sources.example.com/two-offers-close-comp/winner-learning"
+      },
+      "stance": "supports",
+      "summary": "For Business Analyst, growth-stage company, the option pairs the analyst with a senior operator on a 5 person team."
+    },
+    {
+      "criterionId": "stability",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-w4",
+      "optionId": "growth-offer",
+      "quote": "Comparison notes: the option is at a funded growth company with normal early stage risk.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Business Analyst, growth-stage company: Stability comparison",
+        "url": "https://sources.example.com/two-offers-close-comp/winner-stability"
+      },
+      "stance": "supports",
+      "summary": "For Business Analyst, growth-stage company, the option is at a funded growth company with normal early stage risk."
+    },
+    {
+      "criterionId": "role-scope",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-l1",
+      "optionId": "steady-offer",
+      "quote": "Comparison notes: the option rotates through reporting queues for the first year.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Business Analyst, established firm: Role scope comparison",
+        "url": "https://sources.example.com/two-offers-close-comp/loser-role-scope"
+      },
+      "stance": "supports",
+      "summary": "For Business Analyst, established firm, the option rotates through reporting queues for the first year."
+    },
+    {
+      "criterionId": "total-comp",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-l2",
+      "optionId": "steady-offer",
+      "quote": "Comparison notes: the option pays 110,000 dollars in first year cash on the offer letter.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Business Analyst, established firm: Total first-year compensation comparison",
+        "url": "https://sources.example.com/two-offers-close-comp/loser-total-comp"
+      },
+      "stance": "supports",
+      "summary": "For Business Analyst, established firm, the option pays 110,000 dollars in first year cash on the offer letter."
+    },
+    {
+      "criterionId": "learning",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-l3",
+      "optionId": "steady-offer",
+      "quote": "Comparison notes: the option runs a formal training program with a large cohort.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Business Analyst, established firm: Learning and mentorship comparison",
+        "url": "https://sources.example.com/two-offers-close-comp/loser-learning"
+      },
+      "stance": "supports",
+      "summary": "For Business Analyst, established firm, the option runs a formal training program with a large cohort."
+    },
+    {
+      "criterionId": "stability",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-l4",
+      "optionId": "steady-offer",
+      "quote": "Comparison notes: the option is at a profitable established firm.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Business Analyst, established firm: Stability comparison",
+        "url": "https://sources.example.com/two-offers-close-comp/loser-stability"
+      },
+      "stance": "supports",
+      "summary": "For Business Analyst, established firm, the option is at a profitable established firm."
+    },
+    {
+      "criterionId": "role-scope",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-l6",
+      "optionId": "steady-offer",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Business Analyst, established firm: unverified roundup claim",
+        "url": "https://sources.example.com/two-offers-close-comp/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "total-comp",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-w5",
+      "optionId": "growth-offer",
+      "quote": "A reviewer notes a drawback for this option on total first-year compensation.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Business Analyst, growth-stage company: noted drawback",
+        "url": "https://sources.example.com/two-offers-close-comp/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Business Analyst, growth-stage company on total first-year compensation."
+    },
+    {
+      "criterionId": "role-scope",
+      "decisionId": "two-offers-close-comp",
+      "id": "ev-009-l5",
+      "optionId": "steady-offer",
+      "quote": "An article notes a drawback for this option on role scope.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Business Analyst, established firm: noted drawback",
+        "url": "https://sources.example.com/two-offers-close-comp/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Business Analyst, established firm on role scope."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "growth-offer",
+    "confidence": 65
+  },
+  "fixtureId": "bench-009",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Role scope for this decision.",
+        "id": "role-scope",
+        "name": "Role scope",
+        "weight": 0.3
+      },
+      {
+        "description": "Total first-year compensation for this decision.",
+        "id": "total-comp",
+        "name": "Total first-year compensation",
+        "weight": 0.3
+      },
+      {
+        "description": "Learning and mentorship for this decision.",
+        "id": "learning",
+        "name": "Learning and mentorship",
+        "weight": 0.25
+      },
+      {
+        "description": "Stability for this decision.",
+        "id": "stability",
+        "name": "Stability",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "two-offers-close-comp",
+    "gatherTasks": [
+      {
+        "criterionId": "role-scope",
+        "id": "gt1",
+        "optionId": "growth-offer",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on role scope for Business Analyst, growth-stage company"
+      },
+      {
+        "criterionId": "total-comp",
+        "id": "gt2",
+        "optionId": "steady-offer",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on total first-year compensation for Business Analyst, established firm"
+      },
+      {
+        "criterionId": "learning",
+        "id": "gt3",
+        "optionId": "growth-offer",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on learning and mentorship for Business Analyst, growth-stage company"
+      },
+      {
+        "criterionId": "stability",
+        "id": "gt4",
+        "optionId": "steady-offer",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on stability for Business Analyst, established firm"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "steady-offer",
+          "growth-offer"
+        ],
+        "text": "How do the options compare on role scope?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "steady-offer",
+          "growth-offer"
+        ],
+        "text": "How do the options compare on total first-year compensation?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "steady-offer",
+          "growth-offer"
+        ],
+        "text": "How do the options compare on learning and mentorship?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "steady-offer",
+          "growth-offer"
+        ],
+        "text": "How do the options compare on stability?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

@@ -1,0 +1,30 @@
+/* Verdict design tokens, DESIGN Section 3.1 and 4.1. Exact hex values. */
+:root {
+  --paper: #FAF8F3;
+  --paper-raised: #FFFEFA;
+  --paper-sunken: #F2EFE7;
+  --ink: #171512;
+  --ink-hover: #2A2723;
+  --ink-secondary: #57534B;
+  --ink-tertiary: #8B877B;
+  --hairline: #E2DED3;
+  --hairline-strong: #C9C4B4;
+  --accent: #9E2B1E;
+  --accent-hover: #7C2115;
+  --accent-tint: #F8ECE9;
+  --confidence-high: #205B35;
+  --confidence-mid: #8C5A00;
+  --confidence-low: #9E2B1E;
+  --critic: #9C3D12;
+  --critic-tint: #FAF0E6;
+  --success: #205B35;
+  --success-tint: #EAF1EB;
+  --focus-ring: #9E2B1E;
+
+  --font-serif: "Fraunces", "Source Serif 4", Georgia, "Times New Roman", Times, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", Consolas, "Liberation Mono", Menlo, monospace;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --card-shadow: 0 1px 2px rgba(23, 21, 18, 0.06), 0 8px 24px rgba(23, 21, 18, 0.05);
+}

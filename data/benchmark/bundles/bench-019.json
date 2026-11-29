@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "call-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "call-quality-first",
+      "evidenceIds": [
+        "ev-019-w1"
+      ],
+      "id": "cl-019-w1",
+      "importance": "high",
+      "optionId": "call-first",
+      "text": "The Over-ear model with the strongest measured microphone measure clearest on microphone tests in wind and office noise."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "call-quality-first",
+      "evidenceIds": [
+        "ev-019-w2"
+      ],
+      "id": "cl-019-w2",
+      "importance": "high",
+      "optionId": "call-first",
+      "text": "The Over-ear model with the strongest measured microphone cancel noise well in the cited measurements."
+    },
+    {
+      "criterionId": "comfort",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "call-quality-first",
+      "evidenceIds": [
+        "ev-019-w3"
+      ],
+      "id": "cl-019-w3",
+      "importance": "medium",
+      "optionId": "call-first",
+      "text": "The Over-ear model with the strongest measured microphone stay comfortable through long call days."
+    },
+    {
+      "criterionId": "price-value",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "call-quality-first",
+      "evidenceIds": [
+        "ev-019-w4"
+      ],
+      "id": "cl-019-w4",
+      "importance": "medium",
+      "optionId": "call-first",
+      "text": "The Over-ear model with the strongest measured microphone are listed at 379 dollars."
+    },
+    {
+      "criterionId": "call-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "call-quality-first",
+      "evidenceIds": [
+        "ev-019-l1"
+      ],
+      "id": "cl-019-l1",
+      "importance": "medium",
+      "optionId": "music-first",
+      "text": "The Over-ear model tuned for music measure average on microphone tests."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "call-quality-first",
+      "evidenceIds": [
+        "ev-019-l2"
+      ],
+      "id": "cl-019-l2",
+      "importance": "medium",
+      "optionId": "music-first",
+      "text": "The Over-ear model tuned for music cancel noise well in the cited measurements."
+    },
+    {
+      "criterionId": "comfort",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "call-quality-first",
+      "evidenceIds": [
+        "ev-019-l3"
+      ],
+      "id": "cl-019-l3",
+      "importance": "high",
+      "optionId": "music-first",
+      "text": "The Over-ear model tuned for music stay comfortable through long call days."
+    },
+    {
+      "criterionId": "price-value",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "call-quality-first",
+      "evidenceIds": [
+        "ev-019-l4"
+      ],
+      "id": "cl-019-l4",
+      "importance": "medium",
+      "optionId": "music-first",
+      "text": "The Over-ear model tuned for music are listed at 329 dollars."
+    },
+    {
+      "criterionId": "call-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "call-quality-first",
+      "evidenceIds": [
+        "ev-019-l6"
+      ],
+      "id": "cl-019-l5",
+      "importance": "low",
+      "optionId": "music-first",
+      "text": "The Over-ear model tuned for music is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "call-quality",
+      "criterionName": "Call quality",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-019-w1"
+          ],
+          "optionId": "call-first",
+          "rationale": "On call quality, the winning option measure clearest on microphone tests in wind and office noise. The score reflects the cited comparison for this case.",
+          "score": 9.0
+        },
+        {
+          "claimIds": [
+            "cl-019-l1"
+          ],
+          "optionId": "music-first",
+          "rationale": "On call quality, the trailing option measure average on microphone tests. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "criterionName": "Noise cancellation",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-019-w2"
+          ],
+          "optionId": "call-first",
+          "rationale": "On noise cancellation, the winning option cancel noise well in the cited measurements. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-019-l2"
+          ],
+          "optionId": "music-first",
+          "rationale": "On noise cancellation, the trailing option cancel noise well in the cited measurements. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "comfort",
+      "criterionName": "Comfort for long wear",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-019-w3"
+          ],
+          "optionId": "call-first",
+          "rationale": "On comfort for long wear, the winning option stay comfortable through long call days. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-019-l3"
+          ],
+          "optionId": "music-first",
+          "rationale": "On comfort for long wear, the trailing option stay comfortable through long call days. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "price-value",
+      "criterionName": "Price and value",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-019-w4"
+          ],
+          "optionId": "call-first",
+          "rationale": "On price and value, the winning option are listed at 379 dollars. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-019-l4"
+          ],
+          "optionId": "music-first",
+          "rationale": "On price and value, the trailing option are listed at 329 dollars. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "Call clarity is the stated top priority, ahead of music sound and cancellation.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "call-quality-first",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Over-ear model with the strongest measured microphone.",
+        "headlineFacts": [],
+        "id": "call-first",
+        "name": "Over-ear model with the strongest measured microphone"
+      },
+      {
+        "description": "Over-ear model tuned for music.",
+        "headlineFacts": [],
+        "id": "music-first",
+        "name": "Over-ear model tuned for music"
+      }
+    ],
+    "question": "A remote worker on calls five hours a day chooses between two over-ear models, weighting microphone quality first.",
+    "title": "Headphones for calls first: which model for a remote worker?"
+  },
+  "evidence": [
+    {
+      "criterionId": "call-quality",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-w1",
+      "optionId": "call-first",
+      "quote": "Comparison notes: the option measure clearest on microphone tests in wind and office noise.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Over-ear model with the strongest measured microphone: Call quality comparison",
+        "url": "https://sources.example.com/call-quality-first/winner-call-quality"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear model with the strongest measured microphone, the option measure clearest on microphone tests in wind and office noise."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-w2",
+      "optionId": "call-first",
+      "quote": "Comparison notes: the option cancel noise well in the cited measurements.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Over-ear model with the strongest measured microphone: Noise cancellation comparison",
+        "url": "https://sources.example.com/call-quality-first/winner-noise-cancellation"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear model with the strongest measured microphone, the option cancel noise well in the cited measurements."
+    },
+    {
+      "criterionId": "comfort",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-w3",
+      "optionId": "call-first",
+      "quote": "Comparison notes: the option stay comfortable through long call days.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Over-ear model with the strongest measured microphone: Comfort for long wear comparison",
+        "url": "https://sources.example.com/call-quality-first/winner-comfort"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear model with the strongest measured microphone, the option stay comfortable through long call days."
+    },
+    {
+      "criterionId": "price-value",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-w4",
+      "optionId": "call-first",
+      "quote": "Comparison notes: the option are listed at 379 dollars.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Over-ear model with the strongest measured microphone: Price and value comparison",
+        "url": "https://sources.example.com/call-quality-first/winner-price-value"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear model with the strongest measured microphone, the option are listed at 379 dollars."
+    },
+    {
+      "criterionId": "call-quality",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-l1",
+      "optionId": "music-first",
+      "quote": "Comparison notes: the option measure average on microphone tests.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Over-ear model tuned for music: Call quality comparison",
+        "url": "https://sources.example.com/call-quality-first/loser-call-quality"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear model tuned for music, the option measure average on microphone tests."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-l2",
+      "optionId": "music-first",
+      "quote": "Comparison notes: the option cancel noise well in the cited measurements.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Over-ear model tuned for music: Noise cancellation comparison",
+        "url": "https://sources.example.com/call-quality-first/loser-noise-cancellation"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear model tuned for music, the option cancel noise well in the cited measurements."
+    },
+    {
+      "criterionId": "comfort",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-l3",
+      "optionId": "music-first",
+      "quote": "Comparison notes: the option stay comfortable through long call days.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Over-ear model tuned for music: Comfort for long wear comparison",
+        "url": "https://sources.example.com/call-quality-first/loser-comfort"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear model tuned for music, the option stay comfortable through long call days."
+    },
+    {
+      "criterionId": "price-value",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-l4",
+      "optionId": "music-first",
+      "quote": "Comparison notes: the option are listed at 329 dollars.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Over-ear model tuned for music: Price and value comparison",
+        "url": "https://sources.example.com/call-quality-first/loser-price-value"
+      },
+      "stance": "supports",
+      "summary": "For Over-ear model tuned for music, the option are listed at 329 dollars."
+    },
+    {
+      "criterionId": "call-quality",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-l6",
+      "optionId": "music-first",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Over-ear model tuned for music: unverified roundup claim",
+        "url": "https://sources.example.com/call-quality-first/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "noise-cancellation",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-w5",
+      "optionId": "call-first",
+      "quote": "A reviewer notes a drawback for this option on noise cancellation.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Over-ear model with the strongest measured microphone: noted drawback",
+        "url": "https://sources.example.com/call-quality-first/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Over-ear model with the strongest measured microphone on noise cancellation."
+    },
+    {
+      "criterionId": "call-quality",
+      "decisionId": "call-quality-first",
+      "id": "ev-019-l5",
+      "optionId": "music-first",
+      "quote": "An article notes a drawback for this option on call quality.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Over-ear model tuned for music: noted drawback",
+        "url": "https://sources.example.com/call-quality-first/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Over-ear model tuned for music on call quality."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "call-first",
+    "confidence": 70
+  },
+  "fixtureId": "bench-019",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Call quality for this decision.",
+        "id": "call-quality",
+        "name": "Call quality",
+        "weight": 0.3
+      },
+      {
+        "description": "Noise cancellation for this decision.",
+        "id": "noise-cancellation",
+        "name": "Noise cancellation",
+        "weight": 0.3
+      },
+      {
+        "description": "Comfort for long wear for this decision.",
+        "id": "comfort",
+        "name": "Comfort for long wear",
+        "weight": 0.25
+      },
+      {
+        "description": "Price and value for this decision.",
+        "id": "price-value",
+        "name": "Price and value",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "call-quality-first",
+    "gatherTasks": [
+      {
+        "criterionId": "call-quality",
+        "id": "gt1",
+        "optionId": "call-first",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on call quality for Over-ear model with the strongest measured microphone"
+      },
+      {
+        "criterionId": "noise-cancellation",
+        "id": "gt2",
+        "optionId": "music-first",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on noise cancellation for Over-ear model tuned for music"
+      },
+      {
+        "criterionId": "comfort",
+        "id": "gt3",
+        "optionId": "call-first",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on comfort for long wear for Over-ear model with the strongest measured microphone"
+      },
+      {
+        "criterionId": "price-value",
+        "id": "gt4",
+        "optionId": "music-first",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on price and value for Over-ear model tuned for music"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "call-first",
+          "music-first"
+        ],
+        "text": "How do the options compare on call quality?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "call-first",
+          "music-first"
+        ],
+        "text": "How do the options compare on noise cancellation?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "call-first",
+          "music-first"
+        ],
+        "text": "How do the options compare on comfort for long wear?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "call-first",
+          "music-first"
+        ],
+        "text": "How do the options compare on price and value?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

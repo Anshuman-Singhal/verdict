@@ -1,0 +1,9 @@
+# Runtime output: one JSON file per executed run. Safe to delete.
+data/runs/*.json
+!data/runs/.gitkeep
+
+# Benchmark results are generated. The committed latest.json is a labeled
+# fixture-based sample; local re-runs may overwrite it.
+# (Intentionally not ignored: eval/results/latest.json is the sample.)
+
+.env

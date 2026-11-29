@@ -1,0 +1,742 @@
+{
+  "claims": [
+    {
+      "criterionId": "role-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "The official role description states the embedded deployment work directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-fde-001"
+      ],
+      "id": "cl-101",
+      "importance": "high",
+      "optionId": "fde-startup-offer",
+      "text": "The FDE role embeds the engineer with customers to design and ship AI deployments as the core of the job."
+    },
+    {
+      "criterionId": "role-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "The same role description the claim cites states travel up to 40 percent of the time and on-call rotations. The claim is contradicted by its own source and is excluded.",
+        "score": 0.1,
+        "verdict": "contradicted"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-fde-001"
+      ],
+      "id": "cl-102",
+      "importance": "low",
+      "optionId": "fde-startup-offer",
+      "text": "The FDE role involves no travel or on-call duties."
+    },
+    {
+      "criterionId": "total-comp",
+      "critic": {
+        "downgrade": "Downgraded from a dollar valuation to a statement that the options are illiquid and could be worth zero.",
+        "notes": "The draft claimed a specific dollar value for the equity. The dataset supports only that most such options return little or nothing, so the claim was downgraded to state the illiquidity plainly.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-fde-003"
+      ],
+      "id": "cl-103",
+      "importance": "high",
+      "optionId": "fde-startup-offer",
+      "text": "The FDE equity grant is illiquid startup options that could be worth zero, so its value should not be counted as cash compensation."
+    },
+    {
+      "criterionId": "total-comp",
+      "critic": {
+        "downgrade": null,
+        "notes": "The offer document states the base salary and vesting terms directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-fde-002"
+      ],
+      "id": "cl-104",
+      "importance": "medium",
+      "optionId": "fde-startup-offer",
+      "text": "The FDE offer pays a base salary of 150,000 dollars with options vesting over 4 years and a 1 year cliff."
+    },
+    {
+      "criterionId": "learning-mentorship",
+      "critic": {
+        "downgrade": "Narrowed from a mentorship claim to the team size and seniority facts the source states.",
+        "notes": "The draft claimed structured mentorship from senior deployers. The team page supports the team size and seniority facts only, so the claim was narrowed to those facts.",
+        "score": 0.58,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-fde-004"
+      ],
+      "id": "cl-105",
+      "importance": "medium",
+      "optionId": "fde-startup-offer",
+      "text": "The FDE would join a 6 person deployment team that includes 2 senior engineers."
+    },
+    {
+      "criterionId": "risk-stability",
+      "critic": {
+        "downgrade": null,
+        "notes": "The funding article states the round size and runway figure.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-fde-005"
+      ],
+      "id": "cl-106",
+      "importance": "medium",
+      "optionId": "fde-startup-offer",
+      "text": "The startup raised an 85 million dollar Series B 14 months ago and reports about 30 months of runway at current spend."
+    },
+    {
+      "criterionId": "location-lifestyle",
+      "critic": {
+        "downgrade": null,
+        "notes": "The cost of living dataset states the rent figure directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-fde-006"
+      ],
+      "id": "cl-107",
+      "importance": "low",
+      "optionId": "fde-startup-offer",
+      "text": "San Francisco median one bedroom rent is about 2400 dollars per month on the cited dataset."
+    },
+    {
+      "criterionId": "role-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "The official program page states the rotation structure directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-pm-001"
+      ],
+      "id": "cl-108",
+      "importance": "medium",
+      "optionId": "apm-bigco-offer",
+      "text": "The APM program rotates participants through three product teams over 24 months building roadmap features."
+    },
+    {
+      "criterionId": "total-comp",
+      "critic": {
+        "downgrade": null,
+        "notes": "The offer document states all three compensation figures directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-pm-002"
+      ],
+      "id": "cl-109",
+      "importance": "medium",
+      "optionId": "apm-bigco-offer",
+      "text": "The APM offer pays a base salary of 125,000 dollars plus a 10 percent target bonus and 60,000 dollars of RSUs over 4 years."
+    },
+    {
+      "criterionId": "learning-mentorship",
+      "critic": {
+        "downgrade": null,
+        "notes": "The article describes the cohort size and mentor pairing directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-pm-003"
+      ],
+      "id": "cl-110",
+      "importance": "medium",
+      "optionId": "apm-bigco-offer",
+      "text": "Each APM cohort of about 20 is paired with a senior PM mentor with structured reviews each rotation."
+    },
+    {
+      "criterionId": "risk-stability",
+      "critic": {
+        "downgrade": null,
+        "notes": "The earnings report states the revenue and headcount facts.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-pm-004"
+      ],
+      "id": "cl-111",
+      "importance": "medium",
+      "optionId": "apm-bigco-offer",
+      "text": "The large company reported growing revenue and stable headcount with no announced layoffs in product roles."
+    },
+    {
+      "criterionId": "location-lifestyle",
+      "critic": {
+        "downgrade": null,
+        "notes": "The cost of living dataset states the rent figure directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "evidenceIds": [
+        "ev-pm-005"
+      ],
+      "id": "cl-112",
+      "importance": "low",
+      "optionId": "apm-bigco-offer",
+      "text": "New York median one bedroom rent is about 2900 dollars per month on the cited dataset."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "role-fit",
+      "criterionName": "Role fit for stated goals",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-101"
+          ],
+          "optionId": "fde-startup-offer",
+          "rationale": "Customer-embedded deployment work is exactly the stated goal, on the strongest available sourcing. Travel and on-call are part of the role, which the contradicted claim tried to hide.",
+          "score": 9.0
+        },
+        {
+          "claimIds": [
+            "cl-108"
+          ],
+          "optionId": "apm-bigco-offer",
+          "rationale": "Roadmap product work is adjacent to the stated goal but rotations limit customer contact in year one. The fit is real but indirect.",
+          "score": 6.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "total-comp",
+      "criterionName": "Total first-year compensation",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-103",
+            "cl-104"
+          ],
+          "optionId": "fde-startup-offer",
+          "rationale": "The 150,000 dollar base is the higher cash figure in year one. The equity is scored at close to zero, per the downgraded claim, and the score still leads on cash.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-109"
+          ],
+          "optionId": "apm-bigco-offer",
+          "rationale": "Base plus a 10 percent target bonus plus first year RSUs lands below the FDE cash figure. The RSU portion is at least liquid and predictable.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "learning-mentorship",
+      "criterionName": "Learning and mentorship",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-105"
+          ],
+          "optionId": "fde-startup-offer",
+          "rationale": "A 6 person team with 2 senior engineers means a tight feedback loop on real deployments. The mentorship structure itself is informal, which the narrowed claim reflects.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-110"
+          ],
+          "optionId": "apm-bigco-offer",
+          "rationale": "A named senior mentor and a cohort of about 20 is a structured program. Rotations trade depth for breadth across three teams.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.2
+    },
+    {
+      "criterionId": "risk-stability",
+      "criterionName": "Risk and stability",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-106"
+          ],
+          "optionId": "fde-startup-offer",
+          "rationale": "An 85 million dollar Series B and about 30 months of runway is a funded but early company. Role and equity value both carry real startup risk.",
+          "score": 5.0
+        },
+        {
+          "claimIds": [
+            "cl-111"
+          ],
+          "optionId": "apm-bigco-offer",
+          "rationale": "Growing revenue and stable headcount at a large public company is the stable option. Compensation here does not depend on a future liquidity event.",
+          "score": 8.0
+        }
+      ],
+      "weight": 0.15
+    },
+    {
+      "criterionId": "location-lifestyle",
+      "criterionName": "Location and lifestyle",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-107"
+          ],
+          "optionId": "fde-startup-offer",
+          "rationale": "San Francisco rent near 2400 dollars is lower than New York on the cited dataset. The stated New York preference still counts against this option.",
+          "score": 6.0
+        },
+        {
+          "claimIds": [
+            "cl-112"
+          ],
+          "optionId": "apm-bigco-offer",
+          "rationale": "New York matches the stated preference and has strong transit. Rent near 2900 dollars is the offsetting cost.",
+          "score": 8.0
+        }
+      ],
+      "weight": 0.1
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "Graduating M&T student. Stated priorities: learning speed and customer exposure first, cash compensation second. New York is preferred but not decisive. All compensation figures are modeled from the two offer documents in the fixture bundle.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [
+      "role fit",
+      "compensation",
+      "learning"
+    ],
+    "id": "job-fde-startup-vs-pm-bigco",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Customer-facing engineering role at a Series B AI startup. Base salary 150,000 dollars plus stock options.",
+        "headlineFacts": [
+          "150,000 dollars base salary",
+          "Stock options, 4 year vesting"
+        ],
+        "id": "fde-startup-offer",
+        "name": "Forward Deployed Engineer, Series B startup (San Francisco)"
+      },
+      {
+        "description": "Rotational product management program at a large public company. Base salary 125,000 dollars plus annual bonus and RSUs.",
+        "headlineFacts": [
+          "125,000 dollars base salary",
+          "Annual bonus plus RSUs"
+        ],
+        "id": "apm-bigco-offer",
+        "name": "Associate Product Manager, large public company (New York)"
+      }
+    ],
+    "question": "Two new-grad offers: Forward Deployed Engineer at a Series B startup in San Francisco, 150,000 dollars base plus equity, or Associate Product Manager at a large public company in New York, 125,000 dollars base plus annual bonus and RSUs. Which should a graduating M&T student targeting customer-facing AI work take?",
+    "title": "FDE at a startup or APM at a large company?"
+  },
+  "evidence": [
+    {
+      "criterionId": "role-fit",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-fde-001",
+      "optionId": "fde-startup-offer",
+      "quote": "Engineers embed with customers to design and ship AI deployments. The role requires travel to customer sites up to 40 percent of the time and on-call rotations for deployed customers.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Startup careers page (official)",
+        "retrievedAt": "2026-10-16",
+        "sourceType": "official-page",
+        "title": "Forward Deployed Engineer role description",
+        "url": "https://startup.example.com/careers/forward-deployed-engineer"
+      },
+      "stance": "supports",
+      "summary": "The FDE role is embedded customer deployment work, and it requires up to 40 percent travel plus on-call rotations."
+    },
+    {
+      "criterionId": "total-comp",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-fde-002",
+      "optionId": "fde-startup-offer",
+      "quote": "Base salary 150,000 dollars. Stock options equal to 0.08 percent of the company, 4 year vesting with a 1 year cliff.",
+      "rawValue": 150000,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Offer document",
+        "retrievedAt": "2026-10-16",
+        "sourceType": "offer-document",
+        "title": "FDE offer letter, compensation terms",
+        "url": "https://startup.example.com/offer/fde-terms"
+      },
+      "stance": "supports",
+      "summary": "The offer letter states 150,000 dollars base and options of 0.08 percent vesting over 4 years."
+    },
+    {
+      "criterionId": "total-comp",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-fde-003",
+      "optionId": "fde-startup-offer",
+      "quote": "Most employee options at Series B stage companies expire worthless or return less than 1x the strike value; outcomes are highly skewed.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Carta dataset article",
+        "retrievedAt": "2026-10-12",
+        "sourceType": "dataset",
+        "title": "Startup equity outcomes for early employees, dataset summary",
+        "url": "https://carta.com/blog/startup-equity-outcomes"
+      },
+      "stance": "opposes",
+      "summary": "A dataset summary finds most Series B employee options return little or nothing."
+    },
+    {
+      "criterionId": "learning-mentorship",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-fde-004",
+      "optionId": "fde-startup-offer",
+      "quote": "The forward deployment team has 6 engineers, including 2 senior engineers who previously built deployment tooling at larger AI companies.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Startup team page (official)",
+        "retrievedAt": "2026-10-16",
+        "sourceType": "official-page",
+        "title": "Forward deployment team page",
+        "url": "https://startup.example.com/team/forward-deployment"
+      },
+      "stance": "supports",
+      "summary": "The deployment team is 6 engineers with 2 senior engineers. Reliability adjusted down because the mentorship detail is paraphrased."
+    },
+    {
+      "criterionId": "risk-stability",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-fde-005",
+      "optionId": "fde-startup-offer",
+      "quote": "The company raised an 85 million dollar Series B 14 months ago and reports roughly 30 months of runway at current spending.",
+      "rawValue": 85,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "TechCrunch article",
+        "retrievedAt": "2026-10-11",
+        "sourceType": "article",
+        "title": "Series B announcement, 85 million dollars",
+        "url": "https://techcrunch.com/2026/series-b-ai-deployment-startup"
+      },
+      "stance": "supports",
+      "summary": "A funding article reports an 85 million dollar Series B and about 30 months of runway."
+    },
+    {
+      "criterionId": "location-lifestyle",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-fde-006",
+      "optionId": "fde-startup-offer",
+      "quote": "Median one bedroom rent in San Francisco is about 2400 dollars per month; overall cost of living runs high nationally.",
+      "rawValue": 2400,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Numbeo dataset",
+        "retrievedAt": "2026-10-13",
+        "sourceType": "dataset",
+        "title": "Cost of living comparison, San Francisco",
+        "url": "https://www.numbeo.com/cost-of-living/in/San-Francisco"
+      },
+      "stance": "opposes",
+      "summary": "A cost of living dataset puts median San Francisco one bedroom rent near 2400 dollars a month."
+    },
+    {
+      "criterionId": "role-fit",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-pm-001",
+      "optionId": "apm-bigco-offer",
+      "quote": "APMs rotate through three product teams over 24 months, working with engineering pods on roadmap features.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Large company careers page (official)",
+        "retrievedAt": "2026-10-16",
+        "sourceType": "official-page",
+        "title": "Associate Product Manager program description",
+        "url": "https://bigco.example.com/careers/apm-program"
+      },
+      "stance": "supports",
+      "summary": "The APM program is a 24 month rotation through product teams building roadmap features."
+    },
+    {
+      "criterionId": "total-comp",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-pm-002",
+      "optionId": "apm-bigco-offer",
+      "quote": "Base salary 125,000 dollars, target annual bonus 10 percent, and RSUs of 60,000 dollars vesting over 4 years.",
+      "rawValue": 125000,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Offer document",
+        "retrievedAt": "2026-10-16",
+        "sourceType": "offer-document",
+        "title": "APM offer letter, compensation terms",
+        "url": "https://bigco.example.com/offer/apm-terms"
+      },
+      "stance": "supports",
+      "summary": "The offer letter states 125,000 dollars base, a 10 percent target bonus, and 60,000 dollars of RSUs over 4 years."
+    },
+    {
+      "criterionId": "learning-mentorship",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-pm-003",
+      "optionId": "apm-bigco-offer",
+      "quote": "Each APM cohort of about 20 is paired with a senior PM mentor, with structured reviews every rotation.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Product School article",
+        "retrievedAt": "2026-10-12",
+        "sourceType": "article",
+        "title": "APM alumni outcomes and mentorship structure",
+        "url": "https://productschool.com/blog/apm-program-outcomes"
+      },
+      "stance": "supports",
+      "summary": "An article describes APM cohorts of about 20 with a senior PM mentor for each participant."
+    },
+    {
+      "criterionId": "risk-stability",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-pm-004",
+      "optionId": "apm-bigco-offer",
+      "quote": "The company reported growing revenue and stable headcount in its latest earnings, with no announced layoffs in product roles.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reuters article",
+        "retrievedAt": "2026-10-10",
+        "sourceType": "article",
+        "title": "Large company earnings and headcount report",
+        "url": "https://www.reuters.com/business/bigco-earnings-2026"
+      },
+      "stance": "supports",
+      "summary": "An earnings report describes growing revenue and stable headcount at the large company."
+    },
+    {
+      "criterionId": "location-lifestyle",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-pm-005",
+      "optionId": "apm-bigco-offer",
+      "quote": "Median one bedroom rent in New York is about 2900 dollars per month, with strong transit access across the city.",
+      "rawValue": 2900,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Numbeo dataset",
+        "retrievedAt": "2026-10-13",
+        "sourceType": "dataset",
+        "title": "Cost of living comparison, New York",
+        "url": "https://www.numbeo.com/cost-of-living/in/New-York"
+      },
+      "stance": "supports",
+      "summary": "A cost of living dataset puts median New York one bedroom rent near 2900 dollars a month."
+    },
+    {
+      "criterionId": "role-fit",
+      "decisionId": "job-fde-startup-vs-pm-bigco",
+      "id": "ev-pm-006",
+      "optionId": "apm-bigco-offer",
+      "quote": "Rotation programs can leave early career PMs shipping small features for the first year, with limited customer contact.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Lenny's Newsletter article",
+        "retrievedAt": "2026-10-09",
+        "sourceType": "article",
+        "title": "Why APM rotations can feel slow, practitioner essay",
+        "url": "https://www.lennysnewsletter.com/p/apm-rotations-pace"
+      },
+      "stance": "opposes",
+      "summary": "A practitioner essay notes APM rotations can mean small features and limited customer contact in year one."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "fde-startup-offer",
+    "confidence": 57
+  },
+  "fixtureId": "job-fde-startup-vs-pm-bigco",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Day to day customer exposure and deployment work matching the stated goal of customer-facing AI roles.",
+        "id": "role-fit",
+        "name": "Role fit for stated goals",
+        "weight": 0.3
+      },
+      {
+        "description": "Cash in year one plus the risk adjusted value of equity, bonus, and RSUs.",
+        "id": "total-comp",
+        "name": "Total first-year compensation",
+        "weight": 0.25
+      },
+      {
+        "description": "Team size, senior engineers or PMs nearby, and the speed of the learning loop.",
+        "id": "learning-mentorship",
+        "name": "Learning and mentorship",
+        "weight": 0.2
+      },
+      {
+        "description": "Likelihood the role and the compensation survive the first two years.",
+        "id": "risk-stability",
+        "name": "Risk and stability",
+        "weight": 0.15
+      },
+      {
+        "description": "City fit, cost of living, and stated location preference.",
+        "id": "location-lifestyle",
+        "name": "Location and lifestyle",
+        "weight": 0.1
+      }
+    ],
+    "decisionId": "job-fde-startup-vs-pm-bigco",
+    "gatherTasks": [
+      {
+        "criterionId": "role-fit",
+        "id": "gt1",
+        "optionId": "fde-startup-offer",
+        "subQuestionId": "sq1",
+        "task": "Find the FDE role description, customer exposure, and travel terms"
+      },
+      {
+        "criterionId": "total-comp",
+        "id": "gt2",
+        "optionId": "fde-startup-offer",
+        "subQuestionId": "sq2",
+        "task": "Find the FDE offer terms: base, equity, vesting"
+      },
+      {
+        "criterionId": "learning-mentorship",
+        "id": "gt3",
+        "optionId": "fde-startup-offer",
+        "subQuestionId": "sq3",
+        "task": "Find team size and mentorship facts for the FDE role"
+      },
+      {
+        "criterionId": "risk-stability",
+        "id": "gt4",
+        "optionId": "fde-startup-offer",
+        "subQuestionId": "sq4",
+        "task": "Find the startup stage, funding, and runway facts"
+      },
+      {
+        "criterionId": "location-lifestyle",
+        "id": "gt5",
+        "optionId": "fde-startup-offer",
+        "subQuestionId": "sq5",
+        "task": "Find San Francisco cost of living figures"
+      },
+      {
+        "criterionId": "role-fit",
+        "id": "gt6",
+        "optionId": "apm-bigco-offer",
+        "subQuestionId": "sq1",
+        "task": "Find the APM program description and rotation structure"
+      },
+      {
+        "criterionId": "total-comp",
+        "id": "gt7",
+        "optionId": "apm-bigco-offer",
+        "subQuestionId": "sq2",
+        "task": "Find the APM offer terms: base, bonus, RSUs"
+      },
+      {
+        "criterionId": "learning-mentorship",
+        "id": "gt8",
+        "optionId": "apm-bigco-offer",
+        "subQuestionId": "sq3",
+        "task": "Find APM mentorship and cohort facts"
+      },
+      {
+        "criterionId": "risk-stability",
+        "id": "gt9",
+        "optionId": "apm-bigco-offer",
+        "subQuestionId": "sq4",
+        "task": "Find the large company earnings and headcount facts"
+      },
+      {
+        "criterionId": "location-lifestyle",
+        "id": "gt10",
+        "optionId": "apm-bigco-offer",
+        "subQuestionId": "sq5",
+        "task": "Find New York cost of living figures"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "fde-startup-offer",
+          "apm-bigco-offer"
+        ],
+        "text": "Which role puts the graduate in front of customers doing AI deployment work daily?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "fde-startup-offer",
+          "apm-bigco-offer"
+        ],
+        "text": "What is each package worth in cash in year one, and what could the equity be worth?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "fde-startup-offer",
+          "apm-bigco-offer"
+        ],
+        "text": "Where will the graduate learn faster, and who will mentor them?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "fde-startup-offer",
+          "apm-bigco-offer"
+        ],
+        "text": "How stable is each employer and each compensation package?"
+      },
+      {
+        "id": "sq5",
+        "optionIds": [
+          "fde-startup-offer",
+          "apm-bigco-offer"
+        ],
+        "text": "How do San Francisco and New York compare on cost and stated preference?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": "If the New York location becomes a hard requirement rather than a preference, the location gap reopens the decision and the product role should be rescored as the call.",
+    "notes": "If stability is weighted highest, swapping the risk and stability weight to the top flips the call to the product role. Valuing the equity at zero does not flip the call, because the FDE lead is built on cash and role fit.",
+    "priceFlipThresholdUsd": null
+  }
+}

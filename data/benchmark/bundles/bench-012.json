@@ -1,0 +1,583 @@
+{
+  "claims": [
+    {
+      "criterionId": "interest-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "pm-vs-data-near-tie",
+      "evidenceIds": [
+        "ev-012-w1"
+      ],
+      "id": "cl-012-w1",
+      "importance": "high",
+      "optionId": "product-analyst",
+      "text": "The Product Analyst offer works on experiment readouts the graduate finds most interesting."
+    },
+    {
+      "criterionId": "skill-growth",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "pm-vs-data-near-tie",
+      "evidenceIds": [
+        "ev-012-w2"
+      ],
+      "id": "cl-012-w2",
+      "importance": "high",
+      "optionId": "product-analyst",
+      "text": "The Product Analyst offer builds product sense with moderate SQL depth."
+    },
+    {
+      "criterionId": "team-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "pm-vs-data-near-tie",
+      "evidenceIds": [
+        "ev-012-w3"
+      ],
+      "id": "cl-012-w3",
+      "importance": "medium",
+      "optionId": "product-analyst",
+      "text": "The Product Analyst offer joins a team the graduate rated highly in interviews."
+    },
+    {
+      "criterionId": "promotion-path",
+      "critic": {
+        "downgrade": "Downgraded to match the cited comparison.",
+        "notes": "Authored check: the cited comparison states a weaker version of the claim, so it was downgraded.",
+        "score": 0.55,
+        "verdict": "partially_supported"
+      },
+      "decisionId": "pm-vs-data-near-tie",
+      "evidenceIds": [
+        "ev-012-w4"
+      ],
+      "id": "cl-012-w4",
+      "importance": "medium",
+      "optionId": "product-analyst",
+      "text": "The Product Analyst offer has a documented path to associate PM in about two years."
+    },
+    {
+      "criterionId": "interest-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.8,
+        "verdict": "supported"
+      },
+      "decisionId": "pm-vs-data-near-tie",
+      "evidenceIds": [
+        "ev-012-l1"
+      ],
+      "id": "cl-012-l1",
+      "importance": "medium",
+      "optionId": "data-analyst",
+      "text": "The Data Analyst offer works on pipeline and dashboard problems."
+    },
+    {
+      "criterionId": "skill-growth",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.65,
+        "verdict": "supported"
+      },
+      "decisionId": "pm-vs-data-near-tie",
+      "evidenceIds": [
+        "ev-012-l2"
+      ],
+      "id": "cl-012-l2",
+      "importance": "medium",
+      "optionId": "data-analyst",
+      "text": "The Data Analyst offer builds deep SQL and modeling skills."
+    },
+    {
+      "criterionId": "team-quality",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.9,
+        "verdict": "supported"
+      },
+      "decisionId": "pm-vs-data-near-tie",
+      "evidenceIds": [
+        "ev-012-l3"
+      ],
+      "id": "cl-012-l3",
+      "importance": "high",
+      "optionId": "data-analyst",
+      "text": "The Data Analyst offer joins a team the graduate rated highly in interviews."
+    },
+    {
+      "criterionId": "promotion-path",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the cited source states the fact directly.",
+        "score": 0.7,
+        "verdict": "supported"
+      },
+      "decisionId": "pm-vs-data-near-tie",
+      "evidenceIds": [
+        "ev-012-l4"
+      ],
+      "id": "cl-012-l4",
+      "importance": "medium",
+      "optionId": "data-analyst",
+      "text": "The Data Analyst offer has a documented path to senior analyst in about two years."
+    },
+    {
+      "criterionId": "interest-fit",
+      "critic": {
+        "downgrade": null,
+        "notes": "Authored check: the only cited source is a forum roundup that states no supporting figures, so the claim is excluded.",
+        "score": 0.25,
+        "verdict": "unsupported"
+      },
+      "decisionId": "pm-vs-data-near-tie",
+      "evidenceIds": [
+        "ev-012-l6"
+      ],
+      "id": "cl-012-l5",
+      "importance": "low",
+      "optionId": "data-analyst",
+      "text": "The Data Analyst offer is the best value in its class."
+    }
+  ],
+  "criterionScores": [
+    {
+      "criterionId": "interest-fit",
+      "criterionName": "Interest fit",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-012-w1"
+          ],
+          "optionId": "product-analyst",
+          "rationale": "On interest fit, the winning option works on experiment readouts the graduate finds most interesting. The score reflects the cited comparison for this case.",
+          "score": 8.0
+        },
+        {
+          "claimIds": [
+            "cl-012-l1"
+          ],
+          "optionId": "data-analyst",
+          "rationale": "On interest fit, the trailing option works on pipeline and dashboard problems. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "skill-growth",
+      "criterionName": "Skill growth",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-012-w2"
+          ],
+          "optionId": "product-analyst",
+          "rationale": "On skill growth, the winning option builds product sense with moderate SQL depth. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-012-l2"
+          ],
+          "optionId": "data-analyst",
+          "rationale": "On skill growth, the trailing option builds deep SQL and modeling skills. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.3
+    },
+    {
+      "criterionId": "team-quality",
+      "criterionName": "Team quality",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-012-w3"
+          ],
+          "optionId": "product-analyst",
+          "rationale": "On team quality, the winning option joins a team the graduate rated highly in interviews. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        },
+        {
+          "claimIds": [
+            "cl-012-l3"
+          ],
+          "optionId": "data-analyst",
+          "rationale": "On team quality, the trailing option joins a team the graduate rated highly in interviews. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.25
+    },
+    {
+      "criterionId": "promotion-path",
+      "criterionName": "Promotion path",
+      "scores": [
+        {
+          "claimIds": [
+            "cl-012-w4"
+          ],
+          "optionId": "product-analyst",
+          "rationale": "On promotion path, the winning option has a documented path to associate PM in about two years. The score reflects the cited comparison for this case.",
+          "score": 6.0
+        },
+        {
+          "claimIds": [
+            "cl-012-l4"
+          ],
+          "optionId": "data-analyst",
+          "rationale": "On promotion path, the trailing option has a documented path to senior analyst in about two years. The score reflects the cited comparison for this case.",
+          "score": 7.0
+        }
+      ],
+      "weight": 0.15
+    }
+  ],
+  "decision": {
+    "constraints": {
+      "budgetUsd": null,
+      "deadline": null,
+      "hardRequirements": [],
+      "location": null
+    },
+    "context": "The graduate likes both problem sets and has mentors available in both teams. Compensation is identical.",
+    "createdAt": "2026-10-20T00:00:00.000Z",
+    "criteriaHints": [],
+    "id": "pm-vs-data-near-tie",
+    "mode": "mock",
+    "options": [
+      {
+        "description": "Product Analyst offer.",
+        "headlineFacts": [],
+        "id": "product-analyst",
+        "name": "Product Analyst offer"
+      },
+      {
+        "description": "Data Analyst offer.",
+        "headlineFacts": [],
+        "id": "data-analyst",
+        "name": "Data Analyst offer"
+      }
+    ],
+    "question": "Two offers at the same company family: a product analyst role and a data analyst role, with identical compensation bands and start dates.",
+    "title": "Product analyst or data analyst offer: a near tie."
+  },
+  "evidence": [
+    {
+      "criterionId": "interest-fit",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-w1",
+      "optionId": "product-analyst",
+      "quote": "Comparison notes: the option works on experiment readouts the graduate finds most interesting.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Product Analyst offer: Interest fit comparison",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/winner-interest-fit"
+      },
+      "stance": "supports",
+      "summary": "For Product Analyst offer, the option works on experiment readouts the graduate finds most interesting."
+    },
+    {
+      "criterionId": "skill-growth",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-w2",
+      "optionId": "product-analyst",
+      "quote": "Comparison notes: the option builds product sense with moderate SQL depth.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Product Analyst offer: Skill growth comparison",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/winner-skill-growth"
+      },
+      "stance": "supports",
+      "summary": "For Product Analyst offer, the option builds product sense with moderate SQL depth."
+    },
+    {
+      "criterionId": "team-quality",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-w3",
+      "optionId": "product-analyst",
+      "quote": "Comparison notes: the option joins a team the graduate rated highly in interviews.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Product Analyst offer: Team quality comparison",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/winner-team-quality"
+      },
+      "stance": "supports",
+      "summary": "For Product Analyst offer, the option joins a team the graduate rated highly in interviews."
+    },
+    {
+      "criterionId": "promotion-path",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-w4",
+      "optionId": "product-analyst",
+      "quote": "Comparison notes: the option has a documented path to associate PM in about two years.",
+      "rawValue": null,
+      "reliability": 0.55,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Product Analyst offer: Promotion path comparison",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/winner-promotion-path"
+      },
+      "stance": "supports",
+      "summary": "For Product Analyst offer, the option has a documented path to associate PM in about two years."
+    },
+    {
+      "criterionId": "interest-fit",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-l1",
+      "optionId": "data-analyst",
+      "quote": "Comparison notes: the option works on pipeline and dashboard problems.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Data Analyst offer: Interest fit comparison",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/loser-interest-fit"
+      },
+      "stance": "supports",
+      "summary": "For Data Analyst offer, the option works on pipeline and dashboard problems."
+    },
+    {
+      "criterionId": "skill-growth",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-l2",
+      "optionId": "data-analyst",
+      "quote": "Comparison notes: the option builds deep SQL and modeling skills.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Comparison dataset",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "dataset",
+        "title": "Data Analyst offer: Skill growth comparison",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/loser-skill-growth"
+      },
+      "stance": "supports",
+      "summary": "For Data Analyst offer, the option builds deep SQL and modeling skills."
+    },
+    {
+      "criterionId": "team-quality",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-l3",
+      "optionId": "data-analyst",
+      "quote": "Comparison notes: the option joins a team the graduate rated highly in interviews.",
+      "rawValue": null,
+      "reliability": 0.9,
+      "source": {
+        "publisher": "Official product or program page",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "official-page",
+        "title": "Data Analyst offer: Team quality comparison",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/loser-team-quality"
+      },
+      "stance": "supports",
+      "summary": "For Data Analyst offer, the option joins a team the graduate rated highly in interviews."
+    },
+    {
+      "criterionId": "promotion-path",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-l4",
+      "optionId": "data-analyst",
+      "quote": "Comparison notes: the option has a documented path to senior analyst in about two years.",
+      "rawValue": null,
+      "reliability": 0.7,
+      "source": {
+        "publisher": "Retailer or listing site",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "listing",
+        "title": "Data Analyst offer: Promotion path comparison",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/loser-promotion-path"
+      },
+      "stance": "supports",
+      "summary": "For Data Analyst offer, the option has a documented path to senior analyst in about two years."
+    },
+    {
+      "criterionId": "interest-fit",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-l6",
+      "optionId": "data-analyst",
+      "quote": "A forum roundup asserts this option is the best value in its class, with no figures or dataset.",
+      "rawValue": null,
+      "reliability": 0.4,
+      "source": {
+        "publisher": "Forum roundup",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Data Analyst offer: unverified roundup claim",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/loser-roundup"
+      },
+      "stance": "supports",
+      "summary": "A forum roundup asserts best value for this option but states no figures."
+    },
+    {
+      "criterionId": "skill-growth",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-w5",
+      "optionId": "product-analyst",
+      "quote": "A reviewer notes a drawback for this option on skill growth.",
+      "rawValue": null,
+      "reliability": 0.8,
+      "source": {
+        "publisher": "Named review outlet",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "review",
+        "title": "Product Analyst offer: noted drawback",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/winner-drawback"
+      },
+      "stance": "opposes",
+      "summary": "A review records a drawback for Product Analyst offer on skill growth."
+    },
+    {
+      "criterionId": "interest-fit",
+      "decisionId": "pm-vs-data-near-tie",
+      "id": "ev-012-l5",
+      "optionId": "data-analyst",
+      "quote": "An article notes a drawback for this option on interest fit.",
+      "rawValue": null,
+      "reliability": 0.65,
+      "source": {
+        "publisher": "Reputable article",
+        "retrievedAt": "2026-10-08",
+        "sourceType": "article",
+        "title": "Data Analyst offer: noted drawback",
+        "url": "https://sources.example.com/pm-vs-data-near-tie/loser-drawback"
+      },
+      "stance": "opposes",
+      "summary": "An article records a drawback for Data Analyst offer on interest fit."
+    }
+  ],
+  "expectedVerdictSummary": {
+    "callOptionId": "product-analyst",
+    "confidence": 54
+  },
+  "fixtureId": "bench-012",
+  "plan": {
+    "criteria": [
+      {
+        "description": "Interest fit for this decision.",
+        "id": "interest-fit",
+        "name": "Interest fit",
+        "weight": 0.3
+      },
+      {
+        "description": "Skill growth for this decision.",
+        "id": "skill-growth",
+        "name": "Skill growth",
+        "weight": 0.3
+      },
+      {
+        "description": "Team quality for this decision.",
+        "id": "team-quality",
+        "name": "Team quality",
+        "weight": 0.25
+      },
+      {
+        "description": "Promotion path for this decision.",
+        "id": "promotion-path",
+        "name": "Promotion path",
+        "weight": 0.15
+      }
+    ],
+    "decisionId": "pm-vs-data-near-tie",
+    "gatherTasks": [
+      {
+        "criterionId": "interest-fit",
+        "id": "gt1",
+        "optionId": "product-analyst",
+        "subQuestionId": "sq1",
+        "task": "Find evidence on interest fit for Product Analyst offer"
+      },
+      {
+        "criterionId": "skill-growth",
+        "id": "gt2",
+        "optionId": "data-analyst",
+        "subQuestionId": "sq2",
+        "task": "Find evidence on skill growth for Data Analyst offer"
+      },
+      {
+        "criterionId": "team-quality",
+        "id": "gt3",
+        "optionId": "product-analyst",
+        "subQuestionId": "sq3",
+        "task": "Find evidence on team quality for Product Analyst offer"
+      },
+      {
+        "criterionId": "promotion-path",
+        "id": "gt4",
+        "optionId": "data-analyst",
+        "subQuestionId": "sq4",
+        "task": "Find evidence on promotion path for Data Analyst offer"
+      }
+    ],
+    "subQuestions": [
+      {
+        "id": "sq1",
+        "optionIds": [
+          "product-analyst",
+          "data-analyst"
+        ],
+        "text": "How do the options compare on interest fit?"
+      },
+      {
+        "id": "sq2",
+        "optionIds": [
+          "product-analyst",
+          "data-analyst"
+        ],
+        "text": "How do the options compare on skill growth?"
+      },
+      {
+        "id": "sq3",
+        "optionIds": [
+          "product-analyst",
+          "data-analyst"
+        ],
+        "text": "How do the options compare on team quality?"
+      },
+      {
+        "id": "sq4",
+        "optionIds": [
+          "product-analyst",
+          "data-analyst"
+        ],
+        "text": "How do the options compare on promotion path?"
+      }
+    ]
+  },
+  "sensitivity": {
+    "constraintNote": null,
+    "notes": "Authored sensitivity note for this benchmark case.",
+    "priceFlipThresholdUsd": null
+  }
+}

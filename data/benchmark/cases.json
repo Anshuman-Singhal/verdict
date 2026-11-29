@@ -1,0 +1,692 @@
+{
+  "cases": [
+    {
+      "bundleRef": "data/benchmark/bundles/bench-001.json",
+      "category": "laptop",
+      "decision": null,
+      "expectedCallOptionId": "macbook-air-m3",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": "laptop-m3-vs-xps14",
+      "id": "bench-001",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the call that follows from the fixture criteria, weights, and bundle evidence, worked by hand with the PLAN Section 4.5 rubric at authoring time.",
+      "rationaleForExpected": "The fixture rubric, worked by hand in PLAN Section 4.5, gives the Air a 1.15 margin on cost, battery, and ecosystem."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-002.json",
+      "category": "job-offer",
+      "decision": null,
+      "expectedCallOptionId": "fde-startup-offer",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": "job-fde-startup-vs-pm-bigco",
+      "id": "bench-002",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the call that follows from the fixture criteria, weights, and bundle evidence, worked by hand with the PLAN Section 4.5 rubric at authoring time.",
+      "rationaleForExpected": "Role fit at the top weight and higher cash carry the FDE offer; the startup risk is priced into its risk score."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-003.json",
+      "category": "apartment",
+      "decision": null,
+      "expectedCallOptionId": "west-philadelphia-apt",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": "apartment-westphilly-vs-centercity",
+      "id": "bench-003",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the call that follows from the fixture criteria, weights, and bundle evidence, worked by hand with the PLAN Section 4.5 rubric at authoring time.",
+      "rationaleForExpected": "Cost and commute, the two top weights, both favor West Philadelphia by wide gaps."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-004.json",
+      "category": "headphones",
+      "decision": null,
+      "expectedCallOptionId": "sony-wh1000xm5",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": "headphones-xm5-vs-qc-ultra",
+      "id": "bench-004",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the call that follows from the fixture criteria, weights, and bundle evidence, worked by hand with the PLAN Section 4.5 rubric at authoring time.",
+      "rationaleForExpected": "A deliberate close call: comfort and price favor the Sony while measured cancellation favors the Bose."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-005.json",
+      "category": "laptop",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "The student plays current PC titles weekly and also carries the laptop to class daily.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "gaming-laptop-vs-air-m2",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Acer Predator Helios Neo 16 (student configuration).",
+            "headlineFacts": [],
+            "id": "gaming-laptop",
+            "name": "Acer Predator Helios Neo 16 (student configuration)"
+          },
+          {
+            "description": "MacBook Air M2 (16 GB, 512 GB).",
+            "headlineFacts": [],
+            "id": "air-m2",
+            "name": "MacBook Air M2 (16 GB, 512 GB)"
+          }
+        ],
+        "question": "A student needs one machine for coursework and regular gaming. The Windows laptop runs the games natively; the Air M2 is lighter and cheaper.",
+        "title": "Gaming-capable Windows laptop or MacBook Air M2 for a student who games?"
+      },
+      "expectedCallOptionId": "gaming-laptop",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-005",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "Gaming is a hard use case here: the Air cannot run the library natively, so the gaming laptop wins on the top criterion despite weight."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-006.json",
+      "category": "laptop",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "The program requires a Windows-only CAD and simulation toolchain in three required courses. This is a hard requirement, not a preference.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "windows-required-vs-cheaper-mac",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "MacBook Air M3 (base).",
+            "headlineFacts": [],
+            "id": "macbook-air",
+            "name": "MacBook Air M3 (base)"
+          },
+          {
+            "description": "Lenovo Legion Slim 5 (Windows).",
+            "headlineFacts": [],
+            "id": "windows-laptop",
+            "name": "Lenovo Legion Slim 5 (Windows)"
+          }
+        ],
+        "question": "A required engineering toolchain runs only on Windows. The Windows laptop costs more; the MacBook is cheaper and lighter but cannot run the toolchain natively.",
+        "title": "Windows-required coursework laptop: Windows machine or cheaper MacBook?"
+      },
+      "expectedCallOptionId": "windows-laptop",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-006",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the only option that satisfies the stated hard requirement, per the case context.",
+      "rationaleForExpected": "Upset case: the cheaper and lighter MacBook loses because the hard requirement eliminates it. The expected call follows the constraint, not the price."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-007.json",
+      "category": "laptop",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "The student edits client video weekly and is paid per project, so render time and color accuracy dominate.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "creator-laptop-clear-win",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "ASUS ProArt Studiobook (creator configuration).",
+            "headlineFacts": [],
+            "id": "creator-laptop",
+            "name": "ASUS ProArt Studiobook (creator configuration)"
+          },
+          {
+            "description": "LG gram 16 (general configuration).",
+            "headlineFacts": [],
+            "id": "ultrabook",
+            "name": "LG gram 16 (general configuration)"
+          }
+        ],
+        "question": "A student editing 4K video weekly chooses between a creator laptop with a color accurate OLED and a discrete GPU, and a general purpose ultrabook.",
+        "title": "Creator laptop for video work: which machine for a student editor?"
+      },
+      "expectedCallOptionId": "creator-laptop",
+      "expectedConfidenceBand": "high",
+      "fixtureRef": null,
+      "id": "bench-007",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "The creator laptop wins every scored criterion except portability by wide gaps, so this is the benchmark high confidence case."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-008.json",
+      "category": "laptop",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "Weekly air travel. Both machines meet the budget and the required software list; differences are small on every criterion.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "travel-ultraportable-near-tie",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "HP EliteBook 840 (travel configuration).",
+            "headlineFacts": [],
+            "id": "travel-a",
+            "name": "HP EliteBook 840 (travel configuration)"
+          },
+          {
+            "description": "Lenovo ThinkPad X1 Carbon (travel configuration).",
+            "headlineFacts": [],
+            "id": "travel-b",
+            "name": "Lenovo ThinkPad X1 Carbon (travel configuration)"
+          }
+        ],
+        "question": "A new graduate traveling weekly chooses between two 14 inch ultraportables with near identical prices, weight, and battery results.",
+        "title": "Two travel ultraportables for a consultant: a near tie."
+      },
+      "expectedCallOptionId": "travel-a",
+      "expectedConfidenceBand": "low",
+      "fixtureRef": null,
+      "id": "bench-008",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "Near tie by construction: every criterion is within a point, so the expected band is low and the call is a slight edge only."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-009.json",
+      "category": "job-offer",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "The graduate values scope and learning speed over the small cash difference, and has no location constraint.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "two-offers-close-comp",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Business Analyst, established firm.",
+            "headlineFacts": [],
+            "id": "steady-offer",
+            "name": "Business Analyst, established firm"
+          },
+          {
+            "description": "Business Analyst, growth-stage company.",
+            "headlineFacts": [],
+            "id": "growth-offer",
+            "name": "Business Analyst, growth-stage company"
+          }
+        ],
+        "question": "Two new-grad analyst offers differ by only 8000 dollars in first year cash. One joins a small growth team with broader scope; the other a large steady team.",
+        "title": "Two analyst offers with close compensation: growth team or steady team?"
+      },
+      "expectedCallOptionId": "growth-offer",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-009",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "Compensation is close, so scope and learning carry the call to the growth offer by a modest margin."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-010.json",
+      "category": "program",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "The student plans to apply to both research roles and industry roles senior year, and values a shipped project and a letter from a known mentor.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "research-program-vs-internship",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Industry internship, mid-size software company.",
+            "headlineFacts": [],
+            "id": "industry-internship",
+            "name": "Industry internship, mid-size software company"
+          },
+          {
+            "description": "University summer research program.",
+            "headlineFacts": [],
+            "id": "research-program",
+            "name": "University summer research program"
+          }
+        ],
+        "question": "A junior chooses between a university research program with a stipend and an industry internship at a mid-size software company.",
+        "title": "Summer research program or industry internship for a junior?"
+      },
+      "expectedCallOptionId": "industry-internship",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-010",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "The internship wins on portfolio output and compensation while the research program wins mentorship prestige; the weighted call is the internship."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-011.json",
+      "category": "job-offer",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "Living in Austin for the next two years is a hard requirement stated by the graduate. Travel back monthly would be required by the remote role's team weeks.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "austin-constraint-offer",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Operations Analyst, remote-first company.",
+            "headlineFacts": [],
+            "id": "remote-offer",
+            "name": "Operations Analyst, remote-first company"
+          },
+          {
+            "description": "Operations Analyst, Austin based company.",
+            "headlineFacts": [],
+            "id": "austin-offer",
+            "name": "Operations Analyst, Austin based company"
+          }
+        ],
+        "question": "A graduate must live in Austin for family reasons. One offer pays more and is remote-first from another state; the Austin offer pays less and is based in Austin.",
+        "title": "Two offers, one must be in Austin: higher paid remote or Austin based?"
+      },
+      "expectedCallOptionId": "austin-offer",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-011",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the only option that satisfies the stated hard requirement, per the case context.",
+      "rationaleForExpected": "Upset case: the higher paid offer loses because the location requirement is hard. Expected call follows the constraint."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-012.json",
+      "category": "job-offer",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "The graduate likes both problem sets and has mentors available in both teams. Compensation is identical.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "pm-vs-data-near-tie",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Product Analyst offer.",
+            "headlineFacts": [],
+            "id": "product-analyst",
+            "name": "Product Analyst offer"
+          },
+          {
+            "description": "Data Analyst offer.",
+            "headlineFacts": [],
+            "id": "data-analyst",
+            "name": "Data Analyst offer"
+          }
+        ],
+        "question": "Two offers at the same company family: a product analyst role and a data analyst role, with identical compensation bands and start dates.",
+        "title": "Product analyst or data analyst offer: a near tie."
+      },
+      "expectedCallOptionId": "product-analyst",
+      "expectedConfidenceBand": "low",
+      "fixtureRef": null,
+      "id": "bench-012",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "Near tie by construction: identical pay and small criterion gaps, so the expected band is low."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-013.json",
+      "category": "apartment",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "The roommate is a known friend with aligned habits. Budget matters because hours for part time work are limited.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "roommate-vs-solo",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Two bedroom shared with a friend, near campus.",
+            "headlineFacts": [],
+            "id": "roommate-apt",
+            "name": "Two bedroom shared with a friend, near campus"
+          },
+          {
+            "description": "Solo studio, farther from campus.",
+            "headlineFacts": [],
+            "id": "solo-studio",
+            "name": "Solo studio, farther from campus"
+          }
+        ],
+        "question": "A senior chooses between a two bedroom shared with a known roommate near campus and a solo studio farther away at higher total cost.",
+        "title": "Roommate apartment or solo studio for senior year?"
+      },
+      "expectedCallOptionId": "roommate-apt",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-013",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "Cost and commute both favor the shared apartment by wide gaps; privacy is the solo studio's single win."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-014.json",
+      "category": "apartment",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "The move date is fixed by a job start in June. Subletting the twelve month lease is not permitted.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "short-vs-long-lease",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Nine month lease, higher monthly rent.",
+            "headlineFacts": [],
+            "id": "short-lease",
+            "name": "Nine month lease, higher monthly rent"
+          },
+          {
+            "description": "Twelve month lease, lower monthly rent.",
+            "headlineFacts": [],
+            "id": "long-lease",
+            "name": "Twelve month lease, lower monthly rent"
+          }
+        ],
+        "question": "A graduating senior leaves the city in June. A nine month lease costs more per month; a twelve month lease is cheaper monthly but runs past the move.",
+        "title": "Nine month lease at a premium or twelve month lease for a graduating senior?"
+      },
+      "expectedCallOptionId": "short-lease",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-014",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "Term math carries the call: paying for three unused months outweighs the monthly discount."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-015.json",
+      "category": "apartment",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "Keeping the car is a hard requirement: it is used weekly for a family obligation outside transit range.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "parking-requirement",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Cheaper apartment, no parking.",
+            "headlineFacts": [],
+            "id": "street-apt",
+            "name": "Cheaper apartment, no parking"
+          },
+          {
+            "description": "Apartment with included parking space.",
+            "headlineFacts": [],
+            "id": "parking-apt",
+            "name": "Apartment with included parking space"
+          }
+        ],
+        "question": "A graduate with a car they must keep chooses between an apartment with an included parking space and a cheaper apartment with no parking, where street parking is scarce.",
+        "title": "Apartment with parking or cheaper apartment without parking?"
+      },
+      "expectedCallOptionId": "parking-apt",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-015",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the only option that satisfies the stated hard requirement, per the case context.",
+      "rationaleForExpected": "Upset case: the cheaper apartment loses because the parking requirement is hard and unmet. Expected call follows the constraint."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-016.json",
+      "category": "apartment",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "The graduate works hybrid three days a week and values both space and a short commute; total costs are within 40 dollars a month.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "downtown-vs-suburb-near-tie",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Downtown apartment, walk to office.",
+            "headlineFacts": [],
+            "id": "downtown-apt",
+            "name": "Downtown apartment, walk to office"
+          },
+          {
+            "description": "Suburb apartment, more space.",
+            "headlineFacts": [],
+            "id": "suburb-apt",
+            "name": "Suburb apartment, more space"
+          }
+        ],
+        "question": "A new graduate chooses between a downtown apartment near the office and a suburb apartment with more space, at similar total monthly cost after transit.",
+        "title": "Downtown or suburb apartment for a first job: a near tie."
+      },
+      "expectedCallOptionId": "downtown-apt",
+      "expectedConfidenceBand": "low",
+      "fixtureRef": null,
+      "id": "bench-016",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "Near tie by construction: costs are within 40 dollars and criteria split evenly, so the expected band is low."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-017.json",
+      "category": "headphones",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "Use splits evenly between a noisy train commute and long home study sessions. Pocket carry matters but is not decisive.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "earbuds-vs-overear",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Premium wireless earbuds.",
+            "headlineFacts": [],
+            "id": "earbuds",
+            "name": "Premium wireless earbuds"
+          },
+          {
+            "description": "Over-ear noise cancelling headphones.",
+            "headlineFacts": [],
+            "id": "over-ear",
+            "name": "Over-ear noise cancelling headphones"
+          }
+        ],
+        "question": "A graduate commuting by train and studying at home chooses between premium earbuds and over-ear noise cancelling headphones.",
+        "title": "Earbuds or over-ear headphones for a commuter who studies at home?"
+      },
+      "expectedCallOptionId": "over-ear",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-017",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "Cancellation and comfort, the two top weights, both favor the over-ear option; portability and price favor the earbuds."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-018.json",
+      "category": "headphones",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "Budget ceiling is 300 dollars. The student mostly studies in a quiet apartment, so cancellation demands are moderate.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "earbuds-sale-flip",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Premium wireless earbuds, sale price.",
+            "headlineFacts": [],
+            "id": "sale-earbuds",
+            "name": "Premium wireless earbuds, sale price"
+          },
+          {
+            "description": "Over-ear noise cancelling headphones, full price.",
+            "headlineFacts": [],
+            "id": "full-over-ear",
+            "name": "Over-ear noise cancelling headphones, full price"
+          }
+        ],
+        "question": "A student chooses between premium earbuds discounted to 179 dollars in a sale and over-ear headphones at 328 dollars.",
+        "title": "Earbuds on sale or over-ear at full price for a student?"
+      },
+      "expectedCallOptionId": "sale-earbuds",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-018",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "The sale price plus the moderate cancellation need flips the usual result: the earbuds win on the weighted criteria."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-019.json",
+      "category": "headphones",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "Call clarity is the stated top priority, ahead of music sound and cancellation.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "call-quality-first",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Over-ear model with the strongest measured microphone.",
+            "headlineFacts": [],
+            "id": "call-first",
+            "name": "Over-ear model with the strongest measured microphone"
+          },
+          {
+            "description": "Over-ear model tuned for music.",
+            "headlineFacts": [],
+            "id": "music-first",
+            "name": "Over-ear model tuned for music"
+          }
+        ],
+        "question": "A remote worker on calls five hours a day chooses between two over-ear models, weighting microphone quality first.",
+        "title": "Headphones for calls first: which model for a remote worker?"
+      },
+      "expectedCallOptionId": "call-first",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-019",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "With call quality weighted first, the microphone gap decides the call by a clear margin."
+    },
+    {
+      "bundleRef": "data/benchmark/bundles/bench-020.json",
+      "category": "other",
+      "decision": {
+        "constraints": {
+          "budgetUsd": null,
+          "deadline": null,
+          "hardRequirements": [],
+          "location": null
+        },
+        "context": "Typing feel and sound both matter: work happens in a shared living space in the evenings.",
+        "createdAt": "2026-10-20T00:00:00.000Z",
+        "criteriaHints": [],
+        "id": "keyboard-choice",
+        "mode": "mock",
+        "options": [
+          {
+            "description": "Mechanical keyboard, tactile switches.",
+            "headlineFacts": [],
+            "id": "mechanical-kb",
+            "name": "Mechanical keyboard, tactile switches"
+          },
+          {
+            "description": "Low-profile keyboard, quiet switches.",
+            "headlineFacts": [],
+            "id": "lowprofile-kb",
+            "name": "Low-profile keyboard, quiet switches"
+          }
+        ],
+        "question": "A graduate who writes and codes all day chooses between a mechanical keyboard and a low-profile keyboard for a shared apartment desk.",
+        "title": "Mechanical or low-profile keyboard for a writer and coder?"
+      },
+      "expectedCallOptionId": "mechanical-kb",
+      "expectedConfidenceBand": "medium",
+      "fixtureRef": null,
+      "id": "bench-020",
+      "isFixtureBased": true,
+      "outcomeDefinition": "Expected call is the option with the higher weighted total under the case criteria and weights, worked by hand from the bundle scores at authoring time.",
+      "rationaleForExpected": "Typing feel favors the mechanical board, noise and cost favor the low-profile; the top weight on feel carries the mechanical board."
+    }
+  ]
+}
