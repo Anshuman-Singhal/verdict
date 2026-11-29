@@ -6,6 +6,8 @@ Verdict takes a real decision (two laptops, two job offers, two apartments, two 
 
 Built by Anshuman Singhal as a portfolio project demonstrating the pattern a forward deployed engineer needs in customer settings: decompose before answering, attach claims to sources, separate evidence from judgment with a critic step, score transparently, and measure calibration instead of asserting quality.
 
+For the full picture of how the system works internally (component map, a run traced end to end, the scoring and critic rules in detail, the decision layer, storage, what the tests and benchmark do and do not establish, how to extend it, and the known limitations), read [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Run it
 
 Requirements: Node 18 or newer. Nothing to install. No API keys, no network access for the demo.
@@ -118,7 +120,7 @@ Honest verification note: live Jev calls are NOT verified in this environment, b
 
 ## Project layout
 
-PLAN.md is the build specification and carries the Build Log. DESIGN.md is the visual specification. Source lives in server/ (HTTP and API), src/ (pipeline, agents, engine, stores, live clients), web/ (the app), data/ (fixtures, benchmark cases and bundles, run output), eval/ (metrics and harness), and tests/ (unit and integration, mapped to the test list in PLAN.md Section 9.4).
+PLAN.md is the build specification and carries the Build Log. DESIGN.md is the visual specification. ARCHITECTURE.md is the deep dive into how the built system works. Source lives in server/ (HTTP and API), src/ (pipeline, agents, engine, stores, live clients), web/ (the app), data/ (fixtures, benchmark cases and bundles, run output), eval/ (metrics and harness), and tests/ (unit and integration, mapped to the test list in PLAN.md Section 9.4).
 
 ## Disclaimer
 
